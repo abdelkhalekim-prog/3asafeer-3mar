@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0153FF"/><stop offset="1" stop-color="#1E1C81"/></linearGradient>
-<linearGradient id="o" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF8A3D"/><stop offset="1" stop-color="#FF5800"/></linearGradient></defs>
-<rect x="8" y="8" width="224" height="224" rx="64" fill="url(#g)"/>
-<path d="M44 150 Q82 132 116 150 V196 Q82 178 44 196 Z" fill="#fff"/>
-<path d="M196 150 Q158 132 124 150 V196 Q158 178 196 196 Z" fill="#E5EEFF"/>
-<path d="M120 148 V200" stroke="#1E1C81" stroke-width="5" stroke-linecap="round"/>
-<rect x="64" y="94" width="16" height="34" rx="8" fill="#fff"/><rect x="88" y="66" width="16" height="62" rx="8" fill="url(#o)"/><rect x="112" y="40" width="16" height="88" rx="8" fill="url(#o)"/><rect x="136" y="66" width="16" height="62" rx="8" fill="url(#o)"/><rect x="160" y="94" width="16" height="34" rx="8" fill="#fff"/><path d="M190 30l5 11 12 2-9 8 2 12-10-6-10 6 2-12-9-8 12-2z" fill="#FFB020"/>
-</svg>
