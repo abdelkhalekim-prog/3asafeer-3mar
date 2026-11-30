@@ -171,7 +171,7 @@ function home(){
  app.innerHTML=`<section class="box"><div class="hrow"><h2>أفضل القصص</h2><a href="#stories">كل القصص</a></div>
   <div class="fan" id="fan">${books.slice(0,5).map(b=>`<img src="covers/book-${b.id}.webp" alt="${esc(b.t)}" data-id="${b.id}">`).join('')}</div><div class="dots" id="dots"></div></section>
  <div class="tiles">${CATS.slice(0,4).map(c=>`<a class="tile" href="#cat-${c.k}"><img loading="lazy" src="art/book-${c.cover}.webp" alt=""><b>${c.ic} ${c.n}</b></a>`).join('')}</div>
- <section><div class="hrow"><h2>الأكثر استماعًا</h2><a href="#stories">عرض الكل</a></div><div class="rail">${books.map(pc).join('')}</div></section>
+ <section><div class="hrow"><h2>مختارات عمر</h2><a href="#stories">عرض الكل</a></div><div class="rail">${books.map(pc).join('')}</div></section>
  <section style="margin-top:22px"><div class="hrow"><h2>مكتبة القصص</h2><a href="#stories">كل القصص</a></div><div class="lc2">${books.slice(0,6).map(lc).join('')}</div></section>
  <div class="qa" style="margin-top:22px">${last?`<a href="#book-${last.id}"><i style="background:#F1ECFD">📖</i>أكمل «${esc(last.t)}»</a>`:`<a href="#book-31"><i style="background:#F1ECFD">📖</i>قصة اليوم</a>`}
   <button id="rnd2"><i style="background:#E2F6F7">🎲</i>قصة عشوائية</button><a href="#fav"><i style="background:#FBE9F2">♥</i>المفضلة</a><a href="#tips"><i style="background:#FFF4DC">💡</i>نصائح للأهل</a></div>
