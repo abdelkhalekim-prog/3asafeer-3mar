@@ -3,18 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>عصافير المجاني</title>
+<title>عمر | تعلّم العربية</title>
+<link rel="icon" href="img/icon.png"><link rel="apple-touch-icon" href="img/icon.png"><meta name="theme-color" content="#111111">
 <style>
-/* VOICE: playful, warm, made for kids and parents; Asafeer's own brand voice
-   IDEA: the Asafeer free-resources shelf, lifted into a light standalone site
-   PICTURE: the blue-bird mascot on the brand green, and real book pages in the reader
-   COLOUR and TYPE: brand green #5a9304 / #70a323, purple #8845d6, orange #e56407 on #eaede6; Hacen Algeria (brand font)
+/* VOICE: playful, warm, made for kids and parents
+   IDEA: Omar's free Arabic-learning shelf, a light standalone site
+   PICTURE: the Omar mark on brand blue, and real book pages in the reader
+   COLOUR and TYPE: Omar blue #1f6f8b, black #111, white; Hacen Algeria
    LAYOUT: green header + hero band, pill tabs, card grids, full-screen story reader */
 @font-face{font-family:"HA Hd";src:url(fonts/HacenAlgeriaHd.woff2) format("woff2");font-display:swap}
 @font-face{font-family:"HA";src:url(fonts/HacenAlgeria.woff2) format("woff2");font-display:swap}
 :root{color-scheme:light dark;
---bg:light-dark(#eaede6,#14170f);--card:light-dark(#fff,#20251a);--ink:light-dark(#1b1d17,#eef1e8);--mute:light-dark(#5b6152,#aab29d);
---line:light-dark(#d2d4d8,#353b2c);--green:#5a9304;--green2:#70a323;--purple:#8845d6;--orange:#e56407;--dark:#1f2318}
+--bg:light-dark(#f2f5f7,#0d1114);--card:light-dark(#fff,#171d22);--ink:light-dark(#111111,#eef3f6);--mute:light-dark(#55626b,#9fb0ba);
+--line:light-dark(#d5dde2,#2a343b);--blue:#1f6f8b;--blue2:#2a86a6;--blue3:#4a9bb5;--navy:#0f3a4a;--black:#111111}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "HA",Tahoma,sans-serif;overflow-x:clip}
@@ -22,24 +23,24 @@ h1,h2,h3,.hd{font-family:"HA Hd","HA",Tahoma,sans-serif;font-weight:400;line-hei
 a{color:inherit;text-decoration:none}
 button,input,select{font:inherit;color:inherit}
 .wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
-header.top{background:var(--green2);color:#fff;position:sticky;top:0;z-index:20;border-bottom:1px solid #ffffff40}
+header.top{background:var(--black);color:#fff;position:sticky;top:0;z-index:20;border-bottom:1px solid #ffffff40}
 .top .wrap{display:flex;align-items:center;gap:20px;height:72px}
-.logo img{height:36px;display:block}
+.logo{display:flex;align-items:center;gap:10px;font-family:"HA Hd",sans-serif;font-size:24px}.logo img{height:30px;display:block}
 nav.main{display:flex;gap:4px;flex:1;overflow-x:auto;scrollbar-width:none}
 nav.main a{padding:8px 14px;border-radius:999px;white-space:nowrap;font-size:16px}
-nav.main a:hover{background:#ffffff26}nav.main a[aria-current]{background:#fff;color:var(--green)}
+nav.main a:hover{background:#ffffff26}nav.main a[aria-current]{background:#fff;color:var(--black)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:10px 26px;border-radius:14px;border:0;cursor:pointer;
- font-family:"HA Hd","HA",sans-serif;font-size:17px;color:#fff;background:var(--orange);box-shadow:0 5px 0 #a84a0c;transition:transform .1s,box-shadow .1s}
-.btn:active{transform:translateY(4px);box-shadow:0 1px 0 #a84a0c}
-.btn.dark{background:#2a2d26;box-shadow:0 5px 0 #000}.btn.purple{background:var(--purple);box-shadow:0 5px 0 #6a3c9f}
-.btn.green{background:var(--green);box-shadow:0 5px 0 #3d6503}
-.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid #fea900;outline-offset:3px}
+ font-family:"HA Hd","HA",sans-serif;font-size:17px;color:#fff;background:var(--blue);box-shadow:0 5px 0 var(--navy);transition:transform .1s,box-shadow .1s}
+.btn:active{transform:translateY(4px);box-shadow:0 1px 0 var(--navy)}
+.btn.dark{background:var(--black);box-shadow:0 5px 0 #000}.btn.purple{background:#fff;color:var(--blue);box-shadow:0 5px 0 #b9cdd6}
+.btn.green{background:var(--blue);box-shadow:0 5px 0 var(--navy)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--blue3);outline-offset:3px}
 .beta{font-size:13px;background:#ffffff2e;padding:2px 10px;border-radius:999px;white-space:nowrap}
-.hero{background:var(--green) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='.07' stroke-width='3'%3E%3Ccircle cx='24' cy='26' r='12'/%3E%3Cpath d='M70 14l10 18H60z'/%3E%3Cpath d='M86 80h22v22H86z'/%3E%3Cpath d='M20 86c8-10 18-10 26 0'/%3E%3C/g%3E%3C/svg%3E");color:#fff}
+.hero{background:var(--blue) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='.07' stroke-width='3'%3E%3Ccircle cx='24' cy='26' r='12'/%3E%3Cpath d='M70 14l10 18H60z'/%3E%3Cpath d='M86 80h22v22H86z'/%3E%3Cpath d='M20 86c8-10 18-10 26 0'/%3E%3C/g%3E%3C/svg%3E");color:#fff}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:center;gap:32px;padding-block:clamp(28px,5vw,64px)}
-.hero h1{font-size:clamp(34px,5vw,52px);color:#f1f3ec}
+.hero h1{font-size:clamp(34px,5vw,52px);color:#fff}
 .hero p{max-width:56ch;opacity:.95;margin:16px 0 26px}
-.hero img{width:100%;max-width:440px;max-height:380px;object-fit:contain;justify-self:center;filter:drop-shadow(0 18px 24px #0003)}
+.hero img.mark{max-width:300px;filter:none}.hero img{width:100%;max-width:440px;max-height:380px;object-fit:contain;justify-self:center;filter:drop-shadow(0 18px 24px #0003)}
 .hero .acts{display:flex;gap:14px;flex-wrap:wrap}
 .band{padding:clamp(32px,5vw,64px) 0}
 .sec-t{text-align:center;font-size:clamp(30px,4vw,44px);margin-bottom:22px}
@@ -53,13 +54,13 @@ nav.main a:hover{background:#ffffff26}nav.main a[aria-current]{background:#fff;c
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:22px}
 .card{background:var(--card);border-radius:20px;padding:8px;display:flex;flex-direction:column;box-shadow:0 1px 0 var(--line);transition:transform .15s}
 .card:hover{transform:translateY(-4px)}
-.card .th{aspect-ratio:3/2;border-radius:14px;overflow:hidden;background:#dfe3d7;position:relative}
+.card .th{aspect-ratio:3/2;border-radius:14px;overflow:hidden;background:#dde7ec;position:relative}
 .card .th img{width:100%;height:100%;object-fit:cover;display:block}
 .card .bd{padding:12px 10px 8px}
 .card h3{font-size:19px;margin-bottom:8px}
 .tags{display:flex;gap:6px;flex-wrap:wrap}
-.tag{font-size:13px;padding:2px 12px;border-radius:999px;background:#5a930420;color:light-dark(#3d6503,#b6e07a)}
-.tag.p{background:#8845d620;color:light-dark(#6a3c9f,#d2b6f5)}.tag.o{background:#e5640720;color:light-dark(#a84a0c,#ffb37a)}
+.tag{font-size:13px;padding:2px 12px;border-radius:999px;background:#1f6f8b1f;color:light-dark(#145467,#8fd0e6)}
+.tag.p{background:light-dark(#1111110f,#ffffff1a);color:var(--ink)}.tag.o{background:#4a9bb526;color:light-dark(#0f3a4a,#b7e3f2)}
 .play{position:absolute;inset:auto auto 10px 10px;width:44px;height:44px;border-radius:50%;background:#000a;display:grid;place-items:center}
 .ext{font-size:13px;color:var(--mute);margin-top:6px}
 .tile{aspect-ratio:3/2;border-radius:14px;display:grid;place-items:center;color:#fff;font-family:"HA Hd",sans-serif;font-size:22px;padding:16px;text-align:center;position:relative}
@@ -72,12 +73,12 @@ nav.main a:hover{background:#ffffff26}nav.main a[aria-current]{background:#fff;c
 .note{background:var(--card);border-radius:16px;padding:14px 18px;font-size:15px;color:var(--mute);margin-bottom:22px}
 .empty{text-align:center;padding:40px;color:var(--mute)}
 /* reader */
-.reader{background:#1c2015;color:#fff;min-height:calc(100vh - 72px);display:flex;flex-direction:column}
+.reader{background:#111;color:#fff;min-height:calc(100vh - 72px);display:flex;flex-direction:column}
 .reader .bar{display:flex;align-items:center;gap:12px;padding:12px max(4vw,16px)}
 .reader .bar h2{font-size:20px;flex:1}
 .rbtn{width:48px;height:48px;border-radius:50%;border:0;background:#ffffff1f;color:#fff;display:grid;place-items:center;cursor:pointer;flex:none}
 .rbtn svg{width:24px;height:24px}
-.prog{height:6px;background:#ffffff1f}.prog i{display:block;height:100%;background:#fea900;transition:width .3s}
+.prog{height:6px;background:#ffffff1f}.prog i{display:block;height:100%;background:var(--blue3);transition:width .3s}
 .stage{flex:1;display:grid;place-items:center;padding:16px max(4vw,16px)}
 .page{width:min(100%,980px);background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 20px 40px #0006}
 .page img{width:100%;display:block;aspect-ratio:auto}
@@ -85,15 +86,15 @@ nav.main a:hover{background:#ffffff26}nav.main a[aria-current]{background:#fff;c
 .ctrl{display:flex;justify-content:center;align-items:center;gap:16px;padding:14px 16px 24px;flex-wrap:wrap}
 .ctrl .num{min-width:80px;text-align:center;font-size:16px;opacity:.8}
 .auto{display:flex;align-items:center;gap:8px;font-size:15px}
-.auto input{width:22px;height:22px;accent-color:#fea900}
-footer{background:var(--dark);color:#dfe3d7;padding:40px 0 24px;font-size:15px}
-footer .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(2,minmax(0,1fr));gap:30px}
-footer img{height:40px}footer h3{font-size:18px;color:#fff;margin-bottom:10px}
+.auto input{width:22px;height:22px;accent-color:var(--blue3)}
+footer{background:var(--black);color:#d5dde2;padding:40px 0 24px;font-size:15px}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:30px}
+footer img{height:48px;display:block;margin-bottom:10px}footer .sign{height:56px;opacity:.85;margin-top:14px}footer h3{font-size:18px;color:#fff;margin-bottom:10px}
 footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
-footer a:hover{color:#fea900}
+footer a:hover{color:var(--blue3)}
 .copy{border-top:1px solid #ffffff1f;margin-top:28px;padding-top:16px;text-align:center;font-size:13px;opacity:.7}
 @media(max-width:900px){.cats{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:700px){.top .wrap{height:auto;flex-wrap:wrap;padding-block:10px;gap:8px 14px}nav.main{order:3;flex-basis:100%}
+@media(max-width:700px){.hero img.mark{max-width:170px}.top .wrap{height:auto;flex-wrap:wrap;padding-block:10px;gap:8px 14px}nav.main{order:3;flex-basis:100%}
  .hero .wrap{grid-template-columns:1fr}.hero img{max-width:260px;order:-1}.top .btn{display:none}
  .cats{grid-template-columns:repeat(2,minmax(0,1fr))}footer .wrap{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
@@ -101,24 +102,18 @@ footer a:hover{color:#fea900}
 </head>
 <body>
 <header class="top"><div class="wrap">
- <a class="logo" href="#" aria-label="الرئيسية"><img src="img/brand-logo-arabic.svg" alt="عصافير"></a>
+ <a class="logo" href="#" aria-label="الرئيسية"><img src="img/om-white.png" alt=""><span>عمر</span></a>
  <span class="beta">النسخة المجانية</span>
  <nav class="main" id="nav"></nav>
- <a class="btn" href="https://3asafeer.com/ar/subscribe">اشترك للمزيد</a>
 </div></header>
 <main id="app"></main>
 <footer><div class="wrap">
- <div><img src="img/brand-logo-arabic--primary.svg" alt="عصافير"><p>نسخة خفيفة من موارد عصافير المجانية: قصص مسموعة، ألعاب، أغانٍ ودروس كرتونية لتعلّم اللغة العربية.</p></div>
+ <div><img src="img/omar-white.png" alt="عمر"><p>منصة خفيفة لتعلّم اللغة العربية للأطفال: قصص مسموعة، ألعاب، أغانٍ ودروس كرتونية مجانًا.</p><img class="sign" src="img/sign-white.png" alt=""></div>
  <div><h3>المحتوى المجاني</h3><ul id="fnav"></ul></div>
- <div><h3>عصافير الكاملة</h3><ul>
-  <li><a href="https://3asafeer.com/ar/subscribe">اشتراك العائلات</a></li>
-  <li><a href="https://3asafeer.com/ar/trial">للمدارس</a></li>
-  <li><a href="https://3asafeer.com/app">التطبيق</a></li>
-  <li><a href="https://3asafeer.com/ar/faqs">الأسئلة الشائعة</a></li></ul></div>
-</div><div class="wrap copy">حقوق الملكية الفكرية محفوظة 2015-2026 © 3asafeer.com</div></footer>
+</div><div class="wrap copy">© 2026 عمر</div></footer>
 <script>
 {
-const DATA={"books":[{"id":"2","t":"هيا نعدّ مع الديناصورات- أرْقامٌ هِنْديَّةٌ","lv":"مبتدئ","tp":"مفاهيم أساسية","p":["هَيَّا نَعُدُّ مَعَ الدَّيْنَاصُورَاتِ","واحِدٌ","اِثْنانِ","ثَلاثَةٌ","أَرْبَعَةٌ","خَمْسَةٌ","سِتَّةٌ","سَبْعَةٌ","ثَمانِيَةٌ","تِسْعَةٌ","عَشَرَةٌ"," واحِدٌ، اِثْنانِ، ثَلاثَةٌ، أَرْبَعَةٌ، خَمْسَةٌ، سِتَّةٌ، سَبْعَةٌ، ثَمانِيَةٌ، تِسْعَةٌ، عَشَرَةٌ... النِّهايَةُ"]},{"id":"4","t":"كِتاب الأضّداد - كُل شَيء و عكسه","lv":"مبتدئ","tp":"مفاهيم أساسية","p":["كِتَابُ الأَضّْدَادِ- كُلُّ شَيءٍ وَعَكْسُهُ","سَرِيْعٌ... بَطِيءٌ...","تَحْتَ... فَوْقَ...","نَظِيْفٌ... مُتَّسِخٌ…","كَبِيْرٌ... صَغِيْرٌ...","قَلِيْلٌ... كَثِيْرٌ...","فَارِغٌ... مُمْتَلِئٌ...","مُغَطَّى... مَكْشُوفٌ...","هُدُوءٌ... ضَجَّةٌ...","حَدِيْثٌ... قَدِيْمٌ...","قَرِيْبٌ... بَعِيْدٌ...","النِّهَايَةُ"]},{"id":"13","t":"كتاب الحيوانات","lv":"مبتدئ","tp":"مفاهيم أساسية","p":["كِتَابُ الْحَيَوَانَاتِ","قِطَّةٌ... هِرَّةٌ... ميااااو ميااااو","دَجَاجَةٌ... بك بك بكييك","بَقَرَةٌ... موووووو موووووو","كَلْبٌ... عو عو وووف وووف","عُصْفُورٌ... زيك زيك زيك","فِيْلٌ... إيرااااوورره إيرااااوورره","حِمَارٌ... إيييي آآآهههه ","خَرُوفٌ... باااااء باااااء","أَسَدٌ... واااعووو واااعووو","النِّهَايَةُ"]},{"id":"1","t":"فانيلّتي بيضاء","lv":"مبتدئ","tp":"مفاهيم أساسية","p":["فَانِيلَّتي بَيضاء","فَانِيلَّتي بَيضاء","جَوَارِبي حَمراء","قَميصي أصفَر","فُستاني أحْمَر","شَرائِطُ شَعْري صَفْراء","حِذائي أسوَد","أصفَر... أحمَر... أسوَد...","مِعطَفي أزرَق","وِشاحي أصفَر","قُبَّعَتي خَضراء","قَفَّازيَّ حَمْراوانِ","أخضَر... أصفَر... أزرَق... أحمَر... أسوَد...","النِّهَاية... إلى اللِقاء"]},{"id":"22","t":"يطفو ... يسير ... يطير","lv":"مبتدئ","tp":"مفاهيم أساسية","p":["يَطْفُو... يَسِيْرُ... يَطِيْرُ...","سَيَّارَةٌ... مَرْكَبَةٌ","دَرَّاجَةٌ هَوَائِيَّةٌ","دَرَّاجَةٌ نَارِيَّةٌ","جَرَّافَةٌ","شَاحِنَةٌ","بَاصٌ... حَافِلَةٌ","قِطَارٌ","عَرَبَةٌ","قَارِبٌ","سَفِيْنَةٌ","بَاخِرَةٌ","غَوَّاصَةٌ","طَائِرَةٌ","صَارُوخٌ فَضَائِيٌّ","مَكُّوْكٌ فَضَائِيٌّ","النِّهايَةُ"]},{"id":"31","t":"أَيْنَ عُمَرُ؟","lv":"مبتدئ","tp":"مفاهيم أساسية","p":["أينَ عُمَرُ؟","هَذا عُمَرُ","هَذِه ماما","أينَ عُمَرُ؟","عُمَرُ فَوْقَ الطاوِلَةِ","عُمَرُ تَحْتَ الكُرْسي","عُمَرُ خَلْفَ البابِ","عُمَرُ بِجانِب القِطِّ","عُمَرُ أمامَ التِلْفازِ","عُمَرُ في السَّريرِ","تُصْبِحُ عَلى خَيرٍ يا عُمَرُ","النِّهايَةُ"]},{"id":"38","t":"أحْمَرُ يا بِطّيخُ","lv":"مبتدئ","tp":"مفاهيم أساسية","p":["أحْمَرُ يا بِطّيخُ","أحْمَرُ يا بِطّيخُ","حَمْراءُ يا فَراوِلَةُ","أحْمَرُ يا كَرَزُ","حَمْراءُ يا طَماطِمُ","أحْمَرُ يا فِجْلُ","حَمْراءُ يا تُفّاحَةُ","أحْمَرُ يا وَرْدُ","حَمْراءُ يا رُمّانَةُ","النِّهايَةُ"]},{"id":"23","t":"هذه أسرتي (مستوى ثالث)","lv":"مبتدئ","tp":"مفاهيم أساسية","p":["هَذِهِ أُسْرَتي (مستوى ثالث)","هَذا أنا، إِسْمي وَرْدُ","هَذِهِ هِيَ أُخْتي زَيْنُ","هَذا هُوَ أَخي صَخْرٌ","هَذِهِ هِيَ أُمّي ريمُ","هَذا هُوَ أَبي عُمَرُ","هَذا هُوَ جَدّي حَيْدَرُ","هَذِهِ هِيَ جَدَّتي مَيُّ","هَذِهِ أُسْرَتي","النِّهايَةُ"]},{"id":"26","t":"حفلة في الغابة","lv":"مبتدئ","tp":"مفاهيم أساسية","p":["حَفْلَةٌ في الغابَةِ","أَيْنَ ذَهَبَتْ جَميعُ حَيَواناتِ الغابَةِ؟","دُبٌّ بُنِّيٌّ قَرَعَ الطَّبْلَ. دُمْ دُمْ تَكْ تَكْ","قِطٌّ أَحْمَرُ عَزَفَ النّايَ. تُتُّ رُرُتُّ","نَمِرٌ أَصْفَرُ، صَرَخَ وَزَمْجَرَ. عَ عُ عِ عَ","قِرْدٌ أَبْيَضُ صَفَّقَ الصَّنْجَ. تِشْ تُشْ تِشْ تُشْ","رَقَصَ الفيْلُ وَهَزَّ الغابَةَ. دِجْ دُجْ دِجْ دُجْ","ضَحِكَ الأَسَدُ... مَلِكُ الغابَةِ: ما أَجْمَلَكَ يا حَفْلَ الغابَةِ!","النِّهاية"]}],"games":[{"id":"1","t":"تعرّف على المشاعر مع توتا","k":"إبداعية","img":"games/1.gif","u":"https://3asafeer.com/ar/play/1/تعرف-على-المشاعر-مع-توتا"},{"id":"2","t":"تعرّف على الأرقام مع توتا","k":"إبداعية","img":"games/2.gif","u":"https://3asafeer.com/ar/play/2/تعرف-على-الأرقام-مع-توتا"},{"id":"3","t":"أوراق عمل مطبوعة - ما قبل المدرسة","k":"إبداعية","img":"games/3.gif","u":"https://3asafeer.com/ar/play/3/أوراق-عمل-مطبوعة-ما-قبل-المدرسة"},{"id":"4","t":"لعبة تركيب القطع - عصافير","k":"إبداعية","img":"games/4.gif","u":"https://3asafeer.com/ar/play/4/لعبة-تركيب-القطع-عصافير"},{"id":"5","t":"لغز الكلمات المفقودة","k":"تصويب","img":"games/5.jpg","u":"https://3asafeer.com/ar/play/5/لغز-الكلمات-المفقودة"},{"id":"7","t":"اصنع دميتك","k":"إبداعية","img":"games/7.jpg","u":"https://3asafeer.com/ar/play/7/اصنع-دميتك"},{"id":"70","t":"معركة عصافير الأخيرة","k":"جماعية","img":"games/70.jpg","u":"https://3asafeer.com/ar/play/70/معركة-عصافير-الأخيرة"}],"videos":[{"y":"08kEKMojsyk","t":"أغنية أحرف الهجاء","a":"3+","img":"videos/08kEKMojsyk.jpg"},{"y":"pkZ6lGFA7IE","t":"أغنية أصوات الحيوانات","a":"3+","img":"videos/pkZ6lGFA7IE.jpg"},{"y":"NB1qLXLj6qk","t":"أغنية الألوان","a":"3+","img":"videos/NB1qLXLj6qk.jpg"},{"y":"3BgVsfRr9c4","t":"أغنية السعادة","a":"3+","img":"videos/3BgVsfRr9c4.jpg"},{"y":"WUVeoXRydDk","t":"أغنية أستطيع","a":"3+","img":"videos/WUVeoXRydDk.jpg"},{"y":"3P9gA1Jhvdc","t":"أغنية الرياضة","a":"3+","img":"videos/3P9gA1Jhvdc.jpg"},{"y":"HMDSSZ70o9Q","t":"أغنية حروف الجزم","a":"6+","img":"videos/HMDSSZ70o9Q.jpg"},{"y":"9sy1UVv7144","t":"أغنية حروف الجر","a":"6+","img":"videos/9sy1UVv7144.jpg"},{"y":"lmU51HmWzvI","t":"أغنية اللام الشمسية","a":"6+","img":"videos/lmU51HmWzvI.jpg"}]};
+const DATA={"books":[{"id":"2","t":"هيا نعدّ مع الديناصورات- أرْقامٌ هِنْديَّةٌ","lv":"مبتدئ","tp":"مفاهيم أساسية","p":["هَيَّا نَعُدُّ مَعَ الدَّيْنَاصُورَاتِ","واحِدٌ","اِثْنانِ","ثَلاثَةٌ","أَرْبَعَةٌ","خَمْسَةٌ","سِتَّةٌ","سَبْعَةٌ","ثَمانِيَةٌ","تِسْعَةٌ","عَشَرَةٌ"," واحِدٌ، اِثْنانِ، ثَلاثَةٌ، أَرْبَعَةٌ، خَمْسَةٌ، سِتَّةٌ، سَبْعَةٌ، ثَمانِيَةٌ، تِسْعَةٌ، عَشَرَةٌ... النِّهايَةُ"]},{"id":"4","t":"كِتاب الأضّداد - كُل شَيء و عكسه","lv":"مبتدئ","tp":"مفاهيم أساسية","p":["كِتَابُ الأَضّْدَادِ- كُلُّ شَيءٍ وَعَكْسُهُ","سَرِيْعٌ... بَطِيءٌ...","تَحْتَ... فَوْقَ...","نَظِيْفٌ... مُتَّسِخٌ…","كَبِيْرٌ... صَغِيْرٌ...","قَلِيْلٌ... كَثِيْرٌ...","فَارِغٌ... مُمْتَلِئٌ...","مُغَطَّى... مَكْشُوفٌ...","هُدُوءٌ... ضَجَّةٌ...","حَدِيْثٌ... قَدِيْمٌ...","قَرِيْبٌ... بَعِيْدٌ...","النِّهَايَةُ"]},{"id":"13","t":"كتاب الحيوانات","lv":"مبتدئ","tp":"مفاهيم أساسية","p":["كِتَابُ الْحَيَوَانَاتِ","قِطَّةٌ... هِرَّةٌ... ميااااو ميااااو","دَجَاجَةٌ... بك بك بكييك","بَقَرَةٌ... موووووو موووووو","كَلْبٌ... عو عو وووف وووف","عُصْفُورٌ... زيك زيك زيك","فِيْلٌ... إيرااااوورره إيرااااوورره","حِمَارٌ... إيييي آآآهههه ","خَرُوفٌ... باااااء باااااء","أَسَدٌ... واااعووو واااعووو","النِّهَايَةُ"]},{"id":"1","t":"فانيلّتي بيضاء","lv":"مبتدئ","tp":"مفاهيم أساسية","p":["فَانِيلَّتي بَيضاء","فَانِيلَّتي بَيضاء","جَوَارِبي حَمراء","قَميصي أصفَر","فُستاني أحْمَر","شَرائِطُ شَعْري صَفْراء","حِذائي أسوَد","أصفَر... أحمَر... أسوَد...","مِعطَفي أزرَق","وِشاحي أصفَر","قُبَّعَتي خَضراء","قَفَّازيَّ حَمْراوانِ","أخضَر... أصفَر... أزرَق... أحمَر... أسوَد...","النِّهَاية... إلى اللِقاء"]},{"id":"22","t":"يطفو ... يسير ... يطير","lv":"مبتدئ","tp":"مفاهيم أساسية","p":["يَطْفُو... يَسِيْرُ... يَطِيْرُ...","سَيَّارَةٌ... مَرْكَبَةٌ","دَرَّاجَةٌ هَوَائِيَّةٌ","دَرَّاجَةٌ نَارِيَّةٌ","جَرَّافَةٌ","شَاحِنَةٌ","بَاصٌ... حَافِلَةٌ","قِطَارٌ","عَرَبَةٌ","قَارِبٌ","سَفِيْنَةٌ","بَاخِرَةٌ","غَوَّاصَةٌ","طَائِرَةٌ","صَارُوخٌ فَضَائِيٌّ","مَكُّوْكٌ فَضَائِيٌّ","النِّهايَةُ"]},{"id":"31","t":"أَيْنَ عُمَرُ؟","lv":"مبتدئ","tp":"مفاهيم أساسية","p":["أينَ عُمَرُ؟","هَذا عُمَرُ","هَذِه ماما","أينَ عُمَرُ؟","عُمَرُ فَوْقَ الطاوِلَةِ","عُمَرُ تَحْتَ الكُرْسي","عُمَرُ خَلْفَ البابِ","عُمَرُ بِجانِب القِطِّ","عُمَرُ أمامَ التِلْفازِ","عُمَرُ في السَّريرِ","تُصْبِحُ عَلى خَيرٍ يا عُمَرُ","النِّهايَةُ"]},{"id":"38","t":"أحْمَرُ يا بِطّيخُ","lv":"مبتدئ","tp":"مفاهيم أساسية","p":["أحْمَرُ يا بِطّيخُ","أحْمَرُ يا بِطّيخُ","حَمْراءُ يا فَراوِلَةُ","أحْمَرُ يا كَرَزُ","حَمْراءُ يا طَماطِمُ","أحْمَرُ يا فِجْلُ","حَمْراءُ يا تُفّاحَةُ","أحْمَرُ يا وَرْدُ","حَمْراءُ يا رُمّانَةُ","النِّهايَةُ"]},{"id":"23","t":"هذه أسرتي (مستوى ثالث)","lv":"مبتدئ","tp":"مفاهيم أساسية","p":["هَذِهِ أُسْرَتي (مستوى ثالث)","هَذا أنا، إِسْمي وَرْدُ","هَذِهِ هِيَ أُخْتي زَيْنُ","هَذا هُوَ أَخي صَخْرٌ","هَذِهِ هِيَ أُمّي ريمُ","هَذا هُوَ أَبي عُمَرُ","هَذا هُوَ جَدّي حَيْدَرُ","هَذِهِ هِيَ جَدَّتي مَيُّ","هَذِهِ أُسْرَتي","النِّهايَةُ"]},{"id":"26","t":"حفلة في الغابة","lv":"مبتدئ","tp":"مفاهيم أساسية","p":["حَفْلَةٌ في الغابَةِ","أَيْنَ ذَهَبَتْ جَميعُ حَيَواناتِ الغابَةِ؟","دُبٌّ بُنِّيٌّ قَرَعَ الطَّبْلَ. دُمْ دُمْ تَكْ تَكْ","قِطٌّ أَحْمَرُ عَزَفَ النّايَ. تُتُّ رُرُتُّ","نَمِرٌ أَصْفَرُ، صَرَخَ وَزَمْجَرَ. عَ عُ عِ عَ","قِرْدٌ أَبْيَضُ صَفَّقَ الصَّنْجَ. تِشْ تُشْ تِشْ تُشْ","رَقَصَ الفيْلُ وَهَزَّ الغابَةَ. دِجْ دُجْ دِجْ دُجْ","ضَحِكَ الأَسَدُ... مَلِكُ الغابَةِ: ما أَجْمَلَكَ يا حَفْلَ الغابَةِ!","النِّهاية"]}],"games":[{"id":"1","t":"تعرّف على المشاعر مع توتا","k":"إبداعية","img":"games/1.gif","u":"https://3asafeer.com/ar/play/1/تعرف-على-المشاعر-مع-توتا"},{"id":"2","t":"تعرّف على الأرقام مع توتا","k":"إبداعية","img":"games/2.gif","u":"https://3asafeer.com/ar/play/2/تعرف-على-الأرقام-مع-توتا"},{"id":"3","t":"أوراق عمل مطبوعة - ما قبل المدرسة","k":"إبداعية","img":"games/3.gif","u":"https://3asafeer.com/ar/play/3/أوراق-عمل-مطبوعة-ما-قبل-المدرسة"},{"id":"4","t":"لعبة تركيب القطع","k":"إبداعية","img":"","u":"https://3asafeer.com/ar/play/4/لعبة-تركيب-القطع-عصافير"},{"id":"5","t":"لغز الكلمات المفقودة","k":"تصويب","img":"games/5.jpg","u":"https://3asafeer.com/ar/play/5/لغز-الكلمات-المفقودة"},{"id":"7","t":"اصنع دميتك","k":"إبداعية","img":"games/7.jpg","u":"https://3asafeer.com/ar/play/7/اصنع-دميتك"},{"id":"70","t":"المعركة الأخيرة","k":"جماعية","img":"","u":"https://3asafeer.com/ar/play/70/معركة-عصافير-الأخيرة"}],"videos":[{"y":"08kEKMojsyk","t":"أغنية أحرف الهجاء","a":"3+","img":"videos/08kEKMojsyk.jpg"},{"y":"pkZ6lGFA7IE","t":"أغنية أصوات الحيوانات","a":"3+","img":"videos/pkZ6lGFA7IE.jpg"},{"y":"NB1qLXLj6qk","t":"أغنية الألوان","a":"3+","img":"videos/NB1qLXLj6qk.jpg"},{"y":"3BgVsfRr9c4","t":"أغنية السعادة","a":"3+","img":"videos/3BgVsfRr9c4.jpg"},{"y":"WUVeoXRydDk","t":"أغنية أستطيع","a":"3+","img":"videos/WUVeoXRydDk.jpg"},{"y":"3P9gA1Jhvdc","t":"أغنية الرياضة","a":"3+","img":"videos/3P9gA1Jhvdc.jpg"},{"y":"HMDSSZ70o9Q","t":"أغنية حروف الجزم","a":"6+","img":"videos/HMDSSZ70o9Q.jpg"},{"y":"9sy1UVv7144","t":"أغنية حروف الجر","a":"6+","img":"videos/9sy1UVv7144.jpg"},{"y":"lmU51HmWzvI","t":"أغنية اللام الشمسية","a":"6+","img":"videos/lmU51HmWzvI.jpg"}]};
 const IC={
 read:'<path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2zM4 19V5M8 7h6"/>',
 play:'<rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 11v3M5.5 12.5h3M16 12h.01M18 13.5h.01"/>',
@@ -128,11 +123,11 @@ draw:'<path d="M12 3a9 9 0 0 0 0 18c1.5 0 2-1 2-2s-1-1.5-1-2.5 1-1.5 2-1.5h2a4 4
 const svg=(k,c='')=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ${c}>${IC[k]}</svg>`;
 const PLAY='<svg viewBox="0 0 24 24" width="20" height="20" fill="#fff"><path d="M8 5v14l11-7z"/></svg>';
 const SECT=[
- {k:'read',n:'اقرأ',d:'قصص مصوّرة مسموعة',c:'#5a9304',img:'img/blue-bird-read.webp',h:'اقرأ واستمع',p:'قصص مصوّرة متدرّجة بالصعوبة، تُقرأ لك بصوت راوٍ محترف بالعربية الفصحى. اضغط على أي قصة لتبدأ.'},
- {k:'play',n:'العب',d:'ألعاب تعليمية مجانية',c:'#e56407',img:'img/blue-bird-play.webp',h:'العب وتعلّم',p:'ألعاب تعليمية مجانية تقوّي الوعي الصوتي والمفردات والأرقام والمشاعر.'},
- {k:'watch',n:'شاهد',d:'أغانٍ وفيديوهات',c:'#8845d6',img:'img/hero-image.webp',h:'شاهد وغنِّ',p:'أغانٍ تعليمية ممتعة للحروف والألوان والقواعد. تفتح الفيديوهات على يوتيوب مباشرة.'},
- {k:'learn',n:'ادرس',d:'دروس كرتونية',c:'#0b7fab',img:'img/blue-bird-play.webp',h:'ادرس مع الكرتون',p:'أكثر من 500 درس كرتوني في القراءة والنحو والإملاء والبلاغة، من الروضة حتى الصف الثاني عشر.'},
- {k:'draw',n:'ارسم',d:'ارسم ولوّن',c:'#d23b6b',img:'img/blue-bird-paint.webp',h:'ارسم ولوّن',p:'استكشف المبدع الذي بداخلك: لوّن الصور أو ارسم رسوماتك الخاصة.'}];
+ {k:'read',n:'اقرأ',d:'قصص مصوّرة مسموعة',c:'#1f6f8b',img:'img/blue-bird-read.webp',h:'اقرأ واستمع',p:'قصص مصوّرة متدرّجة بالصعوبة، تُقرأ لك بصوت راوٍ محترف بالعربية الفصحى. اضغط على أي قصة لتبدأ.'},
+ {k:'play',n:'العب',d:'ألعاب تعليمية مجانية',c:'#111111',img:'img/blue-bird-play.webp',h:'العب وتعلّم',p:'ألعاب تعليمية مجانية تقوّي الوعي الصوتي والمفردات والأرقام والمشاعر.'},
+ {k:'watch',n:'شاهد',d:'أغانٍ وفيديوهات',c:'#2a86a6',img:'img/hero-image.webp',h:'شاهد وغنِّ',p:'أغانٍ تعليمية ممتعة للحروف والألوان والقواعد. تفتح الفيديوهات على يوتيوب مباشرة.'},
+ {k:'learn',n:'ادرس',d:'دروس كرتونية',c:'#0f3a4a',img:'img/blue-bird-play.webp',h:'ادرس مع الكرتون',p:'أكثر من 500 درس كرتوني في القراءة والنحو والإملاء والبلاغة، من الروضة حتى الصف الثاني عشر.'},
+ {k:'draw',n:'ارسم',d:'ارسم ولوّن',c:'#4a9bb5',img:'img/blue-bird-paint.webp',h:'ارسم ولوّن',p:'استكشف المبدع الذي بداخلك: لوّن الصور أو ارسم رسوماتك الخاصة.'}];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const $=s=>document.querySelector(s), app=$('#app');
 const yt=id=>'https://www.youtube.com/watch?v='+encodeURIComponent(id);
@@ -140,17 +135,17 @@ $('#nav').innerHTML=SECT.map(s=>`<a href="#${s.k}" data-k="${s.k}">${s.n}</a>`).
 $('#fnav').innerHTML=SECT.map(s=>`<li><a href="#${s.k}">${s.n}: ${s.d}</a></li>`).join('');
 const tabs=cur=>`<div class="tabs">${SECT.map(s=>`<a href="#${s.k}" ${s.k===cur?'aria-current="page"':''}>${svg(s.k)}${s.n}</a>`).join('')}</div>`;
 const hero=(s,home)=>`<section class="hero"><div class="wrap"><div>
- <h1>${home?'موارد عصافير المجانية لتعلّم العربية':esc(s.h)}</h1>
- <p>${home?'كل المحتوى المجاني من منصة عصافير في مكان واحد خفيف وسريع: قصص مسموعة، ألعاب، أغانٍ ودروس كرتونية، بدون تسجيل دخول.':esc(s.p)}</p>
+ <h1>${home?'عمر: تعلّم العربية بالقصص واللعب':esc(s.h)}</h1>
+ <p>${home?'قصص مسموعة، ألعاب، أغانٍ ودروس كرتونية في مكان واحد خفيف وسريع، مجانًا وبدون تسجيل دخول.':esc(s.p)}</p>
  ${home?'<div class="acts"><a class="btn dark" href="#read">ابدأ القراءة</a><a class="btn purple" href="#learn">تصفّح الدروس</a></div>':''}
- </div><img src="${home?'img/hero-image.webp':s.img}" alt="عصفور عصافير"></div></section>`;
+ </div><img class="${home?'mark':''}" src="${home?'img/omar-white.png':s.img}" alt=""></div></section>`;
 const bookCard=b=>`<a class="card" href="#book-${b.id}"><div class="th"><img loading="lazy" src="books/${b.id}/cover.webp" alt=""></div>
  <div class="bd"><h3>${esc(b.t)}</h3><div class="tags"><span class="tag">${esc(b.lv)}</span><span class="tag p">${esc(b.tp)}</span><span class="tag o">${b.p.length} صفحة</span></div></div></a>`;
 const vidCard=v=>`<a class="card" href="${yt(v.y)}" target="_blank" rel="noopener"><div class="th"><img loading="lazy" src="${esc(v.img)}" alt=""><span class="play">${PLAY}</span></div>
  <div class="bd"><h3>${esc(v.t)}</h3><div class="tags"><span class="tag p">${esc(v.a)}</span></div><div class="ext">يفتح على يوتيوب</div></div></a>`;
-const gameCard=g=>`<a class="card" href="${esc(g.u)}" target="_blank" rel="noopener"><div class="th"><img loading="lazy" src="${esc(g.img)}" alt=""></div>
- <div class="bd"><h3>${esc(g.t)}</h3><div class="tags"><span class="tag">مجاني</span><span class="tag o">${esc(g.k)}</span></div><div class="ext">تُلعب على موقع عصافير</div></div></a>`;
-const SKC=['#5a9304','#8845d6','#e56407','#0b7fab','#d23b6b','#6b7f0a','#a84a0c','#3d6503'];
+const gameCard=g=>`<a class="card" href="${esc(g.u)}" target="_blank" rel="noopener">${g.img?`<div class="th"><img loading="lazy" src="${esc(g.img)}" alt=""></div>`:`<div class="tile" style="background:linear-gradient(135deg,#1f6f8b,#0f3a4a)">${esc(g.t)}</div>`}
+ <div class="bd"><h3>${esc(g.t)}</h3><div class="tags"><span class="tag">مجاني</span><span class="tag o">${esc(g.k)}</span></div><div class="ext">تفتح في صفحة اللعبة</div></div></a>`;
+const SKC=['#1f6f8b','#111111','#2a86a6','#0f3a4a','#4a9bb5','#2b2b2b','#145467','#3c4a52'];
 const skc=s=>{let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))>>>0;return SKC[h%SKC.length]};
 const lesCard=l=>`<a class="card" href="${l.y?yt(l.y):'https://3asafeer.com/ar/lessons'}" target="_blank" rel="noopener"><div class="tile" style="background:${skc(l.s)}">${esc(l.s)}<span class="play">${PLAY}</span></div>
  <div class="bd"><h3>${esc(l.t)}</h3><div class="tags">${l.g.split(',').slice(0,3).map(g=>`<span class="tag">${esc(g.trim())}</span>`).join('')}</div></div></a>`;
@@ -168,11 +163,11 @@ function list(k){
  const s=SECT.find(x=>x.k===k);
  let body='';
  if(k==='read') body=`<div class="tools"><input id="q" type="search" placeholder="ابحث عن قصة"><select id="f"><option value="">كل المستويات</option>${[...new Set(DATA.books.map(b=>b.lv))].map(v=>`<option>${esc(v)}</option>`).join('')}</select></div><div class="grid" id="g"></div>`;
- if(k==='play') body=`<div class="note">الألعاب تفاعلية وتعمل من خوادم عصافير، لذلك تفتح على الموقع الأصلي.</div><div class="grid">${DATA.games.map(gameCard).join('')}</div>`;
+ if(k==='play') body=`<div class="note">الألعاب تفاعلية، وكل لعبة تفتح في صفحتها الخاصة.</div><div class="grid">${DATA.games.map(gameCard).join('')}</div>`;
  if(k==='watch') body=`<div class="grid">${DATA.videos.map(vidCard).join('')}</div>`;
  if(k==='learn') body=`<div class="tools"><input id="q" type="search" placeholder="ابحث عن درس"><select id="gr"><option value="">كل الصفوف</option>${['روضة 1','روضة 2','الصف الأول','الصف الثاني','الصف الثالث','الصف الرابع','الصف الخامس','الصف السادس','الصف السابع','الصف الثامن','الصف التاسع','الصف العاشر','الصف الحادي عشر','الصف الثاني عشر'].map(g=>`<option>${g}</option>`).join('')}</select><select id="sk"><option value="">كل المهارات</option></select></div>
   <p class="note" id="cnt">جارٍ تحميل الدروس…</p><div class="grid" id="g"></div><div class="more"><button class="btn green" id="mo" hidden>عرض المزيد</button></div>`;
- if(k==='draw') body=`<div class="grid"><a class="card" href="https://3asafeer.com/ar/draw_and_paint" target="_blank" rel="noopener"><div class="th" style="background:#fdf1e6"><img src="img/blue-bird-paint.webp" alt="" style="object-fit:contain"></div><div class="bd"><h3>افتح لوحة الرسم والتلوين</h3><div class="ext">تعمل على موقع عصافير لأنها تحتاج محرّك رسم تفاعلي</div></div></a></div>`;
+ if(k==='draw') body=`<div class="grid"><a class="card" href="https://3asafeer.com/ar/draw_and_paint" target="_blank" rel="noopener"><div class="th" style="background:#fdf1e6"><img src="img/blue-bird-paint.webp" alt="" style="object-fit:contain"></div><div class="bd"><h3>افتح لوحة الرسم والتلوين</h3><div class="ext">تفتح لوحة الرسم التفاعلية في صفحة جديدة</div></div></a></div>`;
  app.innerHTML=hero(s)+`<section class="band"><div class="wrap"><h2 class="sec-t">موارد تعليمية مجانيّة</h2>${tabs(k)}${body}</div></section>`;
  if(k==='read'){const r=()=>{const q=$('#q').value.trim(),f=$('#f').value;const L=DATA.books.filter(b=>(!f||b.lv===f)&&(!q||b.t.includes(q)));$('#g').innerHTML=L.length?L.map(bookCard).join(''):'<p class="empty">لا توجد قصص مطابقة</p>'};$('#q').oninput=r;$('#f').onchange=r;r()}
  if(k==='learn') learn();
