@@ -2,265 +2,195 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>عمر | تعلّم العربية</title>
-<link rel="icon" href="img/icon.png"><link rel="apple-touch-icon" href="img/icon.png"><meta name="theme-color" content="#1f213f">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>عمر | قصص مسموعة للأطفال</title>
+<link rel="icon" href="img/icon.png"><link rel="apple-touch-icon" href="img/icon.png"><meta name="theme-color" content="#7D2AE8">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;600;700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE: warm, bookish, made for kids and parents
-   IDEA: a children's book shop window, after the Story Spark layout the owner chose
-   PICTURE: the mascot in a curved indigo panel with real book covers fanned behind it
-   COLOUR and TYPE: navy #1f213f, indigo #5154a1, violet #6759d7, blue-to-pink pills, light #f4f4f4; Hacen Algeria
-   LAYOUT: white hero, navy band with tabs and tall coloured cards, wave, product grid, carousel, FAQ, gradient CTA, navy footer */
-@font-face{font-family:"HA Hd";src:url(fonts/HacenAlgeriaHd.woff2) format("woff2");font-display:swap}
-@font-face{font-family:"HA";src:url(fonts/HacenAlgeria.woff2) format("woff2");font-display:swap}
-:root{color-scheme:light dark;
---bg:light-dark(#fff,#12132a);--soft:light-dark(#f4f4f4,#181a36);--card:light-dark(#fff,#1f2142);--ink:light-dark(#1a1a1a,#eef0ff);--mute:light-dark(#555,#a9acd6);--line:light-dark(#e3e1dc,#2c2f5a);
---navy:#1f213f;--indigo:#5154a1;--violet:#6759d7;--nav:light-dark(#5056a5,#b9bcff);--grad:linear-gradient(90deg,#6EA8FF,#D766FF);--star:#fbc726}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+/* VOICE: friendly app for kids and parents
+   IDEA: the owner's "نبض" Wellness Card app shell, with stories as the products
+   PICTURE: a fanned stack of the best story covers in the first card
+   COLOUR and TYPE: purple #7D2AE8, teal #00C4CC, teal-to-purple gradient, lavender #F1ECFD; Alexandria + Tajawal
+   LAYOUT: right sidebar on desktop, top bar, offers ticker, cards; bottom tab bar on phone */
+:root{--bg:#fff;--card:#fff;--ink:#0E1318;--mute:#5E6670;--line:#E6E3EE;--pur:#7D2AE8;--pur2:#8B3DFF;--teal:#00C4CC;--pink:#C2337A;--sky:#F1ECFD;
+--grad:linear-gradient(135deg,#00C4CC,#7D2AE8);--r:18px;--sh:0 1px 2px rgba(30,20,60,.04),0 8px 24px rgba(60,30,120,.07);--sw:272px}
+html[data-dark]{--bg:#0f0b1a;--card:#1a1428;--ink:#f1ecfd;--mute:#a9a1bd;--line:#2c2440;--sky:#241a3a;--sh:0 8px 24px #0006}
 *{box-sizing:border-box;min-width:0}html{overflow-x:clip}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "HA",Tahoma,sans-serif;overflow-x:clip}
-h1,h2,h3,.hd{font-family:"HA Hd","HA",Tahoma,sans-serif;font-weight:400;line-height:1.15;margin:0;text-wrap:balance}
-a{color:inherit;text-decoration:none}button,input,select{font:inherit;color:inherit}
-.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
-a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #8d7bff;outline-offset:3px}
-/* header */
-header.top{background:var(--bg);position:sticky;top:0;z-index:20;box-shadow:0 1px 0 var(--line)}
-.top .wrap{display:flex;align-items:center;gap:28px;height:68px}
-.logo{display:flex;align-items:center;gap:10px;font-family:"HA Hd";font-size:26px;color:var(--navy)}
-:root[data-theme=dark] .logo,.logo{color:light-dark(#1f213f,#fff)}
-.logo img{height:26px;display:block}
-.logo .lw{display:none}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .logo .ln{display:none}:root:not([data-theme=light]) .logo .lw{display:block}}
-:root[data-theme=dark] .logo .ln{display:none}:root[data-theme=dark] .logo .lw{display:block}
-nav.main{display:flex;gap:6px;flex:1;overflow-x:auto;scrollbar-width:none}
-nav.main a{padding:8px 12px;color:var(--nav);font-family:"HA Hd";font-size:17px;white-space:nowrap;border-bottom:3px solid transparent}
-nav.main a[aria-current]{border-color:currentColor}
-.pillbtn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:10px 28px;border-radius:999px;border:0;cursor:pointer;
- font-family:"HA Hd";font-size:17px;color:#fff;background:var(--grad);box-shadow:0 10px 24px #9a6bff40;transition:transform .15s}
-.pillbtn:hover{transform:translateY(-2px)}.pillbtn svg{width:18px;height:18px}
-.pillbtn.w{background:#fff;color:var(--navy);box-shadow:none}
-.top .pillbtn{min-height:42px;padding:6px 20px;font-size:15px}
-/* hero */
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px;align-items:center;padding-block:clamp(24px,4vw,48px)}
-.spark{width:52px;height:52px;border-radius:50%;background:linear-gradient(180deg,#63A6FF,#EA66FF);display:grid;place-items:center;color:#fff;box-shadow:0 8px 22px #b36bff55;margin-bottom:18px}
-.spark svg{width:24px;height:24px}
-.hero h1{font-size:clamp(34px,4.6vw,52px);color:light-dark(#2e2e2e,#fff)}
-.hero p{max-width:46ch;margin:16px 0 24px;color:var(--mute)}
-.trust{display:flex;align-items:center;gap:8px;font-size:14px;margin-top:14px;font-family:"HA Hd"}.trust i{color:var(--star);font-style:normal}
-.panel{position:relative;height:clamp(300px,38vw,440px);border-radius:0 40px 40px 0;border-start-start-radius:220px 100%;border-end-start-radius:120px 60%;
- background:linear-gradient(180deg,#5154a1,#1e1f3b);overflow:hidden}
-.panel .bk{position:absolute;width:38%;aspect-ratio:3/2;border-radius:10px;object-fit:cover;box-shadow:0 18px 30px #0008;border:4px solid #fff}
-.panel .b1{inset-block-start:12%;inset-inline-end:8%;transform:rotate(8deg)}
-.panel .b2{inset-block-end:10%;inset-inline-end:14%;transform:rotate(-6deg)}
-.panel .b3{inset-block-start:16%;inset-inline-start:4%;transform:rotate(-10deg);width:30%}
-.panel .bird{position:absolute;inset-inline-start:22%;bottom:-2%;height:92%;filter:drop-shadow(0 18px 24px #0007)}
-/* navy band */
-.band-n{background:var(--navy);color:#fff;position:relative;padding:28px 0 90px}
-.btabs{display:flex;gap:28px;margin-bottom:24px;overflow-x:auto;scrollbar-width:none}
-.btabs button{background:none;border:0;padding:6px 0;color:#fff;opacity:.75;font-family:"HA Hd";font-size:22px;cursor:pointer;border-bottom:3px solid transparent;white-space:nowrap;min-height:44px}
-.btabs button[aria-selected=true]{opacity:1;border-color:#fff}
-.rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;scrollbar-width:none}
-.cc{flex:0 0 min(70%,210px);scroll-snap-align:start;border-radius:10px;overflow:hidden;display:flex;flex-direction:column;height:260px;transition:transform .15s}
-.cc:hover{transform:translateY(-4px)}
-.cc h3{font-size:19px;text-align:center;padding:16px 10px 10px;color:#fff;min-height:3.3em;display:grid;place-items:center}
-.cc .im{flex:1;display:grid;place-items:center;padding:0 14px 16px}
-.cc img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:6px;box-shadow:0 12px 20px #0006;transform:rotate(-3deg)}
-.cc:nth-child(even) img{transform:rotate(3deg)}
-.cc.dk h3{color:#1a1a1a}
-.wave{position:absolute;inset-inline:0;bottom:-1px;width:100%;height:60px;display:block;color:var(--soft)}
-/* soft sections */
-.soft{background:var(--soft)}.sec{padding:clamp(40px,6vw,80px) 0}
-.sec-t{font-size:clamp(30px,4vw,46px);margin-bottom:28px;color:light-dark(#2e2e2e,#fff)}
-.sec-t.c{text-align:center}
-.make{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:stretch}
-.make .big{border-radius:12px;overflow:hidden;background:linear-gradient(180deg,#5154a1,#1e1f3b);display:grid;place-items:center;min-height:320px}
-.make .big img{width:78%;max-height:420px;object-fit:contain}
-.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
-.pc{display:flex;flex-direction:column;gap:8px}
-.pc .im{background:#dddad4;border-radius:8px;overflow:hidden;aspect-ratio:3/2}
-.pc img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}.pc:hover img{transform:scale(1.04)}
-.pc .row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 10px;font-size:15px}.pc b{font-family:"HA Hd";font-weight:400;font-size:17px}
-.pc .m{color:var(--mute);white-space:nowrap}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:26px}
-/* carousel */
-.ch{display:flex;justify-content:center;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:24px}.ch .sec-t{margin:0}
-.arr{display:flex;gap:8px}.arr button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);cursor:pointer;display:grid;place-items:center}
-.vrail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:6px}
-.vc{flex:0 0 min(82%,340px);scroll-snap-align:start;border-radius:12px;overflow:hidden;position:relative;aspect-ratio:4/3;background:#222}
-.vc img{width:100%;height:100%;object-fit:cover}
-.vc::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,#000c)}
-.vc .pl{position:absolute;inset:0;display:grid;place-items:center;z-index:1}.vc .pl i{width:60px;height:60px;border-radius:50%;background:#fffe;display:grid;place-items:center}
-.vc h3{position:absolute;z-index:1;inset-inline:16px;bottom:16px;color:#fff;font-size:20px}
-/* faq */
-.faq{max-width:900px;margin:0 auto}
-.faq details{border-bottom:1px solid var(--line)}.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:14px;padding:18px 0;font-family:"HA Hd";font-size:18px}
-.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"⌄";transition:transform .2s}.faq details[open] summary::after{transform:rotate(180deg)}
-.faq p{margin:0 0 18px;color:var(--mute)}
-/* cta */
-.cta{background:linear-gradient(180deg,#5154a1,#1e1f3b);color:#fff;text-align:center}
-.cta .spark{margin:0 auto 18px}.cta h2{font-size:clamp(30px,4vw,46px)}.cta p{opacity:.85;margin:12px 0 26px}
-.cta .acts{display:flex;justify-content:center;gap:14px;flex-wrap:wrap}
-footer{background:var(--navy);color:#dfe1ff;padding:48px 0 24px;font-size:15px}
-footer .cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px}
-footer h3{color:#fff;font-size:18px;margin-bottom:12px}footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}footer a:hover{color:#fff;text-decoration:underline}
-footer .bot{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;border-top:1px solid #ffffff22;margin-top:34px;padding-top:20px}
-footer .bot img{height:26px}footer .sign{height:44px;opacity:.85}
-/* list pages */
-.phead{background:var(--navy);color:#fff;position:relative;padding:34px 0 80px}
-.phead .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center}
-.phead h1{font-size:clamp(32px,4.5vw,48px)}.phead p{opacity:.85;max-width:60ch;margin:10px 0 0}
-.phead img{height:170px}
-.ptabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}
-.ptabs a{min-height:44px;display:inline-flex;align-items:center;padding:6px 20px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-family:"HA Hd";font-size:16px}
-.ptabs a[aria-current]{background:var(--grad);color:#fff;border-color:transparent}
-.tools{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:24px}
-.tools input,.tools select{min-height:52px;border:1px solid var(--line);border-radius:999px;background:var(--card);padding:0 20px;font-size:16px}
-.tools input{flex:1 1 260px}.tools select{flex:0 1 220px}
-.tile{aspect-ratio:3/2;border-radius:8px;display:grid;place-items:center;color:#fff;font-family:"HA Hd";font-size:22px;padding:16px;text-align:center;position:relative;overflow:hidden}
-.tile .om{position:absolute;bottom:12px;inset-inline-end:14px;height:18px;opacity:.9}
-.tile .pp{position:absolute;bottom:10px;inset-inline-start:10px;width:40px;height:40px;border-radius:50%;background:#fffe;display:grid;place-items:center}
-.note{background:var(--card);border-radius:12px;padding:14px 18px;font-size:15px;color:var(--mute);margin-bottom:22px}
-.more{display:flex;justify-content:center;margin-top:30px}.empty{text-align:center;padding:40px;color:var(--mute)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Tajawal","Segoe UI",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3,b,.hd{font-family:"Alexandria","Tajawal",sans-serif;font-weight:700;line-height:1.3;margin:0}
+a{color:inherit;text-decoration:none}button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+/* sidebar */
+.side{position:fixed;inset-block:0;inset-inline-start:0;width:var(--sw);background:var(--bg);border-inline-end:1px solid var(--line);padding:18px 16px;display:flex;flex-direction:column;gap:12px;overflow-y:auto;z-index:30}
+.side .lg{display:block;padding:4px 8px 8px}.side .lg img{height:74px}
+.srch{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:12px;padding:0 12px;background:var(--card);min-height:44px}
+.srch input{border:0;background:none;outline:0;flex:1;font-size:15px;min-height:42px}
+.grp{font-size:13px;color:var(--mute);padding:10px 10px 2px;font-weight:700}
+.nv{display:flex;align-items:center;gap:12px;padding:9px 10px;border-radius:12px;font-family:"Alexandria";font-weight:600;font-size:15px}
+.nv:hover{background:var(--sky)}.nv[aria-current]{background:var(--sky);color:var(--pur)}
+.nv i{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;font-style:normal;font-size:16px;flex:none}
+.nv span{flex:1}.nv small{color:var(--mute);font-size:12px}
+.moon{margin-top:auto;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);cursor:pointer;display:grid;place-items:center}
+/* main */
+.main{margin-inline-start:var(--sw);min-height:100vh;padding-bottom:40px}
+.tb{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);display:flex;align-items:center;gap:12px;padding:12px 22px}
+.tb h1{font-size:20px;color:var(--pur);flex:1}.tb .srch{flex:0 1 380px}
+.tb .lgm{display:none}.ib{width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);display:grid;place-items:center;cursor:pointer}
+.tick{background:var(--grad);color:#fff;overflow:hidden;white-space:nowrap;display:flex;align-items:center;font-family:"Alexandria";font-weight:600;font-size:14px}
+.tick b{background:#5b2283;padding:8px 14px;flex:none;font-size:14px;position:relative;z-index:1}.tick .tr span{flex:none}
+.tick .tr{display:inline-flex;flex:none;gap:48px;padding:8px 24px;animation:tk 28s linear infinite}
+@keyframes tk{to{transform:translateX(50%)}}
+.pg{padding:18px 22px;max-width:1180px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh);padding:18px;margin-bottom:22px}
+.hrow{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px}
+.hrow h2{font-size:22px}.hrow a{color:var(--pur);font-family:"Alexandria";font-weight:600;font-size:14px}
+/* fan */
+.fan{position:relative;height:300px;display:flex;justify-content:center;align-items:center;cursor:pointer}
+.fan img{position:absolute;width:min(56%,380px);aspect-ratio:640/420;border-radius:16px;box-shadow:0 18px 40px #3c1e7840;transition:transform .5s,opacity .5s,z-index .5s}
+.fan .p0{z-index:3;transform:none}.fan .p1{z-index:2;transform:translateX(-34%) scale(.82) rotate(-4deg);opacity:.85}.fan .p2{z-index:2;transform:translateX(34%) scale(.82) rotate(4deg);opacity:.85}
+.fan .px{z-index:1;opacity:0;transform:scale(.7)}
+.dots{display:flex;justify-content:center;gap:6px;margin-top:10px}.dots i{width:8px;height:8px;border-radius:9px;background:var(--line)}.dots i.on{width:22px;background:var(--pur)}
+/* tiles */
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:22px}
+.tile{border-radius:var(--r);overflow:hidden;background:var(--card);border:1px solid var(--line);box-shadow:var(--sh)}
+.tile img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}.tile b{display:block;text-align:center;padding:10px;font-size:16px}
+/* product cards */
+.rail{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 10px;scrollbar-width:none}
+.pc{flex:0 0 200px;scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh);overflow:hidden;display:flex;flex-direction:column}
+.pc .im{position:relative;background:var(--sky)}.pc .im img{width:100%;aspect-ratio:640/420;object-fit:cover;display:block}
+.bdg{position:absolute;top:8px;inset-inline-start:8px;background:var(--pur);color:#fff;border-radius:10px;padding:3px 8px;text-align:center;font-family:"Alexandria";font-weight:800;font-size:18px;line-height:1.1}
+.bdg small{display:block;font-size:10px;font-weight:600}
+.pc .bd{padding:10px 12px;flex:1}.pc h3{font-size:15px;margin-bottom:4px}.pc .m{color:var(--mute);font-size:13px}
+.strip{background:#FFF4DC;color:#8a5a00;font-family:"Alexandria";font-weight:700;font-size:13px;padding:8px 12px;display:flex;justify-content:space-between;align-items:center}
+html[data-dark] .strip{background:#3a2c10;color:#ffd98a}
+.heart{position:absolute;top:8px;inset-inline-end:8px;width:34px;height:34px;border-radius:50%;border:0;background:#fffe;cursor:pointer;display:grid;place-items:center;font-size:16px;color:#bbb}
+.heart.on{color:var(--pink)}
+/* list cards */
+.lc2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.lc{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-inline-start:5px solid var(--c,var(--pur));border-radius:16px;padding:12px;box-shadow:var(--sh)}
+.lc img{width:96px;aspect-ratio:640/420;object-fit:cover;border-radius:10px;flex:none}
+.lc h3{font-size:16px}.lc .t{color:var(--mute);font-size:13px}.lc p{margin:4px 0 0;font-size:14px;color:var(--c,var(--pur));font-weight:700;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+/* quick actions */
+.qa{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:22px}
+.qa a,.qa button{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh);padding:16px 8px;display:flex;flex-direction:column;align-items:center;gap:8px;font-family:"Alexandria";font-weight:600;font-size:14px;cursor:pointer;text-align:center}
+.qa i{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;font-style:normal;font-size:24px}
+.promo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.pr{background:linear-gradient(135deg,#8B3DFF,#5b2283);color:#fff;border-radius:var(--r);padding:18px;box-shadow:var(--sh)}
+.pr b{font-size:17px;display:block;margin-bottom:6px}.pr p{margin:0;opacity:.95;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px}.grid .pc{flex:auto}
+.empty{text-align:center;color:var(--mute);padding:40px}
 /* reader */
-.reader{background:var(--navy);color:#fff;min-height:calc(100vh - 68px);display:flex;flex-direction:column}
-.reader .bar{display:flex;align-items:center;gap:12px;padding:12px max(4vw,16px)}.reader .bar h2{font-size:20px;flex:1}
-.rbtn{width:48px;height:48px;border-radius:50%;border:0;background:#ffffff1f;color:#fff;display:grid;place-items:center;cursor:pointer;flex:none}.rbtn svg{width:24px;height:24px}
+.reader{background:#14092a;color:#fff;min-height:100vh;display:flex;flex-direction:column}
+.reader .bar{display:flex;align-items:center;gap:12px;padding:12px 18px}.reader .bar h2{font-size:18px;flex:1}
+.rb{width:48px;height:48px;border-radius:50%;border:0;background:#ffffff1f;color:#fff;display:grid;place-items:center;cursor:pointer;flex:none;font-size:20px}
 .prog{height:6px;background:#ffffff1f}.prog i{display:block;height:100%;background:var(--grad);transition:width .3s}
-.stage{flex:1;display:grid;place-items:center;padding:16px max(4vw,16px)}
-.page{width:min(100%,980px);background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 20px 40px #0006}.page img{width:100%;display:block}
-.page .txt{color:#1a1a1a;font-family:"HA Hd";font-size:clamp(22px,3vw,32px);text-align:center;padding:14px 18px;min-height:2.2em}
-.ctrl{display:flex;justify-content:center;align-items:center;gap:16px;padding:14px 16px 24px;flex-wrap:wrap}.ctrl .num{min-width:80px;text-align:center;font-size:16px;opacity:.8}
-.auto{display:flex;align-items:center;gap:8px;font-size:15px}.auto input{width:22px;height:22px;accent-color:#8d7bff}
-@media(max-width:860px){.hero .wrap,.make{grid-template-columns:1fr}.panel{border-radius:24px;order:-1}footer .cols{grid-template-columns:repeat(2,minmax(0,1fr))}.phead img{height:110px}}
-@media(max-width:600px){.top .pillbtn{display:none}.top .wrap{height:auto;flex-wrap:wrap;padding-block:10px;gap:6px 14px}nav.main{order:3;flex-basis:100%}
- .g2{gap:14px}.make .big{min-height:0;height:230px}.make .big img{height:92%;width:auto}.pc b{font-size:15px}.phead .wrap{grid-template-columns:1fr}.phead img{display:none}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.stage{flex:1;display:grid;place-items:center;padding:14px}
+.page{width:min(100%,960px);background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 20px 40px #0008}.page img{width:100%;display:block}
+.page .txt{color:#0E1318;font-family:"Alexandria";font-weight:700;font-size:clamp(20px,3vw,30px);text-align:center;padding:12px 16px;min-height:2.2em}
+.ctrl{display:flex;justify-content:center;align-items:center;gap:14px;padding:12px 16px 26px;flex-wrap:wrap}.num{min-width:70px;text-align:center;opacity:.85}
+.play{min-height:50px;padding:0 26px;border-radius:999px;border:0;background:var(--grad);color:#fff;font-family:"Alexandria";font-weight:700;cursor:pointer}
+.auto{display:flex;align-items:center;gap:8px;font-size:14px}.auto input{width:22px;height:22px;accent-color:var(--teal)}
+/* phone */
+.tabs{display:none}
+@media(max-width:900px){
+ .side{display:none}.main{margin:0;padding-bottom:90px}.tb .lgm{display:block}.tb .lgm img{height:40px}.tb h1{display:none}.tb .srch{flex:1}
+ .pg{padding:14px}.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.lc2,.promo{grid-template-columns:1fr}.qa{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .fan{height:220px}.fan img{width:72%}
+ .tabs{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;inset-inline:0;bottom:0;z-index:40;background:var(--card);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
+ .tabs a,.tabs button{display:flex;flex-direction:column;align-items:center;gap:2px;font-size:12px;font-family:"Alexandria";font-weight:600;color:var(--mute);background:none;border:0;cursor:pointer;min-height:48px;justify-content:center}
+ .tabs [aria-current]{color:var(--pur)}.tabs .ctr i{width:58px;height:58px;margin-top:-30px;border-radius:50%;background:var(--grad);color:#fff;display:grid;place-items:center;font-style:normal;font-size:24px;box-shadow:0 8px 20px #7d2ae866;border:4px solid var(--card)}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
 </head>
 <body>
-<header class="top"><div class="wrap">
- <a class="logo" href="#" aria-label="عمر، الرئيسية"><img class="ln" src="img/om-navy.png" alt=""><img class="lw" src="img/om-white.png" alt=""><span>عمر</span></a>
- <nav class="main" id="nav"></nav>
- <a class="pillbtn" href="#read">ابدأ القراءة</a>
-</div></header>
-<main id="app"></main>
-<footer><div class="wrap">
- <div class="cols">
-  <div><h3>اقرأ وشاهد</h3><ul><li><a href="#read">القصص المسموعة</a></li><li><a href="#watch">الأغاني</a></li><li><a href="#learn">الدروس الكرتونية</a></li></ul></div>
-  <div><h3>العب وارسم</h3><ul><li><a href="#play">الألعاب التعليمية</a></li><li><a href="#draw">ارسم ولوّن</a></li></ul></div>
-  <div><h3>للأسر</h3><ul><li><a href="#faq">الأسئلة الشائعة</a></li><li><a href="#learn">الدروس حسب الصف</a></li></ul></div>
-  <div><h3>عمر</h3><p style="margin:0">منصة خفيفة لتعلّم العربية بالقصص واللعب.</p><img class="sign" src="img/sign-white.png" alt=""></div>
- </div>
- <div class="bot"><img src="img/om-white.png" alt="عمر"><span>© 2026 عمر. جميع الحقوق محفوظة</span></div>
-</div></footer>
+<aside class="side">
+ <a class="lg" href="#"><img src="img/omar-grad.png" alt="عمر"></a>
+ <label class="srch">🔍<input id="q1" type="search" placeholder="ابحث في القصص"></label>
+ <nav id="sn"></nav>
+ <button class="moon" id="dm1" aria-label="الوضع الليلي">🌙</button>
+</aside>
+<div class="main">
+ <div class="tb"><a class="lgm" href="#"><img src="img/omar-grad.png" alt="عمر"></a><h1 id="ttl">الرئيسية</h1>
+  <label class="srch">🔍<input id="q2" type="search" placeholder="ابحث عن قصة…"></label><button class="ib" id="dm2" aria-label="الوضع الليلي">🌙</button></div>
+ <div class="tick"><b>جديد</b><div class="tr" id="tk"></div></div>
+ <main class="pg" id="app"></main>
+</div>
+<nav class="tabs" id="tabs"></nav>
 <script>
 {
-const DATA={"books":[{"id":"2","t":"هيا نعدّ مع الديناصورات- أرْقامٌ هِنْديَّةٌ","lv":"مبتدئ","tp":"مفاهيم أساسية","p":["هَيَّا نَعُدُّ مَعَ الدَّيْنَاصُورَاتِ","واحِدٌ","اِثْنانِ","ثَلاثَةٌ","أَرْبَعَةٌ","خَمْسَةٌ","سِتَّةٌ","سَبْعَةٌ","ثَمانِيَةٌ","تِسْعَةٌ","عَشَرَةٌ"," واحِدٌ، اِثْنانِ، ثَلاثَةٌ، أَرْبَعَةٌ، خَمْسَةٌ، سِتَّةٌ، سَبْعَةٌ، ثَمانِيَةٌ، تِسْعَةٌ، عَشَرَةٌ... النِّهايَةُ"]},{"id":"4","t":"كِتاب الأضّداد - كُل شَيء و عكسه","lv":"مبتدئ","tp":"مفاهيم أساسية","p":["كِتَابُ الأَضّْدَادِ- كُلُّ شَيءٍ وَعَكْسُهُ","سَرِيْعٌ... بَطِيءٌ...","تَحْتَ... فَوْقَ...","نَظِيْفٌ... مُتَّسِخٌ…","كَبِيْرٌ... صَغِيْرٌ...","قَلِيْلٌ... كَثِيْرٌ...","فَارِغٌ... مُمْتَلِئٌ...","مُغَطَّى... مَكْشُوفٌ...","هُدُوءٌ... ضَجَّةٌ...","حَدِيْثٌ... قَدِيْمٌ...","قَرِيْبٌ... بَعِيْدٌ...","النِّهَايَةُ"]},{"id":"13","t":"كتاب الحيوانات","lv":"مبتدئ","tp":"مفاهيم أساسية","p":["كِتَابُ الْحَيَوَانَاتِ","قِطَّةٌ... هِرَّةٌ... ميااااو ميااااو","دَجَاجَةٌ... بك بك بكييك","بَقَرَةٌ... موووووو موووووو","كَلْبٌ... عو عو وووف وووف","عُصْفُورٌ... زيك زيك زيك","فِيْلٌ... إيرااااوورره إيرااااوورره","حِمَارٌ... إيييي آآآهههه ","خَرُوفٌ... باااااء باااااء","أَسَدٌ... واااعووو واااعووو","النِّهَايَةُ"]},{"id":"1","t":"فانيلّتي بيضاء","lv":"مبتدئ","tp":"مفاهيم أساسية","p":["فَانِيلَّتي بَيضاء","فَانِيلَّتي بَيضاء","جَوَارِبي حَمراء","قَميصي أصفَر","فُستاني أحْمَر","شَرائِطُ شَعْري صَفْراء","حِذائي أسوَد","أصفَر... أحمَر... أسوَد...","مِعطَفي أزرَق","وِشاحي أصفَر","قُبَّعَتي خَضراء","قَفَّازيَّ حَمْراوانِ","أخضَر... أصفَر... أزرَق... أحمَر... أسوَد...","النِّهَاية... إلى اللِقاء"]},{"id":"22","t":"يطفو ... يسير ... يطير","lv":"مبتدئ","tp":"مفاهيم أساسية","p":["يَطْفُو... يَسِيْرُ... يَطِيْرُ...","سَيَّارَةٌ... مَرْكَبَةٌ","دَرَّاجَةٌ هَوَائِيَّةٌ","دَرَّاجَةٌ نَارِيَّةٌ","جَرَّافَةٌ","شَاحِنَةٌ","بَاصٌ... حَافِلَةٌ","قِطَارٌ","عَرَبَةٌ","قَارِبٌ","سَفِيْنَةٌ","بَاخِرَةٌ","غَوَّاصَةٌ","طَائِرَةٌ","صَارُوخٌ فَضَائِيٌّ","مَكُّوْكٌ فَضَائِيٌّ","النِّهايَةُ"]},{"id":"31","t":"أَيْنَ عُمَرُ؟","lv":"مبتدئ","tp":"مفاهيم أساسية","p":["أينَ عُمَرُ؟","هَذا عُمَرُ","هَذِه ماما","أينَ عُمَرُ؟","عُمَرُ فَوْقَ الطاوِلَةِ","عُمَرُ تَحْتَ الكُرْسي","عُمَرُ خَلْفَ البابِ","عُمَرُ بِجانِب القِطِّ","عُمَرُ أمامَ التِلْفازِ","عُمَرُ في السَّريرِ","تُصْبِحُ عَلى خَيرٍ يا عُمَرُ","النِّهايَةُ"]},{"id":"38","t":"أحْمَرُ يا بِطّيخُ","lv":"مبتدئ","tp":"مفاهيم أساسية","p":["أحْمَرُ يا بِطّيخُ","أحْمَرُ يا بِطّيخُ","حَمْراءُ يا فَراوِلَةُ","أحْمَرُ يا كَرَزُ","حَمْراءُ يا طَماطِمُ","أحْمَرُ يا فِجْلُ","حَمْراءُ يا تُفّاحَةُ","أحْمَرُ يا وَرْدُ","حَمْراءُ يا رُمّانَةُ","النِّهايَةُ"]},{"id":"23","t":"هذه أسرتي (مستوى ثالث)","lv":"مبتدئ","tp":"مفاهيم أساسية","p":["هَذِهِ أُسْرَتي (مستوى ثالث)","هَذا أنا، إِسْمي وَرْدُ","هَذِهِ هِيَ أُخْتي زَيْنُ","هَذا هُوَ أَخي صَخْرٌ","هَذِهِ هِيَ أُمّي ريمُ","هَذا هُوَ أَبي عُمَرُ","هَذا هُوَ جَدّي حَيْدَرُ","هَذِهِ هِيَ جَدَّتي مَيُّ","هَذِهِ أُسْرَتي","النِّهايَةُ"]},{"id":"26","t":"حفلة في الغابة","lv":"مبتدئ","tp":"مفاهيم أساسية","p":["حَفْلَةٌ في الغابَةِ","أَيْنَ ذَهَبَتْ جَميعُ حَيَواناتِ الغابَةِ؟","دُبٌّ بُنِّيٌّ قَرَعَ الطَّبْلَ. دُمْ دُمْ تَكْ تَكْ","قِطٌّ أَحْمَرُ عَزَفَ النّايَ. تُتُّ رُرُتُّ","نَمِرٌ أَصْفَرُ، صَرَخَ وَزَمْجَرَ. عَ عُ عِ عَ","قِرْدٌ أَبْيَضُ صَفَّقَ الصَّنْجَ. تِشْ تُشْ تِشْ تُشْ","رَقَصَ الفيْلُ وَهَزَّ الغابَةَ. دِجْ دُجْ دِجْ دُجْ","ضَحِكَ الأَسَدُ... مَلِكُ الغابَةِ: ما أَجْمَلَكَ يا حَفْلَ الغابَةِ!","النِّهاية"]}],"games":[{"id":"1","t":"تعرّف على المشاعر مع توتا","k":"إبداعية","img":"games/1.gif","u":"https://3asafeer.com/ar/play/1/تعرف-على-المشاعر-مع-توتا"},{"id":"2","t":"تعرّف على الأرقام مع توتا","k":"إبداعية","img":"games/2.gif","u":"https://3asafeer.com/ar/play/2/تعرف-على-الأرقام-مع-توتا"},{"id":"3","t":"أوراق عمل مطبوعة - ما قبل المدرسة","k":"إبداعية","img":"games/3.gif","u":"https://3asafeer.com/ar/play/3/أوراق-عمل-مطبوعة-ما-قبل-المدرسة"},{"id":"4","t":"لعبة تركيب القطع","k":"إبداعية","img":"","u":"https://3asafeer.com/ar/play/4/لعبة-تركيب-القطع-عصافير"},{"id":"5","t":"لغز الكلمات المفقودة","k":"تصويب","img":"games/5.jpg","u":"https://3asafeer.com/ar/play/5/لغز-الكلمات-المفقودة"},{"id":"7","t":"اصنع دميتك","k":"إبداعية","img":"games/7.jpg","u":"https://3asafeer.com/ar/play/7/اصنع-دميتك"},{"id":"70","t":"المعركة الأخيرة","k":"جماعية","img":"","u":"https://3asafeer.com/ar/play/70/معركة-عصافير-الأخيرة"}],"videos":[{"y":"08kEKMojsyk","t":"أغنية أحرف الهجاء","a":"3+","img":"videos/08kEKMojsyk.jpg"},{"y":"pkZ6lGFA7IE","t":"أغنية أصوات الحيوانات","a":"3+","img":"videos/pkZ6lGFA7IE.jpg"},{"y":"NB1qLXLj6qk","t":"أغنية الألوان","a":"3+","img":"videos/NB1qLXLj6qk.jpg"},{"y":"3BgVsfRr9c4","t":"أغنية السعادة","a":"3+","img":"videos/3BgVsfRr9c4.jpg"},{"y":"WUVeoXRydDk","t":"أغنية أستطيع","a":"3+","img":"videos/WUVeoXRydDk.jpg"},{"y":"3P9gA1Jhvdc","t":"أغنية الرياضة","a":"3+","img":"videos/3P9gA1Jhvdc.jpg"},{"y":"HMDSSZ70o9Q","t":"أغنية حروف الجزم","a":"6+","img":"videos/HMDSSZ70o9Q.jpg"},{"y":"9sy1UVv7144","t":"أغنية حروف الجر","a":"6+","img":"videos/9sy1UVv7144.jpg"},{"y":"lmU51HmWzvI","t":"أغنية اللام الشمسية","a":"6+","img":"videos/lmU51HmWzvI.jpg"}]};
-const IC={read:'<path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2zM4 19V5M8 7h6"/>',spark:'<path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/>',
- prev:'<path d="M9 6l6 6-6 6"/>',next:'<path d="M15 6l-6 6 6 6"/>'};
-const svg=k=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${IC[k]}</svg>`;
-const PLAY='<svg viewBox="0 0 24 24" width="22" height="22" fill="#1f213f"><path d="M8 5v14l11-7z"/></svg>';
-const SECT=[
- {k:'read',n:'اقرأ',h:'قصص مسموعة',p:'قصص مصوّرة متدرّجة بالصعوبة، يقرؤها لك راوٍ محترف بالعربية الفصحى. اختر قصة وابدأ.',img:'img/blue-bird-read.webp'},
- {k:'play',n:'العب',h:'ألعاب تعليمية',p:'ألعاب تقوّي الوعي الصوتي والمفردات والأرقام والمشاعر.',img:'img/blue-bird-play.webp'},
- {k:'watch',n:'شاهد',h:'أغانٍ تعليمية',p:'أغانٍ ممتعة للحروف والألوان والقواعد، تفتح على يوتيوب مباشرة.',img:'img/hero-image.webp'},
- {k:'learn',n:'ادرس',h:'دروس كرتونية',p:'أكثر من 500 درس في القراءة والنحو والإملاء والبلاغة، من الروضة حتى الصف الثاني عشر.',img:'img/blue-bird-play.webp'},
- {k:'draw',n:'ارسم',h:'ارسم ولوّن',p:'لوّن الصور أو ارسم رسوماتك الخاصة.',img:'img/blue-bird-paint.webp'}];
-const CC=[['#c98a3c',0],['#1a1a1a',0],['#fbc726',1],['#c9bcbc',1],['#5e1b2c',0],['#5154a1',0],['#24433d',0],['#d9a6a0',1],['#3a3d7a',0]];
+const DATA={"books":[{"id":"2","t":"هيا نعدّ مع الديناصورات- أرْقامٌ هِنْديَّةٌ","lv":"مبتدئ","tp":"مفاهيم أساسية","p":["هَيَّا نَعُدُّ مَعَ الدَّيْنَاصُورَاتِ","واحِدٌ","اِثْنانِ","ثَلاثَةٌ","أَرْبَعَةٌ","خَمْسَةٌ","سِتَّةٌ","سَبْعَةٌ","ثَمانِيَةٌ","تِسْعَةٌ","عَشَرَةٌ"," واحِدٌ، اِثْنانِ، ثَلاثَةٌ، أَرْبَعَةٌ، خَمْسَةٌ، سِتَّةٌ، سَبْعَةٌ، ثَمانِيَةٌ، تِسْعَةٌ، عَشَرَةٌ... النِّهايَةُ"]},{"id":"4","t":"كِتاب الأضّداد - كُل شَيء و عكسه","lv":"مبتدئ","tp":"مفاهيم أساسية","p":["كِتَابُ الأَضّْدَادِ- كُلُّ شَيءٍ وَعَكْسُهُ","سَرِيْعٌ... بَطِيءٌ...","تَحْتَ... فَوْقَ...","نَظِيْفٌ... مُتَّسِخٌ…","كَبِيْرٌ... صَغِيْرٌ...","قَلِيْلٌ... كَثِيْرٌ...","فَارِغٌ... مُمْتَلِئٌ...","مُغَطَّى... مَكْشُوفٌ...","هُدُوءٌ... ضَجَّةٌ...","حَدِيْثٌ... قَدِيْمٌ...","قَرِيْبٌ... بَعِيْدٌ...","النِّهَايَةُ"]},{"id":"13","t":"كتاب الحيوانات","lv":"مبتدئ","tp":"مفاهيم أساسية","p":["كِتَابُ الْحَيَوَانَاتِ","قِطَّةٌ... هِرَّةٌ... ميااااو ميااااو","دَجَاجَةٌ... بك بك بكييك","بَقَرَةٌ... موووووو موووووو","كَلْبٌ... عو عو وووف وووف","عُصْفُورٌ... زيك زيك زيك","فِيْلٌ... إيرااااوورره إيرااااوورره","حِمَارٌ... إيييي آآآهههه ","خَرُوفٌ... باااااء باااااء","أَسَدٌ... واااعووو واااعووو","النِّهَايَةُ"]},{"id":"1","t":"فانيلّتي بيضاء","lv":"مبتدئ","tp":"مفاهيم أساسية","p":["فَانِيلَّتي بَيضاء","فَانِيلَّتي بَيضاء","جَوَارِبي حَمراء","قَميصي أصفَر","فُستاني أحْمَر","شَرائِطُ شَعْري صَفْراء","حِذائي أسوَد","أصفَر... أحمَر... أسوَد...","مِعطَفي أزرَق","وِشاحي أصفَر","قُبَّعَتي خَضراء","قَفَّازيَّ حَمْراوانِ","أخضَر... أصفَر... أزرَق... أحمَر... أسوَد...","النِّهَاية... إلى اللِقاء"]},{"id":"22","t":"يطفو ... يسير ... يطير","lv":"مبتدئ","tp":"مفاهيم أساسية","p":["يَطْفُو... يَسِيْرُ... يَطِيْرُ...","سَيَّارَةٌ... مَرْكَبَةٌ","دَرَّاجَةٌ هَوَائِيَّةٌ","دَرَّاجَةٌ نَارِيَّةٌ","جَرَّافَةٌ","شَاحِنَةٌ","بَاصٌ... حَافِلَةٌ","قِطَارٌ","عَرَبَةٌ","قَارِبٌ","سَفِيْنَةٌ","بَاخِرَةٌ","غَوَّاصَةٌ","طَائِرَةٌ","صَارُوخٌ فَضَائِيٌّ","مَكُّوْكٌ فَضَائِيٌّ","النِّهايَةُ"]},{"id":"31","t":"أَيْنَ عُمَرُ؟","lv":"مبتدئ","tp":"مفاهيم أساسية","p":["أينَ عُمَرُ؟","هَذا عُمَرُ","هَذِه ماما","أينَ عُمَرُ؟","عُمَرُ فَوْقَ الطاوِلَةِ","عُمَرُ تَحْتَ الكُرْسي","عُمَرُ خَلْفَ البابِ","عُمَرُ بِجانِب القِطِّ","عُمَرُ أمامَ التِلْفازِ","عُمَرُ في السَّريرِ","تُصْبِحُ عَلى خَيرٍ يا عُمَرُ","النِّهايَةُ"]},{"id":"38","t":"أحْمَرُ يا بِطّيخُ","lv":"مبتدئ","tp":"مفاهيم أساسية","p":["أحْمَرُ يا بِطّيخُ","أحْمَرُ يا بِطّيخُ","حَمْراءُ يا فَراوِلَةُ","أحْمَرُ يا كَرَزُ","حَمْراءُ يا طَماطِمُ","أحْمَرُ يا فِجْلُ","حَمْراءُ يا تُفّاحَةُ","أحْمَرُ يا وَرْدُ","حَمْراءُ يا رُمّانَةُ","النِّهايَةُ"]},{"id":"23","t":"هذه أسرتي (مستوى ثالث)","lv":"مبتدئ","tp":"مفاهيم أساسية","p":["هَذِهِ أُسْرَتي (مستوى ثالث)","هَذا أنا، إِسْمي وَرْدُ","هَذِهِ هِيَ أُخْتي زَيْنُ","هَذا هُوَ أَخي صَخْرٌ","هَذِهِ هِيَ أُمّي ريمُ","هَذا هُوَ أَبي عُمَرُ","هَذا هُوَ جَدّي حَيْدَرُ","هَذِهِ هِيَ جَدَّتي مَيُّ","هَذِهِ أُسْرَتي","النِّهايَةُ"]},{"id":"26","t":"حفلة في الغابة","lv":"مبتدئ","tp":"مفاهيم أساسية","p":["حَفْلَةٌ في الغابَةِ","أَيْنَ ذَهَبَتْ جَميعُ حَيَواناتِ الغابَةِ؟","دُبٌّ بُنِّيٌّ قَرَعَ الطَّبْلَ. دُمْ دُمْ تَكْ تَكْ","قِطٌّ أَحْمَرُ عَزَفَ النّايَ. تُتُّ رُرُتُّ","نَمِرٌ أَصْفَرُ، صَرَخَ وَزَمْجَرَ. عَ عُ عِ عَ","قِرْدٌ أَبْيَضُ صَفَّقَ الصَّنْجَ. تِشْ تُشْ تِشْ تُشْ","رَقَصَ الفيْلُ وَهَزَّ الغابَةَ. دِجْ دُجْ دِجْ دُجْ","ضَحِكَ الأَسَدُ... مَلِكُ الغابَةِ: ما أَجْمَلَكَ يا حَفْلَ الغابَةِ!","النِّهاية"]}]};
+const CAT={'2':'num','1':'col','38':'col','13':'ani','26':'ani','23':'fam','31':'fam','4':'con','22':'con'};
+const CATS=[{k:'col',n:'الألوان',ic:'🎨',c:'#C2337A',b:'#FBE9F2',cover:'38'},{k:'ani',n:'الحيوانات',ic:'🦁',c:'#0098A6',b:'#E2F6F7',cover:'13'},
+ {k:'fam',n:'الأسرة',ic:'👨‍👩‍👧',c:'#7D2AE8',b:'#F1ECFD',cover:'23'},{k:'num',n:'الأرقام',ic:'🔢',c:'#C27C12',b:'#FFF4DC',cover:'2'},{k:'con',n:'مفاهيم',ic:'💡',c:'#13A06B',b:'#E5F6EF',cover:'22'}];
+const BEST=['31','26','13','1','38','2','4','22','23'];
+const B=id=>DATA.books.find(b=>b.id===id), books=BEST.map(B).filter(Boolean);
+const cat=b=>CATS.find(c=>c.k===CAT[b.id]);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const $=s=>document.querySelector(s),app=$('#app');
-const yt=id=>'https://www.youtube.com/watch?v='+encodeURIComponent(id);
-const ext='target="_blank" rel="noopener"';
-const artG=g=>g.id==='4'?'img/blue-bird-play.webp':g.id==='70'?'img/hero-image.webp':`art/game-${g.id}.webp`;
-$('#nav').innerHTML=SECT.map(s=>`<a href="#${s.k}" data-k="${s.k}">${s.n}</a>`).join('');
-const WAVE='<svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none"><path fill="currentColor" d="M0 30C240 0 480 60 720 34S1200 0 1440 26V60H0z"/></svg>';
-const RAIL={
- read:()=>DATA.books.map(b=>({t:b.t,img:`art/book-${b.id}.webp`,u:`#book-${b.id}`})),
- play:()=>DATA.games.map(g=>({t:g.t,img:artG(g),u:g.u,x:1})),
- watch:()=>DATA.videos.map(v=>({t:v.t,img:`art/video-${v.y}.webp`,u:yt(v.y),x:1})),
- learn:()=>[['أساسيات القراءة','روضة 1'],['النحو','الصف الأول'],['الإملاء','الصف الأول'],['المحادثة','روضة 2'],['مفردات','روضة 1'],['البلاغة','الصف السابع']].map(([s,g])=>({t:s,img:'',u:'#learn',tile:1})),
- draw:()=>[{t:'افتح لوحة الرسم',img:'img/blue-bird-paint.webp',u:'https://3asafeer.com/ar/draw_and_paint',x:1}]};
-const ccard=(c,i)=>{const [bg,dk]=CC[i%CC.length];return `<a class="cc${dk?' dk':''}" style="background:${bg}" href="${esc(c.u)}" ${c.x?ext:''}><h3>${esc(c.t)}</h3><div class="im">${c.tile?`<div class="tile" style="width:100%;background:#ffffff22">${svg('read')}</div>`:`<img loading="lazy" src="${esc(c.img)}" alt="">`}</div></a>`};
-const bookPC=b=>`<a class="pc" href="#book-${b.id}"><div class="im"><img loading="lazy" src="covers/book-${b.id}.webp" alt=""></div><div class="row"><b>${esc(b.t)}</b><span class="m">${b.p.length} صفحة</span></div><span class="m">${esc(b.lv)} · ${esc(b.tp)}</span></a>`;
-const gamePC=g=>`<a class="pc" href="${esc(g.u)}" ${ext}><div class="im"><img loading="lazy" src="covers/game-${esc(g.id)}.webp" alt=""></div><div class="row"><b>${esc(g.t)}</b><span class="m">${esc(g.k)}</span></div><span class="m">تفتح في صفحة اللعبة</span></a>`;
-const vidPC=v=>`<a class="pc" href="${yt(v.y)}" ${ext}><div class="im"><img loading="lazy" src="covers/video-${esc(v.y)}.webp" alt=""></div><div class="row"><b>${esc(v.t)}</b><span class="m">${esc(v.a)}</span></div><span class="m">تفتح على يوتيوب</span></a>`;
-const vidVC=v=>`<a class="vc" href="${yt(v.y)}" ${ext}><img loading="lazy" src="art/video-${esc(v.y)}.webp" alt=""><span class="pl"><i>${PLAY}</i></span><h3>${esc(v.t)}</h3></a>`;
-const SKC=['#5154a1','#1f213f','#6759d7','#24433d','#5e1b2c','#3a3d7a','#c98a3c','#2e2e2e'];
-const skc=s=>{let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))>>>0;return SKC[h%SKC.length]};
-const lesPC=l=>`<a class="pc" href="${l.y?yt(l.y):'https://3asafeer.com/ar/lessons'}" ${ext}><div class="tile" style="background:linear-gradient(160deg,${skc(l.s)},#1e1f3b)">${esc(l.s)}<span class="pp">${PLAY}</span><img class="om" src="img/om-white.png" alt=""></div><b style="font-family:'HA Hd';font-weight:400;font-size:17px">${esc(l.t)}</b><span class="m">${esc(l.g.split(',').map(x=>x.trim()).slice(0,3).join(' · '))}</span></a>`;
-const FAQ=[['ما هي منصة عمر؟','منصة خفيفة لتعلّم اللغة العربية للأطفال، فيها قصص مصوّرة مسموعة وألعاب وأغانٍ ودروس كرتونية.'],
- ['هل أحتاج إلى تسجيل حساب؟','لا. افتح أي قصة أو درس مباشرة من الموبايل أو الكمبيوتر.'],
- ['لأي عمر يناسب المحتوى؟','القصص والأغاني مناسبة من 3 سنوات، والدروس مرتّبة من الروضة حتى الصف الثاني عشر، ويمكنك التصفية حسب الصف.'],
- ['كيف تعمل القصص المسموعة؟','افتح القصة واضغط «استمع». مع تفعيل «اقرأ لي» تنتقل الصفحات وحدها بعد انتهاء صوت كل صفحة.'],
- ['أين تفتح الأغاني والدروس؟','تفتح على يوتيوب مباشرة، والألعاب تفتح في صفحتها الخاصة.']];
+const ls={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+let FAV=ls.get('omar-fav',[]);const LAST=()=>ls.get('omar-last',null);
+if(ls.get('omar-dark',false))document.documentElement.setAttribute('data-dark','');
+const toggleDark=()=>{const on=!document.documentElement.hasAttribute('data-dark');document.documentElement.toggleAttribute('data-dark',on);ls.set('omar-dark',on)};
+$('#dm1').onclick=toggleDark;$('#dm2').onclick=toggleDark;
+const desc=b=>b.p.slice(1,4).join('، ').replace(/\.\.\.|…/g,'');
+$('#tk').innerHTML=[...Array(2)].map(()=>['كل قصة بصوت راوٍ محترف بالعربية الفصحى','فعّل «اقرأ لي» وخلّي الصفحات تقلب لوحدها','أضف قصصك المفضلة بالقلب ♥','قصة اليوم: أين عمر؟'].map(t=>`<span>${t}</span>`).join('')).join('');
+const NAV=[['','الرئيسية','🏠','#F1ECFD'],['stories','كل القصص','📚','#E2F6F7',books.length],['fav','المفضلة','♥','#FBE9F2'],['tips','نصائح للأهل','💡','#FFF4DC']];
+$('#sn').innerHTML=`<div class="grp">المكتبة</div>`+NAV.map(([k,n,ic,bg,c])=>`<a class="nv" href="#${k}" data-k="${k}"><i style="background:${bg}">${ic}</i><span>${n}</span>${c?`<small>${c}</small>`:''}</a>`).join('')
+ +`<div class="grp">التصنيفات</div>`+CATS.map(c=>`<a class="nv" href="#cat-${c.k}" data-k="cat-${c.k}"><i style="background:${c.b}">${c.ic}</i><span>${c.n}</span><small>${books.filter(b=>CAT[b.id]===c.k).length}</small></a>`).join('');
+$('#tabs').innerHTML=`<a href="#" data-k=""><span>🏠</span>الرئيسية</a><a href="#stories" data-k="stories"><span>📚</span>القصص</a><button class="ctr" id="rnd"><i>▶</i>اقرأ لي</button><a href="#fav" data-k="fav"><span>♥</span>المفضلة</a><a href="#tips" data-k="tips"><span>💡</span>للأهل</a>`;
+const random=()=>{location.hash='book-'+books[Math.floor(Math.random()*books.length)].id};$('#rnd').onclick=random;
+const pc=(b,i)=>`<a class="pc" href="#book-${b.id}"><div class="im"><img loading="lazy" src="covers/book-${b.id}.webp" alt=""><span class="bdg">${b.p.length}<small>صفحة</small></span><button class="heart${FAV.includes(b.id)?' on':''}" data-f="${b.id}" aria-label="المفضلة">♥</button></div>
+ <div class="bd"><h3>${esc(b.t)}</h3><div class="m">${cat(b).ic} ${cat(b).n} · ${esc(b.lv)}</div></div><div class="strip"><span>استمع الآن</span><span>▶</span></div></a>`;
+const lc=b=>`<a class="lc" href="#book-${b.id}" style="--c:${cat(b).c}"><img loading="lazy" src="art/book-${b.id}.webp" alt=""><div><h3>${esc(b.t)}</h3><div class="t">${cat(b).n} · ${b.p.length} صفحة</div><p>${esc(desc(b))}</p></div></a>`;
+const TIPS=[['اقرأ معه كل يوم','عشر دقائق يوميًا مع قصة قصيرة أفضل من جلسة طويلة مرة في الأسبوع.'],['كرّر القصة','الأطفال يحبون التكرار، وكل إعادة تثبّت كلمات جديدة.'],['اسأل أثناء القراءة','«ما لون القميص؟» «أين عمر؟» الأسئلة البسيطة تحوّل الاستماع إلى حوار.'],['أوقف الصوت وخلّيه يقرأ','بعد أكثر من مرة، أطفئ «اقرأ لي» ودَع طفلك يقرأ الكلمة قبل الراوي.']];
+function bindHearts(){document.querySelectorAll('.heart').forEach(h=>h.onclick=e=>{e.preventDefault();e.stopPropagation();const id=h.dataset.f;FAV=FAV.includes(id)?FAV.filter(x=>x!==id):[...FAV,id];ls.set('omar-fav',FAV);h.classList.toggle('on',FAV.includes(id));if(location.hash==='#fav')route()})}
 function home(){
- app.innerHTML=`<section class="hero"><div class="wrap"><div>
-  <div class="spark">${svg('spark')}</div>
-  <h1>تعلّم العربية بالقصص واللعب</h1>
-  <p>قصص مصوّرة يقرؤها لك راوٍ، وألعاب وأغانٍ ودروس كرتونية في مكان واحد خفيف وسريع، بدون تسجيل دخول.</p>
-  <a class="pillbtn" href="#read">ابدأ القراءة ${svg('spark')}</a>
-  <div class="trust"><i>★</i> ${DATA.books.length} قصص، ${DATA.videos.length} أغانٍ وأكثر من 500 درس</div></div>
-  <div class="panel"><img class="bk b1" src="art/book-31.webp" alt=""><img class="bk b2" src="art/book-13.webp" alt=""><img class="bk b3" src="art/book-1.webp" alt=""><img class="bird" src="img/hero-image.webp" alt=""></div></div></section>
- <section class="band-n"><div class="wrap"><div class="btabs" role="tablist">${SECT.map((s,i)=>`<button role="tab" data-k="${s.k}" aria-selected="${i===0}">${s.n}</button>`).join('')}</div><div class="rail" id="rail"></div></div>${WAVE}</section>
- <section class="soft sec"><div class="wrap"><h2 class="sec-t">ابدأ بقصة</h2><div class="make"><div class="big"><img src="img/blue-bird-read.webp" alt=""></div>
-  <div class="g2">${DATA.books.slice(0,4).map(bookPC).join('')}</div></div>
-  <div class="more"><a class="pillbtn" href="#read">كل القصص</a></div></div></section>
- <section class="sec"><div class="wrap"><div class="ch"><h2 class="sec-t c">غنِّ وتعلّم</h2><div class="arr"><button id="vp" aria-label="السابق">${svg('prev')}</button><button id="vn" aria-label="التالي">${svg('next')}</button></div></div>
-  <div class="vrail" id="vr">${DATA.videos.map(vidVC).join('')}</div></div></section>
- <section class="soft sec" id="faq"><div class="wrap"><h2 class="sec-t c">الأسئلة الشائعة</h2><div class="faq">${FAQ.map((q,i)=>`<details ${i?'':'open'}><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('')}</div></div></section>
- <section class="cta sec"><div class="wrap"><div class="spark">${svg('spark')}</div><h2>ابدأ رحلة التعلّم اليوم</h2><p>اختر قصة أو لعبة أو درسًا، وخلّي التعلّم متعة.</p>
-  <div class="acts"><a class="pillbtn" href="#read">اقرأ قصة ${svg('spark')}</a><a class="pillbtn w" href="#learn">تصفّح الدروس</a></div></div></section>`;
- const rail=k=>{$('#rail').innerHTML=RAIL[k]().map(ccard).join('');document.querySelectorAll('.btabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.k===k))};
- document.querySelectorAll('.btabs button').forEach(b=>b.onclick=()=>rail(b.dataset.k));rail('read');
- const vr=$('#vr'),step=()=>vr.querySelector('.vc').offsetWidth+18;
- $('#vn').onclick=()=>vr.scrollBy({left:-step(),behavior:'smooth'});$('#vp').onclick=()=>vr.scrollBy({left:step(),behavior:'smooth'});
+ const last=LAST()&&B(LAST().id);
+ app.innerHTML=`<section class="box"><div class="hrow"><h2>أفضل القصص</h2><a href="#stories">كل القصص</a></div>
+  <div class="fan" id="fan">${books.slice(0,5).map(b=>`<img src="covers/book-${b.id}.webp" alt="${esc(b.t)}" data-id="${b.id}">`).join('')}</div><div class="dots" id="dots"></div></section>
+ <div class="tiles">${CATS.slice(0,4).map(c=>`<a class="tile" href="#cat-${c.k}"><img loading="lazy" src="art/book-${c.cover}.webp" alt=""><b>${c.ic} ${c.n}</b></a>`).join('')}</div>
+ <section><div class="hrow"><h2>الأكثر استماعًا</h2><a href="#stories">عرض الكل</a></div><div class="rail">${books.map(pc).join('')}</div></section>
+ <section style="margin-top:22px"><div class="hrow"><h2>مكتبة القصص</h2><a href="#stories">كل القصص</a></div><div class="lc2">${books.slice(0,6).map(lc).join('')}</div></section>
+ <div class="qa" style="margin-top:22px">${last?`<a href="#book-${last.id}"><i style="background:#F1ECFD">📖</i>أكمل «${esc(last.t)}»</a>`:`<a href="#book-31"><i style="background:#F1ECFD">📖</i>قصة اليوم</a>`}
+  <button id="rnd2"><i style="background:#E2F6F7">🎲</i>قصة عشوائية</button><a href="#fav"><i style="background:#FBE9F2">♥</i>المفضلة</a><a href="#tips"><i style="background:#FFF4DC">💡</i>نصائح للأهل</a></div>
+ <div class="promo">${TIPS.slice(0,2).map(t=>`<div class="pr"><b>${t[0]}</b><p>${t[1]}</p></div>`).join('')}</div>`;
+ $('#rnd2').onclick=random;bindHearts();
+ const im=[...document.querySelectorAll('#fan img')];let k=0;const dots=$('#dots');
+ const paint=()=>{im.forEach((e,i)=>{const d=(i-k+im.length)%im.length;e.className=d===0?'p0':d===1?'p1':d===im.length-1?'p2':'px'});dots.innerHTML=im.map((_,i)=>`<i class="${i===k?'on':''}"></i>`).join('')};
+ paint();clearInterval(window._ft);window._ft=setInterval(()=>{if(!document.getElementById('fan'))return clearInterval(window._ft);k=(k+1)%im.length;paint()},3500);
+ $('#fan').onclick=()=>location.hash='book-'+im[k].dataset.id;
 }
-function list(k){
- const s=SECT.find(x=>x.k===k);let body='';
- if(k==='read')body=`<div class="tools"><input id="q" type="search" placeholder="ابحث عن قصة"><select id="f"><option value="">كل المستويات</option>${[...new Set(DATA.books.map(b=>b.lv))].map(v=>`<option>${esc(v)}</option>`).join('')}</select></div><div class="grid" id="g"></div>`;
- if(k==='play')body=`<div class="note">الألعاب تفاعلية، وكل لعبة تفتح في صفحتها الخاصة.</div><div class="grid">${DATA.games.map(gamePC).join('')}</div>`;
- if(k==='watch')body=`<div class="grid">${DATA.videos.map(vidPC).join('')}</div>`;
- if(k==='learn')body=`<div class="tools"><input id="q" type="search" placeholder="ابحث عن درس"><select id="gr"><option value="">كل الصفوف</option>${['روضة 1','روضة 2','الصف الأول','الصف الثاني','الصف الثالث','الصف الرابع','الصف الخامس','الصف السادس','الصف السابع','الصف الثامن','الصف التاسع','الصف العاشر','الصف الحادي عشر','الصف الثاني عشر'].map(g=>`<option>${g}</option>`).join('')}</select><select id="sk"><option value="">كل المهارات</option></select></div>
-  <p class="note" id="cnt">جارٍ تحميل الدروس…</p><div class="grid" id="g"></div><div class="more"><button class="pillbtn" id="mo" hidden>عرض المزيد</button></div>`;
- if(k==='draw')body=`<div class="grid"><a class="pc" href="https://3asafeer.com/ar/draw_and_paint" ${ext}><div class="im" style="background:linear-gradient(180deg,#5154a1,#1e1f3b);display:grid;place-items:center"><img src="img/blue-bird-paint.webp" alt="" style="object-fit:contain;height:90%;width:auto"></div><b style="font-family:'HA Hd';font-weight:400;font-size:17px">افتح لوحة الرسم والتلوين</b><span class="m">تفتح في صفحة جديدة</span></a></div>`;
- app.innerHTML=`<section class="phead"><div class="wrap"><div><h1>${esc(s.h)}</h1><p>${esc(s.p)}</p></div><img src="${s.img}" alt=""></div>${WAVE}</section>
- <section class="soft sec" style="padding-top:28px"><div class="wrap"><div class="ptabs">${SECT.map(x=>`<a href="#${x.k}" ${x.k===k?'aria-current="page"':''}>${x.n}</a>`).join('')}</div>${body}</div></section>`;
- if(k==='read'){const r=()=>{const q=$('#q').value.trim(),f=$('#f').value;const L=DATA.books.filter(b=>(!f||b.lv===f)&&(!q||b.t.includes(q)));$('#g').innerHTML=L.length?L.map(bookPC).join(''):'<p class="empty">لا توجد قصص مطابقة</p>'};$('#q').oninput=r;$('#f').onchange=r;r()}
- if(k==='learn')learn();
-}
-let LES=null;
-async function learn(){
- try{LES=LES||await(await fetch('lessons.json')).json()}catch(e){$('#cnt').textContent='تعذّر تحميل الدروس، حاول تحديث الصفحة.';return}
- if(!$('#sk'))return;
- $('#sk').innerHTML+=[...new Set(LES.map(l=>l.s).filter(Boolean))].sort().map(s=>`<option>${esc(s)}</option>`).join('');
- let n=24;const r=()=>{const q=$('#q').value.trim(),g=$('#gr').value,s=$('#sk').value;
-  const L=LES.filter(l=>(!g||l.g.split(',').map(x=>x.trim()).includes(g))&&(!s||l.s===s)&&(!q||l.t.includes(q)));
-  $('#cnt').textContent=`${L.length} درسًا. تفتح الدروس على يوتيوب مباشرة.`;
-  $('#g').innerHTML=L.length?L.slice(0,n).map(lesPC).join(''):'<p class="empty">لا توجد دروس مطابقة</p>';$('#mo').hidden=L.length<=n};
- const reset=()=>{n=24;r()};$('#q').oninput=reset;$('#gr').onchange=reset;$('#sk').onchange=reset;$('#mo').onclick=()=>{n+=24;r()};r();
-}
+function grid(title,L,emptyMsg){app.innerHTML=`<div class="hrow"><h2>${title}</h2><span class="m">${L.length} قصة</span></div>${L.length?`<div class="grid">${L.map(pc).join('')}</div>`:`<p class="empty">${emptyMsg}</p>`}`;bindHearts()}
+const nz=s=>String(s).replace(/[\u064B-\u0652\u0640]/g,'').replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي');
+function search(q){q=q.trim();if(!q)return route();const n=nz(q);grid(`نتائج «${esc(q)}»`,books.filter(b=>nz(b.t+' '+b.p.join(' ')+' '+cat(b).n).includes(n)),'لا توجد قصص مطابقة')}
+['#q1','#q2'].forEach(s=>$(s).oninput=e=>{document.querySelectorAll('#q1,#q2').forEach(x=>{if(x!==e.target)x.value=e.target.value});search(e.target.value)});
 let au=null,cur=0,book=null,auto=true;
 function reader(id){
- book=DATA.books.find(b=>b.id===id);if(!book)return home();cur=0;
- app.innerHTML=`<section class="reader"><div class="bar"><a class="rbtn" href="#read" aria-label="رجوع">${svg('prev')}</a><h2>${esc(book.t)}</h2><label class="auto"><input type="checkbox" id="au" ${auto?'checked':''}>اقرأ لي</label></div><div class="prog"><i id="pr"></i></div>
+ book=B(id);if(!book)return home();cur=0;ls.set('omar-last',{id});
+ document.body.querySelector('.main').scrollTo?.(0,0);
+ app.innerHTML=`<section class="reader" style="margin:-18px -22px"><div class="bar"><a class="rb" href="#" aria-label="رجوع">›</a><h2>${esc(book.t)}</h2><label class="auto"><input type="checkbox" id="au" ${auto?'checked':''}>اقرأ لي</label></div><div class="prog"><i id="pr"></i></div>
  <div class="stage"><div class="page"><img id="pi" alt=""><div class="txt" id="pt"></div></div></div>
- <div class="ctrl"><button class="rbtn" id="pv" aria-label="الصفحة السابقة">${svg('prev')}</button><button class="pillbtn" id="pl">${PLAY.replace('#1f213f','#fff')} استمع</button><span class="num" id="nm"></span><button class="rbtn" id="nx" aria-label="الصفحة التالية">${svg('next')}</button></div></section>`;
- $('#nx').onclick=()=>go(cur+1);$('#pv').onclick=()=>go(cur-1);$('#pl').onclick=()=>speak();
- $('#au').onchange=e=>{auto=e.target.checked;if(!auto&&au)au.pause()};go(0,true);
+ <div class="ctrl"><button class="rb" id="pv" aria-label="السابق">›</button><button class="play" id="pl">▶ استمع</button><span class="num" id="nm"></span><button class="rb" id="nx" aria-label="التالي">‹</button></div></section>`;
+ $('#nx').onclick=()=>go(cur+1);$('#pv').onclick=()=>go(cur-1);$('#pl').onclick=speak;$('#au').onchange=e=>{auto=e.target.checked;if(!auto&&au)au.pause()};go(0,true);
 }
-function go(i,first){
- if(!book||i<0||i>=book.p.length)return;cur=i;
- $('#pi').src=`books/${book.id}/${i}.webp`;$('#pt').textContent=book.p[i]||'';
- $('#nm').textContent=`${i+1} / ${book.p.length}`;$('#pr').style.width=((i+1)/book.p.length*100)+'%';
- if(i+1<book.p.length){const im=new Image();im.src=`books/${book.id}/${i+1}.webp`}
- if(au)au.pause();au=null;if(auto&&!first)speak();
-}
+function go(i,first){if(!book||i<0||i>=book.p.length)return;cur=i;$('#pi').src=`books/${book.id}/${i}.webp`;$('#pt').textContent=book.p[i]||'';$('#nm').textContent=`${i+1} / ${book.p.length}`;$('#pr').style.width=((i+1)/book.p.length*100)+'%';
+ if(i+1<book.p.length){const m=new Image();m.src=`books/${book.id}/${i+1}.webp`}if(au)au.pause();au=null;if(auto&&!first)speak()}
 function speak(){if(au)au.pause();au=new Audio(`books/${book.id}/${cur}.mp3`);au.onended=()=>{if(auto&&cur+1<book.p.length)setTimeout(()=>go(cur+1),700)};au.play().catch(()=>{})}
 addEventListener('keydown',e=>{if(!book||!$('#pi'))return;if(e.key==='ArrowLeft')go(cur+1);if(e.key==='ArrowRight')go(cur-1)});
 function route(){
  const h=location.hash.slice(1);if(au){au.pause();au=null}if(!h.startsWith('book-'))book=null;
- document.querySelectorAll('#nav a').forEach(a=>a.toggleAttribute('aria-current',a.dataset.k===h||(h.startsWith('book-')&&a.dataset.k==='read')));
- if(h.startsWith('book-'))reader(h.slice(5));else if(SECT.some(s=>s.k===h))list(h);else{home();if(h==='faq'){$('#faq')?.scrollIntoView();return}}
+ const key=h.startsWith('book-')?'stories':h;
+ document.querySelectorAll('#sn a,#tabs a').forEach(a=>a.toggleAttribute('aria-current',a.dataset.k===key));
+ const c=CATS.find(x=>'cat-'+x.k===h);
+ $('#ttl').textContent=h.startsWith('book-')?'قصة':c?c.n:{'':'الرئيسية',stories:'كل القصص',fav:'المفضلة',tips:'نصائح للأهل'}[h]||'الرئيسية';
+ if(h.startsWith('book-'))reader(h.slice(5));
+ else if(c)grid(`${c.ic} قصص ${c.n}`,books.filter(b=>CAT[b.id]===c.k),'');
+ else if(h==='stories')grid('كل القصص',books,'');
+ else if(h==='fav')grid('المفضلة',books.filter(b=>FAV.includes(b.id)),'لسه مفيش قصص في المفضلة. اضغط ♥ على أي قصة.');
+ else if(h==='tips')app.innerHTML=`<div class="hrow"><h2>نصائح للأهل</h2></div><div class="promo">${TIPS.map(t=>`<div class="pr"><b>${t[0]}</b><p>${t[1]}</p></div>`).join('')}</div>`;
+ else home();
  scrollTo(0,0);
 }
 addEventListener('hashchange',route);route();
