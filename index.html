@@ -64,7 +64,7 @@ nav.main a:hover{background:#ffffff26}nav.main a[aria-current]{background:#fff;c
 .play{position:absolute;inset:auto auto 10px 10px;width:44px;height:44px;border-radius:50%;background:#000a;display:grid;place-items:center}
 .ext{font-size:13px;color:var(--mute);margin-top:6px}
 .tile{aspect-ratio:3/2;border-radius:14px;display:grid;place-items:center;color:#fff;font-family:"HA Hd",sans-serif;font-size:22px;padding:16px;text-align:center;position:relative}
-.more{display:flex;justify-content:center;margin-top:30px}
+.tile{background-image:radial-gradient(120% 90% at 85% 10%,#ffffff22,transparent 60%)!important;overflow:hidden}.tile .om{position:absolute;bottom:12px;right:14px;height:20px;opacity:.9}.more{display:flex;justify-content:center;margin-top:30px}
 .cats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
 .cat{background:var(--card);border-radius:20px;padding:18px;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center}
 .cat b{font-family:"HA Hd",sans-serif;font-weight:400;font-size:22px}.cat span{font-size:14px;color:var(--mute)}
@@ -103,13 +103,12 @@ footer a:hover{color:var(--blue3)}
 <body>
 <header class="top"><div class="wrap">
  <a class="logo" href="#" aria-label="الرئيسية"><img src="img/om-white.png" alt=""><span>عمر</span></a>
- <span class="beta">النسخة المجانية</span>
  <nav class="main" id="nav"></nav>
 </div></header>
 <main id="app"></main>
 <footer><div class="wrap">
- <div><img src="img/omar-white.png" alt="عمر"><p>منصة خفيفة لتعلّم اللغة العربية للأطفال: قصص مسموعة، ألعاب، أغانٍ ودروس كرتونية مجانًا.</p><img class="sign" src="img/sign-white.png" alt=""></div>
- <div><h3>المحتوى المجاني</h3><ul id="fnav"></ul></div>
+ <div><img src="img/omar-white.png" alt="عمر"><p>منصة خفيفة لتعلّم اللغة العربية للأطفال: قصص مسموعة، ألعاب، أغانٍ ودروس كرتونية.</p><img class="sign" src="img/sign-white.png" alt=""></div>
+ <div><h3>المحتوى</h3><ul id="fnav"></ul></div>
 </div><div class="wrap copy">© 2026 عمر</div></footer>
 <script>
 {
@@ -124,7 +123,7 @@ const svg=(k,c='')=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" 
 const PLAY='<svg viewBox="0 0 24 24" width="20" height="20" fill="#fff"><path d="M8 5v14l11-7z"/></svg>';
 const SECT=[
  {k:'read',n:'اقرأ',d:'قصص مصوّرة مسموعة',c:'#1f6f8b',img:'img/blue-bird-read.webp',h:'اقرأ واستمع',p:'قصص مصوّرة متدرّجة بالصعوبة، تُقرأ لك بصوت راوٍ محترف بالعربية الفصحى. اضغط على أي قصة لتبدأ.'},
- {k:'play',n:'العب',d:'ألعاب تعليمية مجانية',c:'#111111',img:'img/blue-bird-play.webp',h:'العب وتعلّم',p:'ألعاب تعليمية مجانية تقوّي الوعي الصوتي والمفردات والأرقام والمشاعر.'},
+ {k:'play',n:'العب',d:'ألعاب تعليمية',c:'#111111',img:'img/blue-bird-play.webp',h:'العب وتعلّم',p:'ألعاب تعليمية تقوّي الوعي الصوتي والمفردات والأرقام والمشاعر.'},
  {k:'watch',n:'شاهد',d:'أغانٍ وفيديوهات',c:'#2a86a6',img:'img/hero-image.webp',h:'شاهد وغنِّ',p:'أغانٍ تعليمية ممتعة للحروف والألوان والقواعد. تفتح الفيديوهات على يوتيوب مباشرة.'},
  {k:'learn',n:'ادرس',d:'دروس كرتونية',c:'#0f3a4a',img:'img/blue-bird-play.webp',h:'ادرس مع الكرتون',p:'أكثر من 500 درس كرتوني في القراءة والنحو والإملاء والبلاغة، من الروضة حتى الصف الثاني عشر.'},
  {k:'draw',n:'ارسم',d:'ارسم ولوّن',c:'#4a9bb5',img:'img/blue-bird-paint.webp',h:'ارسم ولوّن',p:'استكشف المبدع الذي بداخلك: لوّن الصور أو ارسم رسوماتك الخاصة.'}];
@@ -136,25 +135,25 @@ $('#fnav').innerHTML=SECT.map(s=>`<li><a href="#${s.k}">${s.n}: ${s.d}</a></li>`
 const tabs=cur=>`<div class="tabs">${SECT.map(s=>`<a href="#${s.k}" ${s.k===cur?'aria-current="page"':''}>${svg(s.k)}${s.n}</a>`).join('')}</div>`;
 const hero=(s,home)=>`<section class="hero"><div class="wrap"><div>
  <h1>${home?'عمر: تعلّم العربية بالقصص واللعب':esc(s.h)}</h1>
- <p>${home?'قصص مسموعة، ألعاب، أغانٍ ودروس كرتونية في مكان واحد خفيف وسريع، مجانًا وبدون تسجيل دخول.':esc(s.p)}</p>
+ <p>${home?'قصص مسموعة، ألعاب، أغانٍ ودروس كرتونية في مكان واحد خفيف وسريع، وبدون تسجيل دخول.':esc(s.p)}</p>
  ${home?'<div class="acts"><a class="btn dark" href="#read">ابدأ القراءة</a><a class="btn purple" href="#learn">تصفّح الدروس</a></div>':''}
- </div><img class="${home?'mark':''}" src="${home?'img/omar-white.png':s.img}" alt=""></div></section>`;
-const bookCard=b=>`<a class="card" href="#book-${b.id}"><div class="th"><img loading="lazy" src="books/${b.id}/cover.webp" alt=""></div>
+ </div><img src="${home?'img/hero-image.webp':s.img}" alt=""></div></section>`;
+const bookCard=b=>`<a class="card" href="#book-${b.id}"><div class="th"><img loading="lazy" src="covers/book-${b.id}.webp" alt=""></div>
  <div class="bd"><h3>${esc(b.t)}</h3><div class="tags"><span class="tag">${esc(b.lv)}</span><span class="tag p">${esc(b.tp)}</span><span class="tag o">${b.p.length} صفحة</span></div></div></a>`;
-const vidCard=v=>`<a class="card" href="${yt(v.y)}" target="_blank" rel="noopener"><div class="th"><img loading="lazy" src="${esc(v.img)}" alt=""><span class="play">${PLAY}</span></div>
+const vidCard=v=>`<a class="card" href="${yt(v.y)}" target="_blank" rel="noopener"><div class="th"><img loading="lazy" src="covers/video-${esc(v.y)}.webp" alt=""></div>
  <div class="bd"><h3>${esc(v.t)}</h3><div class="tags"><span class="tag p">${esc(v.a)}</span></div><div class="ext">يفتح على يوتيوب</div></div></a>`;
-const gameCard=g=>`<a class="card" href="${esc(g.u)}" target="_blank" rel="noopener">${g.img?`<div class="th"><img loading="lazy" src="${esc(g.img)}" alt=""></div>`:`<div class="tile" style="background:linear-gradient(135deg,#1f6f8b,#0f3a4a)">${esc(g.t)}</div>`}
- <div class="bd"><h3>${esc(g.t)}</h3><div class="tags"><span class="tag">مجاني</span><span class="tag o">${esc(g.k)}</span></div><div class="ext">تفتح في صفحة اللعبة</div></div></a>`;
+const gameCard=g=>`<a class="card" href="${esc(g.u)}" target="_blank" rel="noopener"><div class="th"><img loading="lazy" src="covers/game-${esc(g.id)}.webp" alt=""></div>
+ <div class="bd"><h3>${esc(g.t)}</h3><div class="tags"><span class="tag o">${esc(g.k)}</span></div><div class="ext">تفتح في صفحة اللعبة</div></div></a>`;
 const SKC=['#1f6f8b','#111111','#2a86a6','#0f3a4a','#4a9bb5','#2b2b2b','#145467','#3c4a52'];
 const skc=s=>{let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))>>>0;return SKC[h%SKC.length]};
-const lesCard=l=>`<a class="card" href="${l.y?yt(l.y):'https://3asafeer.com/ar/lessons'}" target="_blank" rel="noopener"><div class="tile" style="background:${skc(l.s)}">${esc(l.s)}<span class="play">${PLAY}</span></div>
+const lesCard=l=>`<a class="card" href="${l.y?yt(l.y):'https://3asafeer.com/ar/lessons'}" target="_blank" rel="noopener"><div class="tile" style="background:${skc(l.s)}">${esc(l.s)}<span class="play">${PLAY}</span><img class="om" src="img/om-white.png" alt=""></div>
  <div class="bd"><h3>${esc(l.t)}</h3><div class="tags">${l.g.split(',').slice(0,3).map(g=>`<span class="tag">${esc(g.trim())}</span>`).join('')}</div></div></a>`;
 
 function home(){
  app.innerHTML=hero(null,true)+`<section class="band"><div class="wrap">
- <h2 class="sec-t">موارد تعليمية مجانيّة</h2>
+ <h2 class="sec-t">موارد تعليمية</h2>
  <div class="cats">${SECT.map(s=>`<a class="cat card" href="#${s.k}"><i style="background:${s.c}">${svg(s.k)}</i><b>${s.n}</b><span>${s.d}</span></a>`).join('')}</div></div></section>
- <section class="band" style="padding-top:0"><div class="wrap"><h2 class="sec-t">قصص مسموعة مجانية</h2><div class="grid">${DATA.books.slice(0,6).map(bookCard).join('')}</div>
+ <section class="band" style="padding-top:0"><div class="wrap"><h2 class="sec-t">قصص مسموعة</h2><div class="grid">${DATA.books.slice(0,6).map(bookCard).join('')}</div>
  <div class="more"><a class="btn green" href="#read">كل القصص</a></div></div></section>
  <section class="band" style="padding-top:0"><div class="wrap"><h2 class="sec-t">أغانٍ تعليمية</h2><div class="grid">${DATA.videos.slice(0,3).map(vidCard).join('')}</div>
  <div class="more"><a class="btn purple" href="#watch">كل الأغاني</a></div></div></section>`;
@@ -168,7 +167,7 @@ function list(k){
  if(k==='learn') body=`<div class="tools"><input id="q" type="search" placeholder="ابحث عن درس"><select id="gr"><option value="">كل الصفوف</option>${['روضة 1','روضة 2','الصف الأول','الصف الثاني','الصف الثالث','الصف الرابع','الصف الخامس','الصف السادس','الصف السابع','الصف الثامن','الصف التاسع','الصف العاشر','الصف الحادي عشر','الصف الثاني عشر'].map(g=>`<option>${g}</option>`).join('')}</select><select id="sk"><option value="">كل المهارات</option></select></div>
   <p class="note" id="cnt">جارٍ تحميل الدروس…</p><div class="grid" id="g"></div><div class="more"><button class="btn green" id="mo" hidden>عرض المزيد</button></div>`;
  if(k==='draw') body=`<div class="grid"><a class="card" href="https://3asafeer.com/ar/draw_and_paint" target="_blank" rel="noopener"><div class="th" style="background:#fdf1e6"><img src="img/blue-bird-paint.webp" alt="" style="object-fit:contain"></div><div class="bd"><h3>افتح لوحة الرسم والتلوين</h3><div class="ext">تفتح لوحة الرسم التفاعلية في صفحة جديدة</div></div></a></div>`;
- app.innerHTML=hero(s)+`<section class="band"><div class="wrap"><h2 class="sec-t">موارد تعليمية مجانيّة</h2>${tabs(k)}${body}</div></section>`;
+ app.innerHTML=hero(s)+`<section class="band"><div class="wrap"><h2 class="sec-t">موارد تعليمية</h2>${tabs(k)}${body}</div></section>`;
  if(k==='read'){const r=()=>{const q=$('#q').value.trim(),f=$('#f').value;const L=DATA.books.filter(b=>(!f||b.lv===f)&&(!q||b.t.includes(q)));$('#g').innerHTML=L.length?L.map(bookCard).join(''):'<p class="empty">لا توجد قصص مطابقة</p>'};$('#q').oninput=r;$('#f').onchange=r;r()}
  if(k==='learn') learn();
 }
