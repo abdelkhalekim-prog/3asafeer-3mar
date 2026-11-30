@@ -418,13 +418,13 @@ function bindHearts(){document.querySelectorAll('.hrt').forEach(h=>h.onclick=e=>
 const VSER={id:'forest',t:'مغامرة عمر في الغابة',d:'حكاية متحركة من سبعة أجزاء، أبطالها عُمر وإخوته.',cv:'img/video/forest.webp'};
 const VIDS=['1-iXlmhho5IhkPszlMRdpU58Mw2MMi_5P','1E8KUcHQcEnaqq9NGMvUvXqHZ6TxZ1Dt_','1s12T6MS8EYm06YHzbUGr2iQfcW55kEEI','1pem7LQehnqsUDD7QYZfnZcrhi66tMaxL','1Hv_3-0ds7-l6HTDWEgHPSGqLWyo78AEI','1E__mb20ffTjFeyaP95A_CJyLMcVxEBOG','1mDwuL_fUEpPPdcZQL5mWKOecw6iqFG7h'];
 const PN=['الأول','الثاني','الثالث','الرابع','الخامس','السادس','السابع'];
-const vcard=i=>`<button class="vc" data-v="${i}"><div class="th"><img loading="lazy" src="video/forest/p${i}.webp" alt=""><span class="bd">الجزء ${PN[i]}</span><span class="pb">${ic('play',1)}</span></div><div class="tx"><b>${VSER.t}</b><span>الجزء ${PN[i]} من ${VIDS.length}</span></div></button>`;
+const vcard=i=>`<button class="vc" data-v="${i}"><div class="th"><img loading="lazy" src="video/forest/p${i}.webp?v=2" alt=""><span class="bd">الجزء ${PN[i]}</span><span class="pb">${ic('play',1)}</span></div><div class="tx"><b>${VSER.t}</b><span>الجزء ${PN[i]} من ${VIDS.length}</span></div></button>`;
 function bindV(){document.querySelectorAll('.vc').forEach(b=>b.onclick=()=>playV(+b.dataset.v))}
 let pendV=null;
 function playV(i){if(i<0||i>=VIDS.length)return;try{wa.pause();stopW()}catch(e){}
  const host=$('.vhero');if(!host){pendV=i;location.hash='videos';return}
  ls.set('omar-vlast',i);host.classList.add('playing');
- host.innerHTML=`<div class="vin"><video id="vv" src="video/forest/p${i}.mp4" poster="video/forest/p${i}.webp" controls playsinline autoplay preload="auto"></video>
+ host.innerHTML=`<div class="vin"><video id="vv" src="video/forest/p${i}.mp4?v=2" poster="video/forest/p${i}.webp?v=2" controls playsinline autoplay preload="auto"></video>
  <div class="vbar2"><button class="ib" id="vb" ${i<=0?'disabled':''} aria-label="الجزء السابق">${ic('next')}</button><b>${VSER.t} · الجزء ${PN[i]} <small>${i+1} / ${VIDS.length}</small></b><button class="ib" id="vn" ${i>=VIDS.length-1?'disabled':''} aria-label="الجزء التالي">${ic('prev')}</button></div></div>`;
  const v=$('#vv');v.play().catch(()=>{});v.onended=()=>{if(i+1<VIDS.length)playV(i+1)};
  $('#vn').onclick=()=>playV(i+1);$('#vb').onclick=()=>playV(i-1);
