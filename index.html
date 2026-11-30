@@ -225,7 +225,7 @@ const B=id=>DATA.books.find(b=>b.id===id),books=BEST.map(B).filter(Boolean),cat=
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const $=s=>document.querySelector(s),app=$('#app');
 const ls={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
-let FAV=ls.get('omar-fav',[]),PROG=ls.get('omar-prog',{});
+let FAV=ls.get('omar-fav',[]),PROG=ls.get('omar-prog',{});if(ls.get('omar-pv',0)<2){delete PROG['900'];delete PROG['902'];ls.set('omar-prog',PROG);ls.set('omar-pv',2)}
 const done=()=>books.filter(b=>PROG[b.id]>=b.p.length).length;
 const pct=b=>Math.min(100,Math.round((PROG[b.id]||0)/b.p.length*100));
 const paintStars=()=>$('#stn').textContent=done();paintStars();
