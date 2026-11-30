@@ -317,8 +317,11 @@ function openW(){playW(true)}
 $('#wmu').onclick=()=>{wMuted=!wMuted;ls.set('omar-mute',wMuted);wPaint();if(wMuted){wa.pause();setTimeout(()=>{wp.hidden=true},900)}else if(wa.paused)playW()};
 $('#wcl').onclick=stopW;
 wa.onended=()=>setTimeout(()=>{wp.hidden=true},700);
-let armed=false;const EV=['pointerdown','touchstart','touchend','click','keydown'];
-function armW(){if(armed)return;armed=true;const go=()=>{EV.forEach(t=>removeEventListener(t,go,true));armed=false;if(!book&&wa.paused&&!wMuted)playW()};EV.forEach(t=>addEventListener(t,go,true))}
+/* browsers allow sound only after a real tap: listen on the events that count as one (not pointerdown/touchstart), call play() right inside the tap, and keep listening until it actually starts */
+let armed=false;const EV=['pointerup','touchend','click','keydown'];
+const disarmW=()=>{EV.forEach(t=>removeEventListener(t,goW,true));armed=false};
+function goW(){if(book||wMuted||!wa.paused){disarmW();return}wa.currentTime=0;showW();const p=wa.play();if(p)p.then(()=>{disarmW();wp.classList.remove('wait')}).catch(()=>{})}
+function armW(){if(armed)return;armed=true;EV.forEach(t=>addEventListener(t,goW,true))}
 if(wMuted){showW();setTimeout(()=>{wp.hidden=true},2500)}else playW();
 /* router */
 function route(){const h=location.hash.slice(1);closeR();
