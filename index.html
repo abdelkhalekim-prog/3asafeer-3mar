@@ -21,9 +21,29 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Tajawal","Seg
 h1,h2,h3,b,.hd{font-family:"Alexandria","Tajawal",sans-serif;font-weight:700;line-height:1.3;margin:0}
 a{color:inherit;text-decoration:none}button,input{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.blg{display:inline-flex;align-items:center;gap:6px;line-height:0}
+.blg .mk img{height:40px}.blg .wrd img{height:30px}.blg.big .mk img{height:58px}.blg.big .wrd img{height:42px}
+.blg .shn{position:relative;display:inline-block;line-height:0}
+.blg .shn::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(105deg,transparent 40%,rgba(255,255,255,.95) 50%,transparent 60%) no-repeat;background-size:300% 100%;-webkit-mask:var(--m) center/100% 100% no-repeat;mask:var(--m) center/100% 100% no-repeat;animation:nbShine 3.6s ease-in-out infinite}
+.blg .mk{animation:nbBeat 3.6s ease-in-out infinite;transform-origin:50% 60%}.blg .mk::after{animation-delay:.9s}
+.blg .wrd img{animation:nbGlow 3.6s ease-in-out infinite}
+.blg .ecg{display:inline-block;width:48px;height:34px;margin-inline-start:-8px}.blg.big .ecg{width:64px;height:46px}
+.blg .ecg svg{width:100%;height:100%;overflow:visible}
+.blg .ecg path{fill:none;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+.blg .ecg .tr{stroke-opacity:.22}
+.blg .ecg .ln{stroke-dasharray:100;stroke-dashoffset:100;filter:drop-shadow(0 0 3px rgba(0,196,204,.8));animation:ecgDraw 3.6s linear infinite}
+.blg .ecg .hd{fill:#fff;stroke:#00C4CC;stroke-width:3;filter:drop-shadow(0 0 4px #00C4CC);animation:ecgHead 3.6s linear infinite}
+@keyframes nbShine{0%{background-position:0 0}45%,100%{background-position:100% 0}}
+@keyframes nbBeat{0%,60%,100%{transform:scale(1)}66%{transform:scale(1.1)}72%{transform:scale(.98)}78%{transform:scale(1.06)}86%{transform:scale(1)}}
+@keyframes nbGlow{0%,100%{filter:drop-shadow(0 0 0 rgba(0,196,204,0))}30%{filter:drop-shadow(0 0 6px rgba(0,196,204,.55))}}
+@keyframes ecgDraw{0%{stroke-dashoffset:100;opacity:1}45%{stroke-dashoffset:0;opacity:1}70%{stroke-dashoffset:0;opacity:1}85%,100%{stroke-dashoffset:0;opacity:0}}
+@keyframes ecgHead{0%,45%{opacity:1}55%,100%{opacity:0}}
+.tick b{background:#00C4CC!important;color:#10133A;overflow:hidden}
+.tick b::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,rgba(255,255,255,.75) 50%,transparent 65%) no-repeat;background-size:300% 100%;animation:nbShine 5s ease-in-out infinite}
+.tick{background:linear-gradient(90deg,#2b1460,#7D2AE8)!important}
 /* sidebar */
 .side{position:fixed;inset-block:0;inset-inline-start:0;width:var(--sw);background:var(--bg);border-inline-end:1px solid var(--line);padding:18px 16px;display:flex;flex-direction:column;gap:12px;overflow-y:auto;z-index:30}
-.side .lg{display:block;padding:4px 8px 8px}.side .lg img{height:74px}
+.side .lg{padding:6px 8px 10px}
 .srch{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:12px;padding:0 12px;background:var(--card);min-height:44px}
 .srch input{border:0;background:none;outline:0;flex:1;font-size:15px;min-height:42px}
 .grp{font-size:13px;color:var(--mute);padding:10px 10px 2px;font-weight:700}
@@ -94,7 +114,7 @@ html[data-dark] .strip{background:#3a2c10;color:#ffd98a}
 /* phone */
 .tabs{display:none}
 @media(max-width:900px){
- .side{display:none}.main{margin:0;padding-bottom:90px}.tb .lgm{display:block}.tb .lgm img{height:40px}.tb h1{display:none}.tb .srch{flex:1}
+ .side{display:none}.main{margin:0;padding-bottom:90px}.tb .lgm{display:block}.tb h1{display:none}.tb .srch{flex:1}
  .pg{padding:14px}.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.lc2,.promo{grid-template-columns:1fr}.qa{grid-template-columns:repeat(2,minmax(0,1fr))}
  .fan{height:220px}.fan img{width:72%}
  .tabs{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;inset-inline:0;bottom:0;z-index:40;background:var(--card);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
@@ -106,13 +126,13 @@ html[data-dark] .strip{background:#3a2c10;color:#ffd98a}
 </head>
 <body>
 <aside class="side">
- <a class="lg" href="#"><img src="img/omar-grad.png" alt="عمر"></a>
+ <div class="lg"><a class="blg big" href="#" aria-label="عمر، الرئيسية"><span class="shn mk" style="--m:url(img/mark.png)"><img src="img/mark.png" alt=""></span><span class="shn wrd" style="--m:url(img/word.png)"><img src="img/word.png" alt="عمر"></span><span class="ecg" aria-hidden="true"><svg viewBox="0 0 120 100"><defs><linearGradient id="eg1" x1="1" x2="0"><stop offset="0" stop-color="#7B33E6"/><stop offset=".18" stop-color="#00C4CC"/><stop offset="1" stop-color="#19D3B8" stop-opacity=".35"/></linearGradient></defs><path class="tr" stroke="url(#eg1)" d="M124 60H102L97 76L91 44L86 60H80L72 92L62 14L52 72L46 60H41L36 50L30 60H2"/><path class="ln" stroke="url(#eg1)" pathLength="100" d="M124 60H102L97 76L91 44L86 60H80L72 92L62 14L52 72L46 60H41L36 50L30 60H2"/><circle class="hd" r="5"><animateMotion dur="3.6s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;.45;1" calcMode="linear" path="M124 60H102L97 76L91 44L86 60H80L72 92L62 14L52 72L46 60H41L36 50L30 60H2"/></circle></svg></span></a></div>
  <label class="srch">🔍<input id="q1" type="search" placeholder="ابحث في القصص"></label>
  <nav id="sn"></nav>
  <button class="moon" id="dm1" aria-label="الوضع الليلي">🌙</button>
 </aside>
 <div class="main">
- <div class="tb"><a class="lgm" href="#"><img src="img/omar-grad.png" alt="عمر"></a><h1 id="ttl">الرئيسية</h1>
+ <div class="tb"><div class="lgm"><a class="blg" href="#" aria-label="عمر، الرئيسية"><span class="shn mk" style="--m:url(img/mark.png)"><img src="img/mark.png" alt=""></span><span class="shn wrd" style="--m:url(img/word.png)"><img src="img/word.png" alt="عمر"></span><span class="ecg" aria-hidden="true"><svg viewBox="0 0 120 100"><defs><linearGradient id="eg2" x1="1" x2="0"><stop offset="0" stop-color="#7B33E6"/><stop offset=".18" stop-color="#00C4CC"/><stop offset="1" stop-color="#19D3B8" stop-opacity=".35"/></linearGradient></defs><path class="tr" stroke="url(#eg2)" d="M124 60H102L97 76L91 44L86 60H80L72 92L62 14L52 72L46 60H41L36 50L30 60H2"/><path class="ln" stroke="url(#eg2)" pathLength="100" d="M124 60H102L97 76L91 44L86 60H80L72 92L62 14L52 72L46 60H41L36 50L30 60H2"/><circle class="hd" r="5"><animateMotion dur="3.6s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;.45;1" calcMode="linear" path="M124 60H102L97 76L91 44L86 60H80L72 92L62 14L52 72L46 60H41L36 50L30 60H2"/></circle></svg></span></a></div><h1 id="ttl">الرئيسية</h1>
   <label class="srch">🔍<input id="q2" type="search" placeholder="ابحث عن قصة…"></label><button class="ib" id="dm2" aria-label="الوضع الليلي">🌙</button></div>
  <div class="tick"><b>جديد</b><div class="tr" id="tk"></div></div>
  <main class="pg" id="app"></main>
