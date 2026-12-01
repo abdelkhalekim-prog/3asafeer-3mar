@@ -1,0 +1,1 @@
+  pg.add_style_tag(content='f.scroll_into_view_if_needed();pg.wait_for_timeout(300);f.screenshot(path='/tmp/bf.png')
