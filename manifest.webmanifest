@@ -1,0 +1,23 @@
+{
+ "name": "عُمَر إسلام محمد — حكايات بصوت عُمر",
+ "short_name": "عُمَر",
+ "lang": "ar",
+ "dir": "rtl",
+ "start_url": "/",
+ "display": "standalone",
+ "background_color": "#0B1033",
+ "theme_color": "#0153FF",
+ "icons": [
+  {
+   "src": "img/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "img/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
