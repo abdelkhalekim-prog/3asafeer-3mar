@@ -1,0 +1,265 @@
+{
+ "narration": "All story narration is the owner's own recordings (Omar's voice) — master track, never regenerated.",
+ "assets": [
+  {
+   "asset": "Cat meow",
+   "source": "Epidemic Sound (via Higgsfield)",
+   "id": "epidemic_sound:f5c2f203-7081-437c-b897-a5267b4cf8ca",
+   "license": "Epidemic Sound licence through the Higgsfield subscription — one download per use; not for redistribution as standalone audio",
+   "attribution": "not required",
+   "downloaded": "2026-12-01",
+   "category": "animal",
+   "used_in": "book 13 p1"
+  },
+  {
+   "asset": "Hen clucking",
+   "source": "Epidemic Sound (via Higgsfield)",
+   "id": "epidemic_sound:0e4c25d5-c7fb-4dc3-8e8f-58b15fd81fff",
+   "license": "Epidemic Sound licence through the Higgsfield subscription — one download per use; not for redistribution as standalone audio",
+   "attribution": "not required",
+   "downloaded": "2026-12-01",
+   "category": "animal",
+   "used_in": "book 13 p2"
+  },
+  {
+   "asset": "Cow moo",
+   "source": "Epidemic Sound (via Higgsfield)",
+   "id": "epidemic_sound:8baaa0dc-ee58-4434-915a-1c18658ac648",
+   "license": "Epidemic Sound licence through the Higgsfield subscription — one download per use; not for redistribution as standalone audio",
+   "attribution": "not required",
+   "downloaded": "2026-12-01",
+   "category": "animal",
+   "used_in": "book 13 p3"
+  },
+  {
+   "asset": "Dog barking",
+   "source": "Epidemic Sound (via Higgsfield)",
+   "id": "epidemic_sound:8cde9aa4-a6bc-4dcf-bfb8-b38ed67a18f4",
+   "license": "Epidemic Sound licence through the Higgsfield subscription — one download per use; not for redistribution as standalone audio",
+   "attribution": "not required",
+   "downloaded": "2026-12-01",
+   "category": "animal",
+   "used_in": "book 13 p4"
+  },
+  {
+   "asset": "Thrush chirping",
+   "source": "Epidemic Sound (via Higgsfield)",
+   "id": "epidemic_sound:3f62882b-7e83-49b2-b9c5-76300a2e8bba",
+   "license": "Epidemic Sound licence through the Higgsfield subscription — one download per use; not for redistribution as standalone audio",
+   "attribution": "not required",
+   "downloaded": "2026-12-01",
+   "category": "animal",
+   "used_in": "book 13 p5"
+  },
+  {
+   "asset": "Elephant trumpet",
+   "source": "Epidemic Sound (via Higgsfield)",
+   "id": "epidemic_sound:65f4ee1c-1721-4be2-8088-5ab722fde64a",
+   "license": "Epidemic Sound licence through the Higgsfield subscription — one download per use; not for redistribution as standalone audio",
+   "attribution": "not required",
+   "downloaded": "2026-12-01",
+   "category": "animal",
+   "used_in": "book 13 p6"
+  },
+  {
+   "asset": "Donkey braying",
+   "source": "Epidemic Sound (via Higgsfield)",
+   "id": "epidemic_sound:c70031fa-466b-4b1b-b534-3a8c0733b0d0",
+   "license": "Epidemic Sound licence through the Higgsfield subscription — one download per use; not for redistribution as standalone audio",
+   "attribution": "not required",
+   "downloaded": "2026-12-01",
+   "category": "animal",
+   "used_in": "book 13 p7"
+  },
+  {
+   "asset": "Sheep baa",
+   "source": "Epidemic Sound (via Higgsfield)",
+   "id": "epidemic_sound:35923611-5e7d-4ffc-b14a-4e4450a4e309",
+   "license": "Epidemic Sound licence through the Higgsfield subscription — one download per use; not for redistribution as standalone audio",
+   "attribution": "not required",
+   "downloaded": "2026-12-01",
+   "category": "animal",
+   "used_in": "book 13 p8"
+  },
+  {
+   "asset": "Lion roar",
+   "source": "Epidemic Sound (via Higgsfield)",
+   "id": "epidemic_sound:8a07bf38-a160-48cd-a6ce-d6db5c88fe03",
+   "license": "Epidemic Sound licence through the Higgsfield subscription — one download per use; not for redistribution as standalone audio",
+   "attribution": "not required",
+   "downloaded": "2026-12-01",
+   "category": "animal",
+   "used_in": "book 13 p9"
+  },
+  {
+   "asset": "Bongos",
+   "source": "Epidemic Sound (via Higgsfield)",
+   "id": "epidemic_sound:1304f31e-0b59-49d0-9e74-e80545ba151a",
+   "license": "Epidemic Sound licence through the Higgsfield subscription — one download per use; not for redistribution as standalone audio",
+   "attribution": "not required",
+   "downloaded": "2026-12-01",
+   "category": "music",
+   "used_in": "book 26 p2"
+  },
+  {
+   "asset": "Flute melody",
+   "source": "Epidemic Sound (via Higgsfield)",
+   "id": "epidemic_sound:27d4b5f6-bbff-493a-8bc0-0e319d87d95e",
+   "license": "Epidemic Sound licence through the Higgsfield subscription — one download per use; not for redistribution as standalone audio",
+   "attribution": "not required",
+   "downloaded": "2026-12-01",
+   "category": "music",
+   "used_in": "book 26 p3"
+  },
+  {
+   "asset": "Tiger roar",
+   "source": "Epidemic Sound (via Higgsfield)",
+   "id": "epidemic_sound:1251ac67-b07c-446c-a245-28b32da118ec",
+   "license": "Epidemic Sound licence through the Higgsfield subscription — one download per use; not for redistribution as standalone audio",
+   "attribution": "not required",
+   "downloaded": "2026-12-01",
+   "category": "animal",
+   "used_in": "book 26 p4"
+  },
+  {
+   "asset": "Hand cymbals",
+   "source": "Epidemic Sound (via Higgsfield)",
+   "id": "epidemic_sound:56cae1af-b2a1-482e-893b-57b9a08f65c7",
+   "license": "Epidemic Sound licence through the Higgsfield subscription — one download per use; not for redistribution as standalone audio",
+   "attribution": "not required",
+   "downloaded": "2026-12-01",
+   "category": "music",
+   "used_in": "book 26 p5"
+  },
+  {
+   "asset": "Elephant footsteps",
+   "source": "Epidemic Sound (via Higgsfield)",
+   "id": "epidemic_sound:fa3ce43a-4d00-4d8c-a477-16dcb4411cd5",
+   "license": "Epidemic Sound licence through the Higgsfield subscription — one download per use; not for redistribution as standalone audio",
+   "attribution": "not required",
+   "downloaded": "2026-12-01",
+   "category": "animal",
+   "used_in": "book 26 p6"
+  },
+  {
+   "asset": "Car pass-by revs",
+   "source": "Epidemic Sound (via Higgsfield)",
+   "id": "epidemic_sound:6566e769-147c-49de-8544-ad8ff75975dd",
+   "license": "Epidemic Sound licence through the Higgsfield subscription — one download per use; not for redistribution as standalone audio",
+   "attribution": "not required",
+   "downloaded": "2026-12-01",
+   "category": "action",
+   "used_in": "book 912 p1,p11"
+  },
+  {
+   "asset": "Owl hooting",
+   "source": "Epidemic Sound (via Higgsfield)",
+   "id": "epidemic_sound:fec97444-f8be-4503-8e55-8f99c33df2b8",
+   "license": "Epidemic Sound licence through the Higgsfield subscription — one download per use; not for redistribution as standalone audio",
+   "attribution": "not required",
+   "downloaded": "2026-12-01",
+   "category": "animal",
+   "used_in": "book 917 p5"
+  },
+  {
+   "asset": "Thunder strike + rain",
+   "source": "Epidemic Sound (via Higgsfield)",
+   "id": "epidemic_sound:6aaf1332-3f4c-4243-b3f4-7a4dd07fb1b1",
+   "license": "Epidemic Sound licence through the Higgsfield subscription — one download per use; not for redistribution as standalone audio",
+   "attribution": "not required",
+   "downloaded": "2026-12-01",
+   "category": "nature",
+   "used_in": "book 917 p12"
+  },
+  {
+   "asset": "Stick snap",
+   "source": "Epidemic Sound (via Higgsfield)",
+   "id": "epidemic_sound:aa5830b7-81ca-4789-b422-d943f2f352dc",
+   "license": "Epidemic Sound licence through the Higgsfield subscription — one download per use; not for redistribution as standalone audio",
+   "attribution": "not required",
+   "downloaded": "2026-12-01",
+   "category": "action",
+   "used_in": "book 917 p18"
+  },
+  {
+   "asset": "Humpback whale",
+   "source": "Epidemic Sound (via Higgsfield)",
+   "id": "epidemic_sound:6a7b0a3f-6cb8-457b-aa2f-c6f85d913deb",
+   "license": "Epidemic Sound licence through the Higgsfield subscription — one download per use; not for redistribution as standalone audio",
+   "attribution": "not required",
+   "downloaded": "2026-12-01",
+   "category": "animal",
+   "used_in": "book 914 p19"
+  },
+  {
+   "asset": "Doorbell",
+   "source": "Epidemic Sound (via Higgsfield)",
+   "id": "epidemic_sound:fc3cd76e-cc0f-4064-994c-0be2f4fc80ca",
+   "license": "Epidemic Sound licence through the Higgsfield subscription — one download per use; not for redistribution as standalone audio",
+   "attribution": "not required",
+   "downloaded": "2026-12-01",
+   "category": "action",
+   "used_in": "book 900 p23"
+  },
+  {
+   "asset": "Water splash",
+   "source": "Epidemic Sound (via Higgsfield)",
+   "id": "epidemic_sound:170ac8d7-4bac-4684-a5f9-e5970c47f423",
+   "license": "Epidemic Sound licence through the Higgsfield subscription — one download per use; not for redistribution as standalone audio",
+   "attribution": "not required",
+   "downloaded": "2026-12-01",
+   "category": "action",
+   "used_in": "book 900 p27"
+  },
+  {
+   "asset": "Kick + crowd cheer",
+   "source": "Epidemic Sound (via Higgsfield)",
+   "id": "epidemic_sound:6dba52e8-9b99-4f32-952d-69cf2cad5f0e",
+   "license": "Epidemic Sound licence through the Higgsfield subscription — one download per use; not for redistribution as standalone audio",
+   "attribution": "not required",
+   "downloaded": "2026-12-01",
+   "category": "action",
+   "used_in": "book 900 p30"
+  },
+  {
+   "asset": "Forest ambience",
+   "source": "Epidemic Sound (via Higgsfield)",
+   "id": "epidemic_sound:2626c36b-5e63-4855-9648-ec66f4e48b5e",
+   "license": "Epidemic Sound licence through the Higgsfield subscription — one download per use; not for redistribution as standalone audio",
+   "attribution": "not required",
+   "downloaded": "2026-12-01",
+   "category": "ambience",
+   "used_in": "audio/amb/forest.mp3 (903,905,917)"
+  },
+  {
+   "asset": "Gentle sea waves",
+   "source": "Epidemic Sound (via Higgsfield)",
+   "id": "epidemic_sound:7490ae84-fff5-4f15-9f2a-23cdec962a0e",
+   "license": "Epidemic Sound licence through the Higgsfield subscription — one download per use; not for redistribution as standalone audio",
+   "attribution": "not required",
+   "downloaded": "2026-12-01",
+   "category": "ambience",
+   "used_in": "audio/amb/sea.mp3 (914)"
+  },
+  {
+   "asset": "Night crickets",
+   "source": "Epidemic Sound (via Higgsfield)",
+   "id": "epidemic_sound:7078c562-3427-4b1c-8c1e-d986b8c86d78",
+   "license": "Epidemic Sound licence through the Higgsfield subscription — one download per use; not for redistribution as standalone audio",
+   "attribution": "not required",
+   "downloaded": "2026-12-01",
+   "category": "ambience",
+   "used_in": "audio/amb/night.mp3 (915)"
+  },
+  {
+   "asset": "Mountain wind",
+   "source": "Epidemic Sound (via Higgsfield)",
+   "id": "epidemic_sound:9e682f3c-da0f-403a-96b4-ebe9e8a2d582",
+   "license": "Epidemic Sound licence through the Higgsfield subscription — one download per use; not for redistribution as standalone audio",
+   "attribution": "not required",
+   "downloaded": "2026-12-01",
+   "category": "ambience",
+   "used_in": "audio/amb/wind.mp3 (911)"
+  }
+ ]
+}
