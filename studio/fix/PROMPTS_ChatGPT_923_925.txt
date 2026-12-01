@@ -1,88 +1,26 @@
-تصحيح صور 923 و924 و925 في ChatGPT
-=========================================
-الطريقة: في كل رسالة ارفع صورة المشهد من فولدر scenes_now، ومعاها صور الشخصيات المكتوبة من فولدر characters. بعدين الصق البرومبت.
-احفظ الناتج بنفس اسم صورة المشهد، مثلًا 923_04.png، وابعتهم لي كلهم مرة واحدة.
+تصحيح صور 923 و924 و925 في ChatGPT (النسخة المختصرة)
+====================================================
+القصص اتعدّلت عشان أغلب الصور تفضل زي ما هي.
+المطلوب 3 برومبتات بس، وكل واحد بيتكرر على صور القصة بتاعته.
+ارفع صورة المشهد + صورة الشخصية، والصق البرومبت. احفظ الناتج بنفس الاسم، مثلًا 923_05.png.
 
-ابدأ بالبورتريه ده الأول، لأن عمو محمد موجود في 924 و925:
-------------------------------------------------------------------
-[0] AMO_MOHAMED   ارفع: photo_amo_mohamed.jpg + PORTRAIT_STYLE.jpg
-Turn the man in the first photo into a cartoon portrait in EXACTLY the same style as the second image (PORTRAIT_STYLE): premium 3D-cartoon storybook portrait, head and shoulders, soft pastel sky-blue to peach gradient background, warm friendly smile. Keep his real features recognizable: short dark hair, short beard, round full face, sturdy build, light pink shirt. Square 1:1, no text.
->> احفظها AMO_MOHAMED.png وارفعها مع كل مشهد فيه عمو محمد.
+① قصة 923: الراجل يتغير لعمو إيهاب (13 صورة: من 923_01 لـ 923_13)
+ارفع: صورة المشهد + EHAB.jpg
+---------------------------------------------------------------
+Edit the attached scene: replace ONLY the adult man's face and head with the man in the attached EHAB portrait (receding hairline, short dark hair on the sides, light stubble, same face). Keep his pose, body, navy jacket and everything else in the image exactly the same: composition, background, lighting, children, style (premium 3D animated cartoon). Wide 16:9, no text, no collage.
 
-القاعدة الثابتة: الصق السطر ده في آخر كل برومبت
-------------------------------------------------------------------
-KEEP: Edit the attached scene image. Keep the same composition, background, lighting, camera angle, art style (premium 3D animated cartoon) and every other character exactly as they are. Each added or replaced person must match their attached character portrait exactly (same face, hair, skin tone). Mama always wears a black niqab and black abaya. Wide 16:9, no text, no labels, no collage, no panels.
+② قصة 925: البنت أم الفيونكة البينك تتغير لعزة (12 صورة: 925_01 و03 و04 و05 و06 و07 و08 و09 و10 و11 و12 و13)
+ارفع: صورة المشهد + AZZA.jpg
+---------------------------------------------------------------
+Edit the attached scene: replace ONLY the little girl with the pink bow by the girl in the attached AZZA portrait (same face, same hair, no pink bow, her outfit from the portrait). Keep her pose and action, and keep everything else exactly the same: composition, background, lighting, all other characters, style (premium 3D animated cartoon). Wide 16:9, no text, no collage.
 
-════════════════════ 923: عمر ومملكة الجزر الطائرة ════════════════════
-التصحيح: الراجل اللي في الصور يتغير لعمو إيهاب، أبو ليلي وأيلا. ومشاهد 1 و2 و3 فيها الإخوة التلاتة بس.
+③ قصة 924: صورة واحدة بس (924_14)
+أولًا اعمل كرتون عمو محمد. ارفع photo_amo_mohamed.jpg + PORTRAIT_STYLE.jpg:
+Turn the man in the first photo into a cartoon portrait in EXACTLY the same style as the second image: premium 3D-cartoon storybook portrait, head and shoulders, soft pastel sky-blue to peach gradient background, warm smile. Keep his real features recognizable: short dark hair, short beard, round full face, sturdy build, light pink shirt. Square 1:1, no text.
+>> احفظها AMO_MOHAMED.png
 
-923_01   ارفع: OMAR, MOAZ, HAMZA
-Remove the adult man and the two curly-haired girls completely. Only the three brothers remain in the night bedroom: Omar and Moaz sitting up in their beds amazed, toddler Hamza standing in his crib holding the glowing golden teddy bear. + KEEP
+بعدين ارفع 924_14.jpg + AMO_MOHAMED.png:
+Edit the attached scene: add the man from the AMO_MOHAMED portrait standing on the grass next to the man in the white coat and the woman in the black niqab, opening his arms to welcome the running children. Keep everything else exactly the same. Wide 16:9, no text, no collage.
 
-923_02   ارفع: OMAR, MOAZ, HAMZA
-Remove the adult man and the two girls on the balcony. Only Omar carrying toddler Hamza, and Moaz climbing first up the glowing ladder of light. + KEEP
-
-923_03   ارفع: OMAR, MOAZ, HAMZA
-Remove the two girls and the adult man. Only the three brothers arrive on the cloud bridge: Omar holding toddler Hamza, Moaz holding Omar's hand, looking worried at one island slowly sinking. + KEEP
-
-923_04   ارفع: EHAB, LILI, AYLA
-Replace the adult man with Amo Ehab (attached EHAB portrait: receding hairline, light stubble) wearing casual adventure clothes (navy jacket, jeans, NOT a white coat), carrying a big backpack, walking behind his daughters Lili and Ayla. + KEEP
-
-923_05 حتى 923_13   (9 صور، نفس البرومبت لكل واحدة)   ارفع: الصورة + EHAB
-Replace the adult man with Amo Ehab from the attached EHAB portrait (receding hairline, light stubble, same face), keeping his pose, action and casual navy jacket outfit. Nothing else changes. + KEEP
-(في 923_06 هو اللي راكب الموتوسيكل أبو جناحات دهب.)
-
-════════════════════ 924: رحلة الصقر الأحمر إلى المريخ ════════════════════
-التصحيح: بابا وماما يسافروا مع ولادهم، وعمو محمد مع ولاده معتصم وعزة. حمزة دايمًا في حضن ماما. وفي الآخر اللي مستنيين على الأرض جدو محمد وتيتا منى.
-في كل مشاهد الفضاء، الكبار لابسين بدل فضاء بيضا زي الأطفال (ماما: النقاب الأسود باين جوه الخوذة الشفافة).
-
-924_02   ارفع: BABA, MAMA, AMO_MOHAMED
-Add three adults in white space suits walking with the team toward the rocket: Baba, Mama holding toddler Hamza's hand (her black niqab visible inside a clear helmet), and Amo Mohamed beside the older boy and the girl. + KEEP
-
-924_03   ارفع: BABA, MAMA, AMO_MOHAMED
-Inside the cockpit: Mama sits holding toddler Hamza on her lap, Baba and Amo Mohamed strapped in nearby seats, all excited during launch. + KEEP
-
-924_04   ارفع: BABA, MAMA
-Add Mama floating and holding floating toddler Hamza gently by the hand, and Baba floating and laughing near Moaz. + KEEP
-
-924_05   ارفع: MAMA, BABA, AMO_MOHAMED
-Add Mama seated holding toddler Hamza safely, Baba and Amo Mohamed seated behind, alarm lights flashing. + KEEP
-
-924_06   ارفع: BABA, MAMA, AMO_MOHAMED
-Add Baba, Mama carrying toddler Hamza, and Amo Mohamed in white space suits stepping out onto Mars with the bouncing children. + KEEP
-
-924_07   ارفع: BABA, AMO_MOHAMED
-Add Baba and Amo Mohamed in white space suits sitting in the back seat of the rover; Moaz keeps driving and Omar holds the signal tracker. + KEEP
-
-924_08   ارفع: OMAR, BABA, AMO_MOHAMED
-Replace the soldier in the beige uniform with Baba in a space suit, add Amo Mohamed holding the rope too; remove the toddler; Omar is at the FRONT of the rope line leading. + KEEP
-
-924_09   ارفع: OMAR, MOAZ, AZZA, BABA, AMO_MOHAMED
-Replace the soldier with Baba, add Amo Mohamed kneeling next to Azza; remove the toddler and the older teen boy. Only Omar, Moaz, Azza, Baba and Amo Mohamed dig out the star robot. + KEEP
-
-924_10   ارفع: AMGAD, MAMA, HAMZA, MOATASEM
-Inside the ship only: Amo Amgad, Mama holding toddler Hamza on her lap while he presses the big red fan button, and Moatasem at the radio. Remove the other children. + KEEP
-
-924_11   ارفع: OMAR, AZZA, MOAZ, BABA, AMO_MOHAMED
-Replace the soldier with Baba, add Amo Mohamed holding the map with Azza; remove the toddler and the teen boy. Omar sprays the solar panels. + KEEP
-
-924_12   ارفع: BABA, MAMA, AMO_MOHAMED
-Add Baba, Mama holding toddler Hamza, and Amo Mohamed watching the hologram with everyone. + KEEP
-
-924_13   ارفع: BABA, MAMA, AMO_MOHAMED
-Toddler Hamza is asleep on Mama's lap (not on the girl's lap). Add Baba and Amo Mohamed sitting with the group under the two moons. + KEEP
-
-924_14   ارفع: GEDO_MOHAMED, TITA_MONA, BABA, MAMA, AMO_MOHAMED
-The two people waiting on the grass become Gedo Mohamed (white knitted cap) and Tita Mona, opening their arms. Baba, Mama carrying Hamza and Amo Mohamed come down from the rocket with the children. Amgad keeps saluting. + KEEP
-
-════════════════════ 925: وادي الديناصورات المفقود ════════════════════
-التصحيح: البنت أم الفيونكة البينك (نور) تتغير لعزة، وعمو محمد أبو معتصم وعزة يتضاف مع المجموعة.
-
-925_01, 925_03, 925_04, 925_06, 925_07, 925_09, 925_10, 925_11, 925_12, 925_13   ارفع: الصورة + AZZA + AMO_MOHAMED
-Replace the girl with the pink bow with Azza from the attached AZZA portrait (same face and hair, no pink bow, her own colorful outfit). Add Amo Mohamed (attached portrait) as part of the group, close to Azza and the teen boy, in casual explorer clothes. + KEEP
-(في 925_12 عمو محمد راكب على ظهر تيروصور. وفي 925_11 جدو شايل حمزة.)
-
-925_05, 925_08   ارفع: الصورة + AZZA
-Replace the girl with the pink bow with Azza from the attached AZZA portrait. + KEEP
-
-ملاحظة: لو صورة طلعت كولاج أو فيها كلام أو وش غلط، قول لـ ChatGPT: "same image again, single full scene, no text, fix the face to match the portrait".
+لو صورة طلعت كولاج أو فيها كلام أو وش غلط، قول له:
+"same image again, single full scene, no text, fix the face to match the portrait"
