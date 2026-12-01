@@ -1,0 +1,6 @@
+Higgsfield — GPT Image 2.6 — 16:9 — 2K
+ارفع لوحة الشخصيات كمرجع، وحط البرومبت ده:
+
+Premium children's picture-book cover illustration, rich 3D-cartoon storybook style consistent with the series, cinematic composition, warm expressive lighting. Adventure book cover: the grand neoclassical pink-red facade of the Egyptian Museum in Tahrir Square, Cairo, with its lotus pond garden; in front, a glowing secret doorway shaped like a golden scarab opens in an ancient stone wall; Omar (9) and Moaz (5) peeking through it with excitement into a torch-lit corridor of hieroglyphs; uncle Amgad with a map and determined smile, a young woman with a museum guide booklet; toddler Hamza in Mama's arms pointing at the scarab. Warm golden light, magical dust. Characters must match the attached reference sheet exactly (faces, hairstyles, skin tones, outfits); Mama always in a black niqab and black abaya. Leave clean space at the top for the title. No text, no letters, no logos, no watermark.
+
+بعد التوليد: احفظ الصورة باسم cover.png في studio/933/ وأنا أعمل الغلاف واللوجو والمصغّر.
