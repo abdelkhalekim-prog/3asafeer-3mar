@@ -260,6 +260,15 @@
    "downloaded": "2026-12-01",
    "category": "ambience",
    "used_in": "audio/amb/wind.mp3 (911)"
+  },
+  {
+   "asset": "Quran recitation clips (Mishary Alafasy, murattal)",
+   "source": "quranicaudio.com / Quran.com QDC (verse timings)",
+   "license": "Freely distributed recitation for non-commercial use; verses inserted unaltered except trimming to the quoted words",
+   "attribution": "الشيخ مشاري العفاسي",
+   "downloaded": "2026-12-01",
+   "category": "quran",
+   "used_in": "910 p12; 914 p10; 916 p8,p10,p11; 922 p4,5,6,11,14,16,18,20,21,22"
   }
  ]
 }
