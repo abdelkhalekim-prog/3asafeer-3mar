@@ -1,0 +1,527 @@
+# صور مشاهد القصص من ChatGPT — بنفس شكل Higgsfield
+
+## الطريقة (لكل قصة شات جديد)
+1. افتح شات جديد في ChatGPT، وارفع صورتين: REF/STYLE.jpg و REF/cast_{رقم القصة}.jpg
+2. ابعت «رسالة البداية» تحت مرة واحدة في أول الشات.
+3. بعدها ابعت برومبت كل مشهد لوحده، وصورة واحدة في كل رسالة.
+4. احفظ كل صورة باسم رقمها، زي 925_1.png و 925_2.png، وارفعهم كلهم على الدرايف في فولدر اسمه scenes وابعتلي اللينك.
+5. لو وش شخصية طلع مختلف عن الشيت، اكتب: «Redo — keep the faces exactly like the character sheet».
+
+## رسالة البداية (انسخها كما هي)
+You are the illustrator of a children's picture-book series. The first attached image (STYLE) shows the exact art style you must match in every picture: premium 3D-cartoon storybook style, soft rounded shapes, rich warm cinematic lighting, saturated but gentle colors, big expressive eyes, detailed magical backgrounds. The second attached image is the CHARACTER SHEET: every character must look exactly like their portrait (same face, hair, skin tone, age, outfit). Rules for every image: wide landscape 16:9, no text, no letters, no logos, no watermark; Mama Asmaa always wears a black niqab and black abaya (only eyes visible); keep characters friendly and never scary. I will send one scene at a time — create one image per message. Reply "ready" now.
+
+
+==============================
+## قصة 924 — رحلة الصقر الأحمر إلى المريخ  (2 صورة)
+ارفع: STYLE.jpg + cast_924.jpg ثم رسالة البداية
+
+— 924_13.png  (قمران)
+Scene 13: Night on Mars: the team sits outside the ship looking at two small moons in the dark sky, Earth a tiny blue dot, toddler Hamza asleep on Azza's lap. Characters in this image: Omar (9, boy), Moaz (5, boy), Hamza (1, toddler), Azza (8, girl), Moatasem (13, boy), Uncle Amgad. Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 924_14.png  (العودة)
+Scene 14: The Red Falcon lands back on Earth at sunrise; Mama and Baba waiting and waving; the children run out holding the little star robot, Amgad saluting proudly. Characters in this image: Omar (9, boy), Moaz (5, boy), Hamza (1, toddler), Uncle Amgad, Moatasem (13, boy), Azza (8, girl), Mama Asmaa (niqab), Baba Islam (father). Match the style and character sheet exactly. Wide 16:9, no text.
+
+
+==============================
+## قصة 925 — وادي الديناصورات المفقود  (13 صورة)
+ارفع: STYLE.jpg + cast_925.jpg ثم رسالة البداية
+
+— 925_1.png  (سن العملاق)
+Scene 1: Grandpa Mohamed (elderly, white knitted cap, striped polo) shows a huge fossil tooth in his palm on a farm porch; Omar, Moaz, Moatasem and Noor gather around amazed; toddler Hamza plays with a red ball. Characters in this image: Grandpa Mohamed, Omar (9, boy), Moaz (5, boy), Moatasem (13, boy), Noor (girl), Hamza (1, toddler). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 925_2.png  (الكرة الحمراء)
+Scene 2: Toddler Hamza's red ball bouncing into a dark hole hidden between old palm roots behind the farm; Moaz running after it; Omar shouting to stop. Characters in this image: Hamza (1, toddler), Moaz (5, boy), Omar (9, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 925_3.png  (كهف الفطر المضيء)
+Scene 3: A huge underground cave with glowing blue mushrooms and crystals, a stone staircase descending, grandpa with a lantern leading the children. Characters in this image: Grandpa Mohamed, Omar (9, boy), Moaz (5, boy), Moatasem (13, boy), Noor (girl), Hamza (1, toddler). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 925_4.png  (العمالقة اللطاف)
+Scene 4: A herd of long-necked dinosaurs eating treetops in a lush valley; the children and grandpa hiding behind giant ferns staring up, toddler Hamza waving. Characters in this image: Omar (9, boy), Moaz (5, boy), Hamza (1, toddler), Grandpa Mohamed, Noor (girl). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 925_5.png  (البيضة الضائعة)
+Scene 5: In a nest of leaves near the river, a large speckled dinosaur egg rolled away from its nest; Noor kneeling next to it gently, Omar looking around. Characters in this image: Noor (girl), Omar (9, boy), Moaz (5, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 925_6.png  (آثار الأقدام)
+Scene 6: The team follows three-toed footprints and big round footprints across mud; Moatasem measuring a footprint with his arm; grandpa carrying the egg wrapped in his jacket. Characters in this image: Moatasem (13, boy), Grandpa Mohamed, Omar (9, boy), Moaz (5, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 925_7.png  (صياد النهر)
+Scene 7: A giant Spinosaurus with a tall sail on its back standing in the river catching a huge fish, water splashing; the team frozen on a fallen log bridge above. Characters in this image: Omar (9, boy), Moaz (5, boy), Moatasem (13, boy), Noor (girl), Grandpa Mohamed. Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 925_8.png  (ذو القرون الثلاثة)
+Scene 8: A baby Triceratops with three tiny horns stuck in a tangle of thorny vines, crying; Moaz and Moatasem pulling the vines away carefully. Characters in this image: Moaz (5, boy), Moatasem (13, boy), Omar (9, boy), Noor (girl). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 925_9.png  (الوحش ذو اليدين القصيرتين)
+Scene 9: A Tyrannosaurus rex bursting through trees roaring, tiny arms visible; the children and grandpa running and diving into a muddy pit, the baby triceratops with them. Characters in this image: Omar (9, boy), Moaz (5, boy), Hamza (1, toddler), Grandpa Mohamed, Moatasem (13, boy), Noor (girl). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 925_10.png  (العش)
+Scene 10: A big nest of leaves on a hill; a mother herbivore dinosaur looking worried; grandpa gently places the egg in the nest; the egg cracks and a baby head pops out. Characters in this image: Grandpa Mohamed, Omar (9, boy), Moaz (5, boy), Noor (girl), Hamza (1, toddler). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 925_11.png  (البركان يستيقظ)
+Scene 11: The volcano erupting in the distance with glowing lava and ash clouds, the ground shaking, the cave entrance far away, the team looking alarmed. Characters in this image: Omar (9, boy), Moaz (5, boy), Hamza (1, toddler), Grandpa Mohamed, Moatasem (13, boy), Noor (girl). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 925_12.png  (الطيران فوق الوادي)
+Scene 12: The children and grandpa riding on the backs of large friendly pterosaurs flying over the valley toward the cave exit, lava glowing below, toddler Hamza laughing in Omar's arms. Characters in this image: Omar (9, boy), Moaz (5, boy), Hamza (1, toddler), Grandpa Mohamed, Moatasem (13, boy), Noor (girl). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 925_13.png  (العودة للمزرعة)
+Scene 13: Back on the farm at sunset, everyone covered in dried mud laughing; grandpa holding a fern leaf and the red ball; a small three-toed footprint on the red ball. Characters in this image: Omar (9, boy), Moaz (5, boy), Hamza (1, toddler), Grandpa Mohamed, Moatasem (13, boy), Noor (girl). Match the style and character sheet exactly. Wide 16:9, no text.
+
+
+==============================
+## قصة 926 — لغز الآثار المضيئة في صيدلية بابا  (12 صورة)
+ارفع: STYLE.jpg + cast_926.jpg ثم رسالة البداية
+
+— 926_1.png  (الصندوق المختفي)
+Scene 1: A cozy neighborhood pharmacy before dawn, Baba in a white coat looking at an empty shelf spot with a ribbon tag, Omar and Moaz in jackets beside him, toddler Hamza in a stroller. Characters in this image: Baba Islam (father), Omar (9, boy), Moaz (5, boy), Hamza (1, toddler). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 926_2.png  (فريق التحقيق)
+Scene 2: Uncle Ehab (young doctor, short dark hair, blue scrubs and white coat), aunt Mariam with a sketchbook, and Lili (girl with two buns) arrive at the pharmacy door at dawn, excited. Characters in this image: Uncle Ehab (surgeon), Aunt Mariam, Lili (girl), Omar (9, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 926_3.png  (المشتبه به الأول)
+Scene 3: Moaz pointing dramatically at a delivery motorbike outside the window, a friendly delivery man drinking tea far away; Omar raising a hand to stop him. Characters in this image: Moaz (5, boy), Omar (9, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 926_4.png  (المصباح البنفسجي)
+Scene 4: Baba switches on a purple UV lamp in the dark pharmacy; on the floor tiny glowing yellow-green paw prints appear leading toward the back storeroom; everyone gasps. Characters in this image: Baba Islam (father), Omar (9, boy), Moaz (5, boy), Hamza (1, toddler), Lili (girl), Aunt Mariam, Uncle Ehab (surgeon). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 926_5.png  (الفرضية الأولى)
+Scene 5: Aunt Mariam's sketchbook page showing a drawn paw print next to a shoe print comparison; Omar and Moaz studying it; Moaz scratching his head. Characters in this image: Aunt Mariam, Omar (9, boy), Moaz (5, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 926_6.png  (الرسالة البيضاء)
+Scene 6: Lili finds a blank white paper under the counter; Baba warms it carefully near a desk lamp and brown hidden letters appear; everyone leaning in. Characters in this image: Lili (girl), Baba Islam (father), Omar (9, boy), Moaz (5, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 926_7.png  (البصمات)
+Scene 7: Omar dusting cocoa powder with a soft brush on the storeroom door handle, revealing small round prints; Lili holding the flashlight; toddler Hamza with cocoa on his nose. Characters in this image: Omar (9, boy), Lili (girl), Hamza (1, toddler), Uncle Ehab (surgeon). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 926_8.png  (صوت في الظلام)
+Scene 8: Dark storeroom with tall boxes, the purple light beam revealing glowing paw prints climbing up a pile of soft cardboard; tiny glowing eyes in the dark corner. Characters in this image: Omar (9, boy), Moaz (5, boy), Lili (girl), Baba Islam (father). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 926_9.png  (الحل)
+Scene 9: In the corner of the storeroom, a white mother cat lying inside the missing gift box lined with the soft red ribbon and tissue paper, nursing three tiny kittens; the vitamin bottles neatly pushed aside; everyone smiling. Characters in this image: Omar (9, boy), Moaz (5, boy), Hamza (1, toddler), Lili (girl), Baba Islam (father), Uncle Ehab (surgeon), Aunt Mariam. Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 926_10.png  (صندوق جديد)
+Scene 10: The whole team quickly repacking a new gift box with vitamins and toys while the mother cat and kittens rest in the old box on a blanket; Mariam drawing the kittens. Characters in this image: Omar (9, boy), Moaz (5, boy), Hamza (1, toddler), Lili (girl), Baba Islam (father), Uncle Ehab (surgeon), Aunt Mariam. Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 926_11.png  (في المستشفى)
+Scene 11: A bright children's hospital ward, kids in beds smiling and opening colorful gift boxes with kitten drawings; uncle Ehab, Omar, Moaz and Lili handing out gifts. Characters in this image: Uncle Ehab (surgeon), Omar (9, boy), Moaz (5, boy), Lili (girl). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 926_12.png  (دفتر المحقق)
+Scene 12: Evening at home: Omar writing in a detective notebook titled with a magnifying glass drawing (no letters), Moaz drawing the cat family, toddler Hamza asleep with his teddy, a photo of the kittens on the table. Characters in this image: Omar (9, boy), Moaz (5, boy), Hamza (1, toddler). Match the style and character sheet exactly. Wide 16:9, no text.
+
+
+==============================
+## قصة 927 — مملكة المرجان ووحش الشباك  (14 صورة)
+ارفع: STYLE.jpg + cast_927.jpg ثم رسالة البداية
+
+— 927_1.png  (قارب القاع الزجاجي)
+Scene 1: A glass-bottom boat on the turquoise Red Sea, aunt Wesam holding toddler Hamza looking through the glass floor at coral; aunt Samah in a wetsuit giving diving instructions to Omar and Moaz; Lili and Azza adjusting masks. Characters in this image: Uncle Wesam, Hamza (1, toddler), Aunt Samah, Omar (9, boy), Moaz (5, boy), Lili (girl), Azza (8, girl). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 927_2.png  (الغوص الأول)
+Scene 2: Underwater view: Omar, Moaz, Lili and Azza snorkeling and diving beside aunt Samah among vibrant corals, schools of yellow fish, rays of sunlight. Characters in this image: Omar (9, boy), Moaz (5, boy), Lili (girl), Azza (8, girl), Aunt Samah. Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 927_3.png  (اللؤلؤة المضيئة)
+Scene 3: Omar discovers a large open shell on the sand with a glowing white pearl inside; as he touches it, a soft light surrounds him and the other children. Characters in this image: Omar (9, boy), Moaz (5, boy), Lili (girl), Azza (8, girl). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 927_4.png  (ملكة السلاحف)
+Scene 4: A wise old sea turtle with a tiny coral crown swims toward the children, her flipper scarred with a fishing line; clownfish peeking from an anemone. Characters in this image: Omar (9, boy), Moaz (5, boy), Lili (girl), Azza (8, girl), Aunt Samah. Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 927_5.png  (سمكة المهرج)
+Scene 5: A brave little orange clownfish leading the group out of its anemone, Moaz swimming close to it smiling. Characters in this image: Moaz (5, boy), Omar (9, boy), Lili (girl). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 927_6.png  (سمكة الببغاء)
+Scene 6: A colorful parrotfish crunching coral and releasing a cloud of white sand; Azza laughing in surprise. Characters in this image: Azza (8, girl), Lili (girl), Omar (9, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 927_7.png  (السفينة الغارقة)
+Scene 7: An old sunken shipwreck covered in coral, dark doorway, a moray eel peeking from a porthole, the group entering cautiously with the glowing pearl as a light. Characters in this image: Omar (9, boy), Moaz (5, boy), Lili (girl), Azza (8, girl), Aunt Samah. Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 927_8.png  (وحش الشباك)
+Scene 8: A huge ghostly shape of an abandoned fishing net drifting with plastic bags and bottles, looking like a monster with trapped fish, a small turtle tangled inside; the children hiding behind the shipwreck. Characters in this image: Omar (9, boy), Moaz (5, boy), Lili (girl), Azza (8, girl), Aunt Samah. Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 927_9.png  (الخطة)
+Scene 9: Underwater planning huddle: Omar drawing a plan on Samah's slate, Lili and Azza listening, Moaz pointing at the net, clownfish and turtle queen watching. Characters in this image: Omar (9, boy), Moaz (5, boy), Lili (girl), Azza (8, girl), Aunt Samah. Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 927_10.png  (الأخطبوط الحكيم)
+Scene 10: A giant friendly orange octopus with curious eyes emerges from the coral and grabs the net with many arms, holding it still against the current while the team works. Characters in this image: Omar (9, boy), Moaz (5, boy), Lili (girl), Azza (8, girl), Aunt Samah. Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 927_11.png  (التحرير)
+Scene 11: Aunt Samah cutting the net, Omar freeing the tiny turtle, Moaz releasing a cloud of colorful fish, Lili and Azza collecting plastic bottles into a mesh bag. Characters in this image: Aunt Samah, Omar (9, boy), Moaz (5, boy), Lili (girl), Azza (8, girl). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 927_12.png  (عروس البحر)
+Scene 12: A gentle dugong (sea cow) glides out of a seagrass meadow carrying a glowing coral key on its back toward the children, the turtle queen hugging her grandchild. Characters in this image: Omar (9, boy), Moaz (5, boy), Lili (girl), Azza (8, girl), Aunt Samah. Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 927_13.png  (حفلة المرجان)
+Scene 13: A joyful underwater celebration: fish dancing in circles, the octopus waving, clownfish spinning around Moaz, the children laughing, sun rays sparkling. Characters in this image: Omar (9, boy), Moaz (5, boy), Lili (girl), Azza (8, girl), Aunt Samah. Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 927_14.png  (العودة للقارب)
+Scene 14: The children surfacing next to the boat holding up a mesh bag full of plastic; aunt Wesam and toddler Hamza cheering; a sea turtle and dugong visible below through the glass floor. Characters in this image: Omar (9, boy), Moaz (5, boy), Lili (girl), Azza (8, girl), Aunt Samah, Uncle Wesam, Hamza (1, toddler). Match the style and character sheet exactly. Wide 16:9, no text.
+
+
+==============================
+## قصة 928 — ليلة في المتحف: سر القناع الذهبي  (13 صورة)
+ارفع: STYLE.jpg + cast_928.jpg ثم رسالة البداية
+
+— 928_1.png  (دعوة نادرة)
+Scene 1: Sunset outside the Grand Egyptian Museum with the pyramids behind; grandpa Mohamed (white knitted cap) and grandma Mona (white hijab, black abaya) holding special invitation cards, the kids excited. Characters in this image: Grandpa Mohamed, Grandma Mona, Omar (9, boy), Moaz (5, boy), Hamza (1, toddler), Moatasem (13, boy), Azza (8, girl). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 928_2.png  (الملك الصغير)
+Scene 2: The children in front of a glass case holding a magnificent golden funerary mask with blue stripes, grandpa explaining, Azza taking notes, soft spotlight. Characters in this image: Grandpa Mohamed, Omar (9, boy), Moaz (5, boy), Azza (8, girl), Moatasem (13, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 928_3.png  (ظل في الظلام)
+Scene 3: Night inside the museum, the family on sleeping bags near the grand staircase, dim lights; a tall bandaged mummy-like silhouette moving behind the statues; toddler Hamza pointing at it. Characters in this image: Hamza (1, toddler), Omar (9, boy), Moaz (5, boy), Grandma Mona. Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 928_4.png  (القناع المزيف)
+Scene 4: The glass case with the golden mask, Moatasem shining a phone flashlight on it; the blue stripes look flat and painted, a tiny paint drip visible; Omar's magnifying glass. Characters in this image: Moatasem (13, boy), Omar (9, boy), Azza (8, girl). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 928_5.png  (الكبار ينضمون)
+Scene 5: Grandpa and grandma awake whispering with the kids by flashlight; grandpa calling the night guard on a radio; grandma holding Hamza. Characters in this image: Grandpa Mohamed, Grandma Mona, Omar (9, boy), Moatasem (13, boy), Hamza (1, toddler). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 928_6.png  (رسالة على الجدار)
+Scene 6: In a hall with a replica of the Rosetta Stone, fresh chalk symbols on the floor forming a cartouche with hieroglyphs (water wave, owl, vulture, cobra); Azza comparing them with the stone. Characters in this image: Azza (8, girl), Omar (9, boy), Moaz (5, boy), Moatasem (13, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 928_7.png  (فك الشفرة)
+Scene 7: Omar and Azza bent over the notebook decoding, Moaz holding the flashlight, Moatasem looking at the museum map pointing to the restoration lab. Characters in this image: Omar (9, boy), Azza (8, girl), Moaz (5, boy), Moatasem (13, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 928_8.png  (مخزن النماذج)
+Scene 8: A dim storage room full of replica statues and masks on shelves; dozens of identical golden masks; the kids looking overwhelmed. Characters in this image: Omar (9, boy), Moaz (5, boy), Azza (8, girl), Moatasem (13, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 928_9.png  (المومياء تهاجم)
+Scene 9: The bandaged thief bursting out from behind a sarcophagus replica, bandages unraveling, trying to grab the mask; Moatasem blocking the door, Omar holding the mask with Moaz. Characters in this image: Omar (9, boy), Moaz (5, boy), Moatasem (13, boy), Azza (8, girl). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 928_10.png  (سندوتش حمزة)
+Scene 10: The thief, half unwrapped and dizzy, slips on a sandwich dropped by toddler Hamza and falls into a pile of soft blankets; grandma Mona holding Hamza, guards rushing in. Characters in this image: Hamza (1, toddler), Grandma Mona, Grandpa Mohamed, Omar (9, boy), Moaz (5, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 928_11.png  (اعتراف اللص)
+Scene 11: The thief unmasked, a sheepish man sitting under guard; the museum director in a suit thanking the kids; the real golden mask safely carried by guards. Characters in this image: Omar (9, boy), Moaz (5, boy), Azza (8, girl), Moatasem (13, boy), Grandpa Mohamed, Grandma Mona. Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 928_12.png  (هدية المدير)
+Scene 12: The museum director giving the children small golden scarab-shaped badges; Azza's notebook with the hieroglyph table; the real mask back in its glass case shining. Characters in this image: Omar (9, boy), Moaz (5, boy), Hamza (1, toddler), Azza (8, girl), Moatasem (13, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 928_13.png  (شروق على الأهرامات)
+Scene 13: Dawn: the family standing on the museum's top terrace watching the sun rise behind the Giza pyramids, the children wearing their golden scarab badges, grandpa's arm around Omar. Characters in this image: Omar (9, boy), Moaz (5, boy), Hamza (1, toddler), Grandpa Mohamed, Grandma Mona, Moatasem (13, boy), Azza (8, girl). Match the style and character sheet exactly. Wide 16:9, no text.
+
+
+==============================
+## قصة 929 — حراس غابة اليراعات  (13 صورة)
+ارفع: STYLE.jpg + cast_929.jpg ثم رسالة البداية
+
+— 929_1.png  (خيمة تحت النجوم)
+Scene 1: A campsite at the edge of a forest at dusk: a big tent, Mama in a black niqab and abaya stirring a pot, aunt Mariam sketching, Omar, Moaz, Noor and Ayla around a small campfire, toddler Hamza with his teddy. Characters in this image: Mama Asmaa (niqab), Aunt Mariam, Omar (9, boy), Moaz (5, boy), Noor (girl), Ayla (little girl), Hamza (1, toddler). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 929_2.png  (الأنوار تنطفئ)
+Scene 2: Night forest: a few dim fireflies blinking weakly, then going dark one by one; the children looking worried; Noor holding her bubble wand. Characters in this image: Omar (9, boy), Moaz (5, boy), Noor (girl), Ayla (little girl). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 929_3.png  (لمعة)
+Scene 3: Close-up of a tiny firefly with big eyes sitting on toddler Hamza's finger, speaking; the children leaning in amazed, Mama and Mariam behind them surprised. Characters in this image: Hamza (1, toddler), Omar (9, boy), Moaz (5, boy), Noor (girl), Ayla (little girl), Mama Asmaa (niqab), Aunt Mariam. Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 929_4.png  (البومة الحكيمة)
+Scene 4: A large grey owl with golden eyes on a mossy branch turning its head almost all the way around; the group below with Mama's lantern. Characters in this image: Omar (9, boy), Moaz (5, boy), Noor (girl), Ayla (little girl), Mama Asmaa (niqab), Aunt Mariam, Hamza (1, toddler). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 929_5.png  (متاهة الفطر)
+Scene 5: A maze of giant glowing mushrooms in many colors; aunt Mariam drawing a map in her sketchbook while Ayla points at a repeating color pattern. Characters in this image: Aunt Mariam, Ayla (little girl), Omar (9, boy), Moaz (5, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 929_6.png  (القنفذ الخجول)
+Scene 6: A shy little hedgehog curled into a spiky ball on the path blocking a narrow bridge; Noor kneeling and speaking softly to it. Characters in this image: Noor (girl), Omar (9, boy), Hamza (1, toddler). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 929_7.png  (نهر الحجارة القافزة)
+Scene 7: A dark stream with stepping stones that sink when stepped on wrong; a big old turtle in the water offering its shell; Moaz hopping carefully, Mama holding Hamza. Characters in this image: Moaz (5, boy), Mama Asmaa (niqab), Hamza (1, toddler), Omar (9, boy), Ayla (little girl). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 929_8.png  (البرج المكسور)
+Scene 8: An old broken stone tower covered in ivy, at the top a huge messy nest full of shiny objects: spoons, keys, bottle caps, buttons, and in the center a glowing golden seed; a big black crow with glossy wings guarding it. Characters in this image: Omar (9, boy), Moaz (5, boy), Noor (girl), Ayla (little girl), Mama Asmaa (niqab), Aunt Mariam, Hamza (1, toddler). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 929_9.png  (التبادل)
+Scene 9: Noor blowing giant rainbow soap bubbles that shimmer in the lantern light toward the crow, who stares fascinated; Omar talking to the crow; Mama watching proudly. Characters in this image: Noor (girl), Omar (9, boy), Mama Asmaa (niqab). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 929_10.png  (البذرة تخفت)
+Scene 10: Back under a gigantic ancient oak with a kind face in its bark, the Light Seed placed in a hollow in its roots, glowing only faintly; the children worried; the moon rising. Characters in this image: Omar (9, boy), Moaz (5, boy), Noor (girl), Ayla (little girl), Mama Asmaa (niqab), Aunt Mariam, Hamza (1, toddler). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 929_11.png  (أغنية الغابة)
+Scene 11: Ayla singing with her eyes closed, Mama humming, toddler Hamza clapping, then the owl, hedgehog, frogs, turtle and crow joining; the Light Seed bursting into bright golden light and thousands of fireflies lighting up. Characters in this image: Ayla (little girl), Mama Asmaa (niqab), Hamza (1, toddler), Omar (9, boy), Moaz (5, boy), Noor (girl), Aunt Mariam. Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 929_12.png  (سماء من اليراعات)
+Scene 12: The forest fully lit by thousands of fireflies swirling around the children like a galaxy; aunt Mariam painting the scene; Lamaa the firefly hugging Hamza's finger. Characters in this image: Omar (9, boy), Moaz (5, boy), Hamza (1, toddler), Noor (girl), Ayla (little girl), Mama Asmaa (niqab), Aunt Mariam. Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 929_13.png  (العودة للخيمة)
+Scene 13: Late night at the campsite, the children asleep inside the tent, the crow on a nearby branch blowing bubbles with Noor's wand, fireflies outside, Mama and aunt Mariam smiling by the fire. Characters in this image: Mama Asmaa (niqab), Aunt Mariam, Omar (9, boy), Moaz (5, boy), Hamza (1, toddler), Noor (girl), Ayla (little girl). Match the style and character sheet exactly. Wide 16:9, no text.
+
+
+==============================
+## قصة 930 — خريطة جدو وكنز الجزيرة المنسية  (14 صورة)
+ارفع: STYLE.jpg + cast_930.jpg ثم رسالة البداية
+
+— 930_1.png  (الصندوق القديم)
+Scene 1: A dusty attic room at grandpa Mohamed's house; grandpa opening an old wooden chest; Omar unfolding a yellowed treasure map with a red X; Moaz, Lili and toddler Hamza crowding around. Characters in this image: Grandpa Mohamed, Omar (9, boy), Moaz (5, boy), Lili (girl), Hamza (1, toddler). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 930_2.png  (الفريق)
+Scene 2: On a small harbor: Khalo Mohamed (young uncle) preparing a wooden boat, uncle Ahmed with a big colorful kite, Moatasem carrying supplies, the kids in life jackets, grandpa waving from the dock. Characters in this image: Khalo Mohamed (uncle), Ahmed, Moatasem (13, boy), Omar (9, boy), Moaz (5, boy), Lili (girl), Hamza (1, toddler), Grandpa Mohamed. Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 930_3.png  (القرصان أبو شنب)
+Scene 3: A comic pirate with a giant curly mustache, eye patch and a talkative green parrot, eavesdropping from behind barrels on the dock, rubbing his hands greedily. Characters in this image: Omar (9, boy), Moaz (5, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 930_4.png  (البحر والبوصلة)
+Scene 4: Khalo Mohamed steering the boat across a sparkling sea, Omar holding the brass compass and the map, Lili pointing at the sun, Moaz and toddler Hamza looking through a toy spyglass. Characters in this image: Khalo Mohamed (uncle), Omar (9, boy), Lili (girl), Moaz (5, boy), Hamza (1, toddler), Moatasem (13, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 930_5.png  (الجزيرة المنسية)
+Scene 5: A small wild island with palm trees, rocks and a tiny ruined lighthouse; the boat landing on white sand; crabs scattering; the kids jumping out excited. Characters in this image: Omar (9, boy), Moaz (5, boy), Lili (girl), Hamza (1, toddler), Khalo Mohamed (uncle), Ahmed, Moatasem (13, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 930_6.png  (صخرة الجمل)
+Scene 6: The kids discover a big rock shaped like a camel head on the beach; Lili climbing on it pointing; an arrow carved long ago in the stone. Characters in this image: Lili (girl), Omar (9, boy), Moaz (5, boy), Moatasem (13, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 930_7.png  (كهف المد)
+Scene 7: A sea cave entrance half-filled with water; Moatasem explaining tides with drawings in the sand of the moon and the sea; the water level starting to rise. Characters in this image: Moatasem (13, boy), Omar (9, boy), Moaz (5, boy), Lili (girl). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 930_8.png  (سلطعونات الحارسة)
+Scene 8: Inside the cave, big blue coconut crabs guarding a narrow tunnel, clicking their claws; Moaz offering them a coconut piece from his bag; the crabs stepping aside. Characters in this image: Moaz (5, boy), Omar (9, boy), Lili (girl), Khalo Mohamed (uncle). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 930_9.png  (نهاية مسدودة)
+Scene 9: The tunnel ends at a smooth rock wall with no X anywhere; the kids looking around disappointed by flashlight; water dripping. Characters in this image: Omar (9, boy), Moaz (5, boy), Lili (girl), Moatasem (13, boy), Khalo Mohamed (uncle). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 930_10.png  (عين الطائرة الورقية)
+Scene 10: Uncle Ahmed flying a huge colorful kite high above the island with a small camera attached; the kids looking at a phone screen showing the island from above: palm trees forming a giant X shape. Characters in this image: Ahmed, Omar (9, boy), Moaz (5, boy), Lili (girl), Moatasem (13, boy), Hamza (1, toddler). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 930_11.png  (أبو شنب يهجم)
+Scene 11: The comic pirate jumping out from behind the lighthouse ruins with a toy sword, his parrot squawking; the kids standing together in front of the X spot; Khalo Mohamed crossing his arms calmly. Characters in this image: Omar (9, boy), Moaz (5, boy), Lili (girl), Moatasem (13, boy), Khalo Mohamed (uncle), Ahmed, Hamza (1, toddler). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 930_12.png  (الصندوق)
+Scene 12: The kids digging and pulling up a small rusty metal box under the X; Omar opening it: inside an old letter, a child's drawing, a few old coins, a small wooden boat toy, and a faded family photo. Characters in this image: Omar (9, boy), Moaz (5, boy), Lili (girl), Moatasem (13, boy), Hamza (1, toddler), Khalo Mohamed (uncle), Ahmed. Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 930_13.png  (قلب القرصان)
+Scene 13: The pirate wiping a tear with his mustache, the parrot comforting him; Omar handing him one of the old coins; everyone smiling. Characters in this image: Omar (9, boy), Moaz (5, boy), Lili (girl), Khalo Mohamed (uncle). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 930_14.png  (جدو والقارب الصغير)
+Scene 14: Back at the harbor at sunset, grandpa Mohamed holding his childhood wooden toy boat with tears of joy, the children hugging him, Khalo, Ahmed and Moatasem smiling. Characters in this image: Grandpa Mohamed, Omar (9, boy), Moaz (5, boy), Hamza (1, toddler), Lili (girl), Khalo Mohamed (uncle), Ahmed, Moatasem (13, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+
+==============================
+## قصة 931 — الأسد الذي فقد زئيره  (13 صورة)
+ارفع: STYLE.jpg + cast_931.jpg ثم رسالة البداية
+
+— 931_1.png  (قبعة المستكشف)
+Scene 1: A safari camp tent at dawn in the African savanna; uncle Ehab (young doctor, khaki outfit) placing an old explorer hat on Omar's head; Moaz, Azza, Noor and toddler Hamza watching; acacia trees and a sunrise. Characters in this image: Uncle Ehab (surgeon), Omar (9, boy), Moaz (5, boy), Azza (8, girl), Noor (girl), Hamza (1, toddler). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 931_2.png  (الملك الصامت)
+Scene 2: A majestic male lion lying on a big rock, opening his mouth to roar but only a tiny squeak comes out; a crowd of worried animals below: zebras, antelopes, a giraffe, meerkats. Characters in this image: Omar (9, boy), Moaz (5, boy), Uncle Ehab (surgeon), Azza (8, girl), Noor (girl). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 931_3.png  (فحص الطبيب)
+Scene 3: Uncle Ehab gently examining the lion's throat with a small flashlight while the lion opens his mouth; Omar holding the doctor bag, Noor patting the lion's huge paw. Characters in this image: Uncle Ehab (surgeon), Omar (9, boy), Noor (girl), Moaz (5, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 931_4.png  (طائر دليل العسل)
+Scene 4: A small brown honeyguide bird fluttering ahead from tree to tree, the children following it through tall golden grass; Moaz running in front. Characters in this image: Moaz (5, boy), Omar (9, boy), Azza (8, girl), Noor (girl). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 931_5.png  (الفيلة الجدة)
+Scene 5: A wise old elephant matriarch with long tusks next to a tall baobab tree with a bee hive high up; the honeyguide pointing; the elephant lifting Moaz carefully with her trunk toward the hive. Characters in this image: Moaz (5, boy), Omar (9, boy), Azza (8, girl), Noor (girl), Uncle Ehab (surgeon). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 931_6.png  (ذاكرة الفيلة)
+Scene 6: The elephant matriarch leading the group across dry cracked earth toward a hidden green valley, remembering an old water spring; the giraffe and zebras following. Characters in this image: Omar (9, boy), Azza (8, girl), Noor (girl), Uncle Ehab (surgeon), Moaz (5, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 931_7.png  (خطة الضباع)
+Scene 7: At dusk, a pack of sneaky hyenas whispering in a circle behind rocks, their leader grinning; Noor and Omar hiding behind a termite mound listening. Characters in this image: Noor (girl), Omar (9, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 931_8.png  (حراس السرقاط)
+Scene 8: A family of meerkats standing upright on a mound as sentries, one meerkat chief saluting Omar; the children kneeling to talk to them. Characters in this image: Omar (9, boy), Moaz (5, boy), Azza (8, girl), Noor (girl), Hamza (1, toddler). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 931_9.png  (جذع الشجرة المجوف)
+Scene 9: Moaz and Azza finding a huge hollow fallen tree trunk; Moaz shouting into it and his voice echoing loudly; toddler Hamza laughing and trying too. Characters in this image: Moaz (5, boy), Azza (8, girl), Hamza (1, toddler), Omar (9, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 931_10.png  (الضباع تقترب)
+Scene 10: Moonrise over the waterhole; hyenas creeping forward in the silver light; the giraffe watching from above; meerkats whistling; elephants forming a wall; the lion standing weak but proud. Characters in this image: Omar (9, boy), Moaz (5, boy), Azza (8, girl), Noor (girl), Uncle Ehab (surgeon). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 931_11.png  (الزئير العظيم)
+Scene 11: Toddler Hamza roaring into the hollow log held by Omar and Moaz, with Azza, Noor and uncle Ehab adding their voices; a gigantic sound wave bursting out; hyenas fleeing in panic with their tails between their legs. Characters in this image: Hamza (1, toddler), Omar (9, boy), Moaz (5, boy), Azza (8, girl), Noor (girl), Uncle Ehab (surgeon). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 931_12.png  (الزئير الحقيقي)
+Scene 12: Dawn: the lion on his rock after drinking spring water and honey, throwing back his head and letting out a mighty real roar; golden sunrise behind him; all animals and the children watching in awe. Characters in this image: Omar (9, boy), Moaz (5, boy), Hamza (1, toddler), Uncle Ehab (surgeon), Azza (8, girl), Noor (girl). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 931_13.png  (وداع السافانا)
+Scene 13: The safari jeep driving away at sunrise, the children waving, the lion, elephants, giraffe and meerkats on a ridge waving back; uncle Ehab driving, the explorer hat on Omar's head. Characters in this image: Uncle Ehab (surgeon), Omar (9, boy), Moaz (5, boy), Hamza (1, toddler), Azza (8, girl), Noor (girl). Match the style and character sheet exactly. Wide 16:9, no text.
+
+
+==============================
+## قصة 932 — بوابة الزمن: نار منارة الإسكندرية  (14 صورة)
+ارفع: STYLE.jpg + cast_932.jpg ثم رسالة البداية
+
+— 932_1.png  (تيكو يستيقظ)
+Scene 1: Rainy evening in the attic: Tiko (tiny round flying golden pocket-watch robot with glowing blue eyes and small golden wings) waking on a shelf; Omar, Moaz, Moatasem, Azza and Lili gathered; toddler Hamza crawling toward the glowing robot. Characters in this image: Omar (9, boy), Moaz (5, boy), Hamza (1, toddler), Moatasem (13, boy), Azza (8, girl), Lili (girl). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 932_2.png  (الإسكندرية القديمة)
+Scene 2: The children landing in an ancient Alexandria street at sunset: white marble buildings, columns, a busy harbor with wooden ships, and the gigantic three-tiered lighthouse towering over everything. Characters in this image: Omar (9, boy), Moaz (5, boy), Hamza (1, toddler), Moatasem (13, boy), Azza (8, girl), Lili (girl). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 932_3.png  (حارس المنارة)
+Scene 3: An old kind lighthouse keeper with a grey beard and a worried face at the lighthouse gate, wind rising, dark storm clouds coming from the sea. Characters in this image: Omar (9, boy), Moaz (5, boy), Moatasem (13, boy), Azza (8, girl), Lili (girl). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 932_4.png  (المكتبة الكبرى)
+Scene 4: The Great Library of Alexandria: endless shelves with thousands of papyrus scrolls in pigeonholes, oil lamps, scholars in white robes; Omar holding Hamza's hand, Azza and Lili amazed. Characters in this image: Omar (9, boy), Hamza (1, toddler), Azza (8, girl), Lili (girl). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 932_5.png  (ختم الشعلة)
+Scene 5: Lili climbing a tall wooden library ladder quickly, reaching a high shelf; toddler Hamza below pointing excitedly at a scroll with a flame-shaped wax seal on a lower shelf. Characters in this image: Lili (girl), Hamza (1, toddler), Omar (9, boy), Azza (8, girl). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 932_6.png  (سر الزاوية)
+Scene 6: Euclid unrolling the scroll on a table showing a diagram of a fire, a curved mirror and light rays going out to sea; Azza tracing the angle with her finger; Omar listening. Characters in this image: Azza (8, girl), Omar (9, boy), Hamza (1, toddler). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 932_7.png  (صعود المنارة)
+Scene 7: Inside the lighthouse: a wide spiral ramp going up, donkeys carrying bundles of firewood, Moatasem and Moaz climbing with the keeper, wind howling through windows. Characters in this image: Moatasem (13, boy), Moaz (5, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 932_8.png  (القمة في العاصفة)
+Scene 8: The top of the lighthouse in the storm: a huge fire blazing, a giant polished bronze mirror hanging crooked on a broken wooden frame; Moatasem and Moaz holding ropes; ships' lanterns tossing on dark waves far below. Characters in this image: Moatasem (13, boy), Moaz (5, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 932_9.png  (الرمل ينفد)
+Scene 9: Tiko flying up to the lighthouse top showing his hourglass more than half empty; Omar, Azza, Lili and Hamza arriving breathless with the scroll. Characters in this image: Omar (9, boy), Azza (8, girl), Lili (girl), Hamza (1, toddler), Moatasem (13, boy), Moaz (5, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 932_10.png  (شد الحبال)
+Scene 10: The whole team pulling thick ropes together to tilt the giant bronze mirror; Moatasem in front with the keeper, Moaz and Lili behind, Omar shouting directions, Azza watching the star mark on the floor. Characters in this image: Moatasem (13, boy), Moaz (5, boy), Lili (girl), Omar (9, boy), Azza (8, girl). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 932_11.png  (يد حمزة الصغيرة)
+Scene 11: Toddler Hamza grabbing the end of the slipping rope with both tiny hands and pulling with all his might, making a funny determined face; everyone grabbing again behind him; the mirror locking into place. Characters in this image: Hamza (1, toddler), Moaz (5, boy), Omar (9, boy), Moatasem (13, boy), Lili (girl), Azza (8, girl). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 932_12.png  (شعاع النور)
+Scene 12: A massive beam of golden light shooting out from the lighthouse mirror across the stormy sea, ships turning away from the rocks toward the safe harbor; the children cheering on top. Characters in this image: Omar (9, boy), Moaz (5, boy), Hamza (1, toddler), Moatasem (13, boy), Azza (8, girl), Lili (girl). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 932_13.png  (العودة)
+Scene 13: Tiko spinning, the blue vortex opening at the lighthouse top; the children waving goodbye to the keeper; then landing back in the attic, Hamza asleep in Omar's arms holding a tiny bronze star. Characters in this image: Omar (9, boy), Moaz (5, boy), Hamza (1, toddler), Moatasem (13, boy), Azza (8, girl), Lili (girl). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 932_14.png  (قلعة قايتباي)
+Scene 14: Next morning, the family visiting Qaitbay Citadel in modern Alexandria on a sunny day, the sea calm, Omar pointing at the ancient stones in the walls, Moaz holding the little bronze star, Hamza on Moatasem's shoulders. Characters in this image: Omar (9, boy), Moaz (5, boy), Hamza (1, toddler), Moatasem (13, boy), Azza (8, girl), Lili (girl). Match the style and character sheet exactly. Wide 16:9, no text.
+
+
+==============================
+## قصة 933 — عمر ومعاذ وسر المتحف المصري  (13 صورة)
+ارفع: STYLE.jpg + cast_933.jpg ثم رسالة البداية
+
+— 933_1.png  (صباح التحرير)
+Scene 1: Morning in Tahrir Square, Cairo: the real Egyptian Museum building with its pink-red neoclassical facade and arched entrance, the garden with a lotus/papyrus pond and an ancient granite sphinx; uncle Amgad in a smart casual jacket with Omar and Moaz holding his hands, a young woman and her younger sister with tickets, cartoon style. Characters in this image: Uncle Amgad, Omar (9, boy), Moaz (5, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 933_2.png  (خطة عمو أمجد)
+Scene 2: Inside the Egyptian Museum's grand atrium with natural light from the high ceiling; the colossal seated statue of Amenhotep III and Queen Tiye in the background; uncle Amgad kneeling like a commander, drawing a quick map on a small notebook, Omar and Moaz saluting playfully. Characters in this image: Uncle Amgad, Omar (9, boy), Moaz (5, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 933_3.png  (كنوز صغيرة عظيمة)
+Scene 3: Museum gallery: the Narmer Palette (dark green slate shield-shaped carved slab) in a glass case and, in another small case, the tiny ivory statuette of King Khufu (about the size of a finger); Omar leaning close with a magnifying glass, Moaz amazed, a young woman reading from a booklet. Characters in this image: Omar (9, boy), Moaz (5, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 933_4.png  (الجعران السحري)
+Scene 4: A quieter side gallery with Tanis treasures: a gold funerary mask of King Psusennes I and a silver coffin with a falcon head in glass cases; Moaz pressing a small golden scarab carving on an old stone wall panel; the wall begins to glow and turn like a revolving door, Omar grabbing Moaz's hand. Characters in this image: Omar (9, boy), Moaz (5, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 933_5.png  (الممر القديم)
+Scene 5: A torch-lit ancient Egyptian corridor with colorful hieroglyphs on the walls, a starry blue ceiling; Omar hugging Moaz reassuringly; a small friendly white-and-black ibis bird with a curved beak standing on a stone, looking kind. Characters in this image: Omar (9, boy), Moaz (5, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 933_6.png  (أين الولدان؟)
+Scene 6: Back in the Tanis gallery: uncle Amgad looking around alarmed but focused, a young woman checking a museum map, her younger sister talking to a museum guard; Baba Islam (bearded) and Mama Asmaa (black niqab and abaya) hurrying in with toddler Hamza. Characters in this image: Uncle Amgad, Baba Islam (father), Mama Asmaa (niqab), Hamza (1, toddler). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 933_7.png  (بلاط مفتاح الحياة)
+Scene 7: Ancient chamber floor of square stone tiles carved with different symbols (ankh, eye, snake, reed); some tiles sinking into sand; Omar stepping carefully only on ankh tiles while holding Moaz's hand, the ibis bird watching from a ledge. Characters in this image: Omar (9, boy), Moaz (5, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 933_8.png  (غرفة الرمال)
+Scene 8: The adults inside a chamber where golden sand slowly pours from slots in the walls; uncle Amgad pointing at a row of carved stars on the wall and counting, Baba pushing a stone lever, a young woman holding a flashlight; no panic, determined faces. Characters in this image: Uncle Amgad, Baba Islam (father). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 933_9.png  (ميزان الحق)
+Scene 9: A chamber with a giant golden balance scale; on one pan a red heart-shaped stone, the other pan empty; on a pedestal: a gold coin, a big diamond, and a single white ostrich feather; Omar reaching for the feather, Moaz watching hopefully, the ibis nodding; a painted papyrus scene on the wall. Characters in this image: Omar (9, boy), Moaz (5, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 933_10.png  (لقاء تحت النجوم)
+Scene 10: A grand hall with a deep blue ceiling full of golden stars and the painted sky-goddess arching across it; Baba Islam running to hug Omar and Moaz, uncle Amgad giving a proud thumbs-up, a young woman smiling with relief. Characters in this image: Baba Islam (father), Uncle Amgad, Omar (9, boy), Moaz (5, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 933_11.png  (التاجان)
+Scene 11: The exit gate carved with the scene of the Narmer Palette; two empty niches beside it; Omar holding a white tall crown model and uncle Amgad holding a red crown model, fitting them together into the double crown of Egypt; golden light bursting through the door crack. Characters in this image: Omar (9, boy), Uncle Amgad, Moaz (5, boy), Baba Islam (father). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 933_12.png  (لم الشمل)
+Scene 12: Back in the Tanis gallery: the revolving wall opening, the boys stepping out; Mama Asmaa (black niqab and abaya) hugging them tightly, toddler Hamza clapping happily, a little girl jumping with joy; the golden scarab now just a carving. Characters in this image: Mama Asmaa (niqab), Hamza (1, toddler), Omar (9, boy), Moaz (5, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 933_13.png  (خلاصة الرحلة)
+Scene 13: Sunset in the museum garden by the lotus pond and the granite sphinx; the whole group sitting on a bench with ice cream: Baba, Mama with Hamza, uncle Amgad, a young woman and her younger sister, Omar and Moaz; Omar counting lessons on his fingers. Characters in this image: Baba Islam (father), Mama Asmaa (niqab), Hamza (1, toddler), Uncle Amgad, Omar (9, boy), Moaz (5, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+
+==============================
+## قصة 934 — الهبوط على الجزيرة الغامضة  (12 صورة)
+ارفع: STYLE.jpg + cast_934.jpg ثم رسالة البداية
+
+— 934_1.png  (وداعًا مطروح!)
+Scene 1: Cairo airport departure hall: the whole family with suitcases: Baba Islam (beard), Mama Asmaa (black niqab and abaya) carrying toddler Hamza, uncle Amgad and a young woman, uncle Ehab (surgeon) and aunt Sara, girls Lili (two buns) and Ayla (white bow headband), Omar and Moaz with backpacks; big window with a plane outside. Characters in this image: Baba Islam (father), Mama Asmaa (niqab), Hamza (1, toddler), Uncle Amgad, Uncle Ehab (surgeon), Aunt Sara, Lili (girl), Ayla (little girl), Omar (9, boy), Moaz (5, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 934_2.png  (كيف تطير الطائرة؟)
+Scene 2: Inside a bright airplane cabin, window view of fluffy clouds and the plane wing; Baba explaining with his hand shaped like a wing, Omar and Moaz listening, Hamza asleep on Mama's lap, a smiling flight attendant passing. Characters in this image: Baba Islam (father), Omar (9, boy), Moaz (5, boy), Mama Asmaa (niqab), Hamza (1, toddler). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 934_3.png  (صوت الكابتن الهادئ)
+Scene 3: Calm cabin scene: seat-belt sign on, flight attendants calmly demonstrating the brace position, passengers listening; Mama holding Hamza securely, aunt Sara holding Ayla's hand, Omar in brace position, faces calm and focused; through the window: a green island with an old runway below. Characters in this image: Mama Asmaa (niqab), Hamza (1, toddler), Aunt Sara, Ayla (little girl), Omar (9, boy), Moaz (5, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 934_4.png  (الزحليقة الصفراء)
+Scene 4: The plane on a grassy old runway, a big yellow inflatable evacuation slide; Moaz sliding down happily with arms up, a flight attendant helping at the top, palm trees and turquoise sea around. Characters in this image: Moaz (5, boy), Omar (9, boy), Lili (girl), Ayla (little girl). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 934_5.png  (عيادة تحت النخيل)
+Scene 5: A shaded first-aid corner under palm trees: uncle Ehab (surgeon) bandaging a man's arm, aunt Sara putting a cold pack on a woman's raised ankle resting on a bag, Omar holding the open first-aid kit and handing gauze; calm, caring mood. Characters in this image: Uncle Ehab (surgeon), Aunt Sara, Omar (9, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 934_6.png  (خطة عمو أمجد)
+Scene 6: Uncle Amgad drawing a plan with a stick in the sand like a commander: circles for camp, water, signals; the pilot captain in uniform beside him explaining a small orange emergency device on the plane; Baba nodding, the young woman writing in a notebook. Characters in this image: Uncle Amgad, Baba Islam (father). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 934_7.png  (شلال وسرطان عملاق)
+Scene 7: A small sparkling waterfall in a lush jungle; Baba filling bottles, Moaz frozen in surprise as a giant blue-orange coconut crab climbs a palm trunk nearby; Lili and Ayla hiding behind Omar, uncle Amgad laughing calmly. Characters in this image: Baba Islam (father), Moaz (5, boy), Omar (9, boy), Lili (girl), Ayla (little girl), Uncle Amgad. Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 934_8.png  (فكرة حمزة اللامعة)
+Scene 8: Beach in the afternoon: toddler Hamza sitting on Mama's lap holding a shiny round metal lid, a bright sunbeam reflecting from it onto Omar's face; Omar's eyes widening with an idea; uncle Amgad turning around excited. Characters in this image: Hamza (1, toddler), Mama Asmaa (niqab), Omar (9, boy), Uncle Amgad. Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 934_9.png  (إشارات الاستغاثة)
+Scene 9: Wide beach view: the giant letters SOS written on the white sand with dark stones and palm leaves, three small campfires prepared in a triangle; children carrying stones in a line, uncle Amgad directing, aunt Sara and the young woman carrying palm leaves. Characters in this image: Uncle Amgad, Omar (9, boy), Moaz (5, boy), Lili (girl), Ayla (little girl), Aunt Sara. Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 934_10.png  (ليلة النجوم)
+Scene 10: Night on the beach: the family sitting around a warm campfire under a sky full of stars and the Milky Way; Mama telling a story, Hamza asleep on aunt Sara's shoulder, Lili and Ayla wrapped in airline blankets, Omar looking at the stars, uncle Ehab smiling. Characters in this image: Mama Asmaa (niqab), Aunt Sara, Hamza (1, toddler), Lili (girl), Ayla (little girl), Omar (9, boy), Uncle Ehab (surgeon). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 934_11.png  (الإنقاذ!)
+Scene 11: Morning: a coast-guard rescue helicopter hovering over the SOS letters, a white rescue ship approaching the shore; the family jumping, waving, Omar flashing the shiny lid toward the helicopter, Hamza clapping in Baba's arms. Characters in this image: Omar (9, boy), Moaz (5, boy), Hamza (1, toddler), Baba Islam (father), Lili (girl), Ayla (little girl). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 934_12.png  (الشاطئ الأجمل)
+Scene 12: A stunning Maldives beach with turquoise water and white sand, overwater bungalows in the distance; the whole family relaxing and playing: Ayla and Lili building a huge sandcastle, Moaz splashing, Omar and Baba swimming, Mama with Hamza under an umbrella, uncles Amgad and Ehab, aunt Sara and a young woman laughing. Characters in this image: Baba Islam (father), Mama Asmaa (niqab), Hamza (1, toddler), Omar (9, boy), Moaz (5, boy), Lili (girl), Ayla (little girl), Uncle Amgad, Uncle Ehab (surgeon), Aunt Sara. Match the style and character sheet exactly. Wide 16:9, no text.
+
+
+==============================
+## قصة 935 — معاذ ولصوص الليل  (18 صورة)
+ارفع: STYLE.jpg + cast_935.jpg ثم رسالة البداية
+
+— 935_cover.png  (الغلاف — اعمله الأول)
+Book cover, wide 16:9: Bedtime adventure book cover: tiny Moaz (5) in pajamas holding a glowing magic toothbrush like a sword, standing at the shining white ivory gate of a whimsical "mouth city" whose houses are giant shiny teeth with enamel domes; beside him aunt Samah as the kind commander of the tooth guards in shimmering pearl-white armor with a golden toothbrush staff and a red sash; cute mint-leaf soldiers; in the background three funny harmless villains: a yellow grumpy cavity king with a hammer and a crown of food crumbs, a sleepy purple-eyed yawning creature, and a pink jelly candy imp; a white kitten in the corner. Bright, playful, not scary. Leave clean space at the top for the title. No text.
+
+— 935_1.png  (مسحة سريعة)
+Scene 1: Cozy bedroom at night: Moaz in pajamas with a small plate of colorful candies, Mama Asmaa (black niqab and abaya) at the door gently calling him, a white kitten on the bed. Characters in this image: Moaz (5, boy), Mama Asmaa (niqab). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 935_2.png  (بوابة مدينة الفم)
+Scene 2: Magic white flash; tiny Moaz (ant-sized) standing in awe before a giant ivory-white gate with glowing letters (no readable text), stars of light around. Characters in this image: Moaz (5, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 935_3.png  (خالتو سماح قائدة الحراس)
+Scene 3: Aunt Samah appears glowing: kind smile, shimmering pearl-white armor, golden staff shaped like a toothbrush, red sash on her shoulder like a commander; tiny Moaz jumping with joy. Characters in this image: Aunt Samah, Moaz (5, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 935_4.png  (بيوت الأسنان ودرع المينا)
+Scene 4: Inside the whimsical mouth city: clean white streets, houses shaped like shiny teeth with glossy enamel domes glowing under light; Samah pointing, Moaz amazed. Characters in this image: Aunt Samah, Moaz (5, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 935_5.png  (عين اللعاب)
+Scene 5: A wide plaza in the middle of the mouth city with a sparkling clear spring of water flowing; Samah explaining, Moaz kneeling to look at the water. Characters in this image: Aunt Samah, Moaz (5, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 935_6.png  (لصوص الليل)
+Scene 6: On a hill above the tooth houses: a small funny grimy army advancing; in front a yellow grumpy cavity king "Soso" with a crown of sour food crumbs and a tiny hammer, a sleepy round creature "Na'san" with red droopy eyes yawning, and a bouncing shiny pink candy imp "Halooly" throwing sticky candy balls; Samah and Moaz on a small white cloud facing them (comic, not scary). Characters in this image: Aunt Samah, Moaz (5, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 935_7.png  (سر الحمض)
+Scene 7: Halooly throws a sticky pink candy ball at a tooth house; Soso taps the wall with his tiny hammer, small cracks on the shiny enamel; Samah explaining to frowning determined Moaz. Characters in this image: Aunt Samah, Moaz (5, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 935_8.png  (جيش النعناع وفرشاة النور)
+Scene 8: Over the hills appears a bright cheerful army of glowing mint candies led by a funny soldier "Nono" with a green mint-leaf shield; Samah handing tiny Moaz a sparkling magic toothbrush with star-glowing toothpaste. Characters in this image: Aunt Samah, Moaz (5, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 935_9.png  (درس الدوائر الصغيرة)
+Scene 9: Samah teaching Moaz to brush with small gentle circles on a giant tooth wall, including the back surfaces; glowing toothpaste drops flying and washing away pink sticky candy; Halooly retreating in panic (comic). Characters in this image: Aunt Samah, Moaz (5, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 935_10.png  (غبار نعسان)
+Scene 10: Na'san sneaking from behind, blowing heavy purple sleepy dust, Moaz's eyelids drooping; Nono running to wave a fresh mint leaf under Moaz's nose, Moaz waking up energized. Characters in this image: Moaz (5, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 935_11.png  (معركة الضرس الكبير)
+Scene 11: At the big molar house at the edge of the city: Soso hammering, Halooly throwing candy balls; Moaz swinging the magic toothbrush in big circles, Nono's mint soldiers spraying cool mint water, the villains slipping comically. Characters in this image: Moaz (5, boy), Aunt Samah. Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 935_12.png  (الدكتور ضرس وخيط الأسنان)
+Scene 12: A big wise old molar character "Dr. Dirs" wearing an enamel hat and holding an ivory ruler; Moaz using a glowing moonbeam dental floss between two giant molars, pulling out candy bits; Samah smiling. Characters in this image: Moaz (5, boy), Aunt Samah. Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 935_13.png  (رحيل اللصوص)
+Scene 13: The three villains shrinking to grains of sand and flying away out of the city gate, comic expressions; mint army cheering "Moaz!", white tooth-shaped fireworks lighting the sky; Moaz raising his glowing toothbrush proudly. Characters in this image: Moaz (5, boy), Aunt Samah. Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 935_14.png  (جولة الوداع)
+Scene 14: Samah hugging Moaz on the white cloud above the shining mouth city at dawn, floating icons around them: water drop, apple, carrot, milk glass, cheese, and a small candy. Characters in this image: Aunt Samah, Moaz (5, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 935_15.png  (صباح الأسنان اللامعة)
+Scene 15: Morning in Moaz's bedroom: Moaz back to normal size in bed, the white kitten licking his hand; then Moaz at the mirror with mouth wide open, teeth sparkling like pearls, big happy smile. Characters in this image: Moaz (5, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 935_16.png  (فرشاة العائلة)
+Scene 16: Bright bathroom: Baba Islam (beard) setting a cute tooth-shaped timer; Omar brushing with correct small circles, Moaz copying him enthusiastically, toddler Hamza in Mama's arms (black niqab) laughing and clapping. Characters in this image: Baba Islam (father), Mama Asmaa (niqab), Omar (9, boy), Moaz (5, boy), Hamza (1, toddler). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 935_17.png  (بطل المدرسة)
+Scene 17: Kindergarten classroom: Moaz teaching his friends Adam, Ruqayya and Farida with a big toothbrush model and a drawing of the mouth city; kids raising hands excitedly; group photo with shining smiles. Characters in this image: Moaz (5, boy). Match the style and character sheet exactly. Wide 16:9, no text.
+
+— 935_18.png  (ليلة هادئة)
+Scene 18: Night: Moaz sleeping with a smile, the white kitten curled beside him; a small dreamy inset of the calm shining mouth city guarded by Samah, Nono and Dr. Dirs. Characters in this image: Moaz (5, boy), Aunt Samah. Match the style and character sheet exactly. Wide 16:9, no text.

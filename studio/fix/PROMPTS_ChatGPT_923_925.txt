@@ -1,0 +1,26 @@
+تصحيح صور 923 و924 و925 في ChatGPT (النسخة المختصرة)
+====================================================
+القصص اتعدّلت عشان أغلب الصور تفضل زي ما هي.
+المطلوب 3 برومبتات بس، وكل واحد بيتكرر على صور القصة بتاعته.
+ارفع صورة المشهد + صورة الشخصية، والصق البرومبت. احفظ الناتج بنفس الاسم، مثلًا 923_05.png.
+
+① قصة 923: الراجل يتغير لعمو إيهاب (13 صورة: من 923_01 لـ 923_13)
+ارفع: صورة المشهد + EHAB.jpg
+---------------------------------------------------------------
+Edit the attached scene: replace ONLY the adult man's face and head with the man in the attached EHAB portrait (receding hairline, short dark hair on the sides, light stubble, same face). Keep his pose, body, navy jacket and everything else in the image exactly the same: composition, background, lighting, children, style (premium 3D animated cartoon). Wide 16:9, no text, no collage.
+
+② قصة 925: البنت أم الفيونكة البينك تتغير لعزة (12 صورة: 925_01 و03 و04 و05 و06 و07 و08 و09 و10 و11 و12 و13)
+ارفع: صورة المشهد + AZZA.jpg
+---------------------------------------------------------------
+Edit the attached scene: replace ONLY the little girl with the pink bow by the girl in the attached AZZA portrait (same face, same hair, no pink bow, her outfit from the portrait). Keep her pose and action, and keep everything else exactly the same: composition, background, lighting, all other characters, style (premium 3D animated cartoon). Wide 16:9, no text, no collage.
+
+③ قصة 924: صورة واحدة بس (924_14)
+أولًا اعمل كرتون عمو محمد. ارفع photo_amo_mohamed.jpg + PORTRAIT_STYLE.jpg:
+Turn the man in the first photo into a cartoon portrait in EXACTLY the same style as the second image: premium 3D-cartoon storybook portrait, head and shoulders, soft pastel sky-blue to peach gradient background, warm smile. Keep his real features recognizable: short dark hair, short beard, round full face, sturdy build, light pink shirt. Square 1:1, no text.
+>> احفظها AMO_MOHAMED.png
+
+بعدين ارفع 924_14.jpg + AMO_MOHAMED.png:
+Edit the attached scene: add the man from the AMO_MOHAMED portrait standing on the grass next to the man in the white coat and the woman in the black niqab, opening his arms to welcome the running children. Keep everything else exactly the same. Wide 16:9, no text, no collage.
+
+لو صورة طلعت كولاج أو فيها كلام أو وش غلط، قول له:
+"same image again, single full scene, no text, fix the face to match the portrait"

@@ -1,0 +1,6 @@
+Higgsfield — GPT Image 2.6 — 16:9 — 2K
+ارفع لوحة الشخصيات كمرجع، وحط البرومبت ده:
+
+Premium children's picture-book cover illustration, rich 3D-cartoon storybook style consistent with the series, cinematic composition, warm expressive lighting. Family adventure book cover: a white passenger plane safely landed on an old overgrown runway of a lush tropical island with a turquoise sea, inflatable evacuation slide out; Omar (9) helping uncle Ehab (surgeon, first-aid bag), Moaz (5) and girls Lili and Ayla pointing at a giant coconut crab, uncle Amgad with a map and compass, Baba and Mama (black niqab) with toddler Hamza holding a shiny mirror that reflects a sunbeam; a rescue helicopter far in the sky. Bright, hopeful, not scary. Characters must match the attached reference sheet exactly (faces, hairstyles, skin tones, outfits); Mama always in a black niqab and black abaya. Leave clean space at the top for the title. No text, no letters, no logos, no watermark.
+
+بعد التوليد: احفظ الصورة باسم cover.png في studio/934/ وأنا أعمل الغلاف واللوجو والمصغّر.
